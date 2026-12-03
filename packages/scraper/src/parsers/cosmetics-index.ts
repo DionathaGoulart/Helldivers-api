@@ -8,6 +8,7 @@ import { firstArticleLink, firstImage } from "../wiki/links.ts";
 import { readCanonicalTitle, readCategories } from "../wiki/page.ts";
 import { findInSection, readSections, type Section } from "../wiki/sections.ts";
 import { ownElements, readTabberPanels } from "../wiki/tabber.ts";
+import { normalizeTitle, WIKI_ORIGIN } from "../wiki/title.ts";
 import {
   cellAt,
   columnIndexes,
@@ -219,7 +220,7 @@ export function parseCosmeticsIndex(html: string, { url }: { url: string }): Raw
           RawRankTitleRow,
           {
             name: textOf(cell("Title")),
-            page: firstArticleLink(cell("Title")),
+            page: titleLink(cell("Title")),
             level: textOf(cell("Level Earned")),
             icon: firstImage(cell("Icon")),
           },
@@ -236,7 +237,7 @@ export function parseCosmeticsIndex(html: string, { url }: { url: string }): Raw
           RawAcquirableTitleRow,
           {
             name: textOf(cell("Title")),
-            page: firstArticleLink(cell("Title")),
+            page: titleLink(cell("Title")),
             source: sourceOf(cell("Source")),
             cost: costOf(cell("Cost")),
             icon: firstImage(cell("Icon")),
@@ -249,6 +250,33 @@ export function parseCosmeticsIndex(html: string, { url }: { url: string }): Raw
     url,
     "#mw-content-text",
   );
+}
+
+/**
+ * The title's article link, or its red link (`/wiki/Helldriver?action=edit&redlink=1`): titles
+ * are index-only (rule 11), so a title whose page is not written yet still has a wiki title.
+ */
+function titleLink(cell: Cell): RawLink | null {
+  const link = firstArticleLink(cell);
+  if (link) return link;
+  const anchor = cell.find("a.new[href]").first();
+  const label = textOf(anchor);
+  let url: URL;
+  try {
+    url = new URL(anchor.attr("href") ?? "", WIKI_ORIGIN);
+  } catch {
+    return null;
+  }
+  if (
+    !label ||
+    url.origin !== WIKI_ORIGIN ||
+    !url.pathname.startsWith("/wiki/") ||
+    url.searchParams.get("redlink") !== "1"
+  ) {
+    return null;
+  }
+  const title = normalizeTitle(decodeURIComponent(url.pathname.slice("/wiki/".length)));
+  return title ? { label, title, anchor: null } : null;
 }
 
 /** Boxes of the `details` whose `summary` is "Player Cards". */

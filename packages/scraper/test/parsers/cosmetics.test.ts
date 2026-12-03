@@ -117,6 +117,22 @@ describe("cosmetics-index parser", async () => {
     });
   });
 
+  it("keeps a title whose page does not exist yet through its red link", () => {
+    const at = index.html.indexOf('id="Titles"');
+    const html =
+      index.html.slice(0, at) +
+      index.html
+        .slice(at)
+        .replace(
+          '<a href="/wiki/Viper_Commando" title="Viper Commando">',
+          '<a href="/wiki/Viper_Commando?action=edit&amp;redlink=1" class="new" title="Viper Commando (page does not exist)" rel="nofollow">',
+        );
+    const { acquirableTitles } = parseCosmeticsIndex(html, { url: index.url });
+    expect(acquirableTitles.find((row) => row.name === "Viper Commando")).toMatchObject({
+      page: { label: "Viper Commando", title: "Viper Commando", anchor: null },
+    });
+  });
+
   // Parses the 440 KB page five times; a cold CI runner can take several seconds.
   it("fails loudly when the layout changes", { timeout: 30_000 }, () => {
     const parse = (html: string) => () => parseCosmeticsIndex(html, { url: index.url });
