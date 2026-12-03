@@ -42,18 +42,23 @@ export const RawWarbondPage = z
     creditsClaimable: RawCost.nullable(), // null only for upcoming; "None" is an explicit zero
     medalsAllPages: RawCost.nullable(),
     medalsAllItems: RawCost.nullable(),
-    pages: z
-      .array(
-        z.object({
-          number: z.number().int().positive(),
-          items: z.array(RawWarbondItem).min(1),
-          grid: z.array(RawWarbondGridCell).nullable(), // null: no icon grid on the page
-        }),
-      )
-      .min(1),
+    pages: z.array(
+      z.object({
+        number: z.number().int().positive(),
+        items: z.array(RawWarbondItem).min(1),
+        grid: z.array(RawWarbondGridCell).nullable(), // null: no icon grid on the page
+      }),
+    ), // empty only for an upcoming warbond whose tables are still pending
   })
   .superRefine((page, context) => {
     if (isUpcoming(page.categories)) return;
+    if (page.pages.length === 0) {
+      context.addIssue({
+        code: "custom",
+        path: ["pages"],
+        message: "no pages on released warbond",
+      });
+    }
     for (const field of ["cost", "creditsClaimable"] as const) {
       if (page[field] === null) {
         context.addIssue({ code: "custom", path: [field], message: "missing on released warbond" });
@@ -80,6 +85,7 @@ export function parseWarbondPage(html: string, { url }: { url: string }): RawWar
     const found = druid.rows.get(key);
     return found ? rawCost(found.data) : null;
   };
+  const categories = readCategories($);
   const pages = readSections($, 3).flatMap((section) => {
     const number = /^Page (\d+)$/.exec(section.title)?.[1];
     if (!number) {
@@ -87,6 +93,10 @@ export function parseWarbondPage(html: string, { url }: { url: string }): RawWar
     }
     const selector = `h3#${section.id} table.wikitable`;
     const tables = findInSection(section, "table.wikitable");
+    // An announced warbond lists its pages before their items ("Content Tables Pending…").
+    if (tables.length === 0 && isUpcoming(categories)) {
+      return [];
+    }
     if (tables.length !== 1) {
       throw new ParseError(url, selector, `expected 1 table, found ${tables.length}`);
     }
@@ -123,7 +133,7 @@ export function parseWarbondPage(html: string, { url }: { url: string }): RawWar
       title: readCanonicalTitle($, url),
       name: druid.title,
       lead: readLead($),
-      categories: readCategories($),
+      categories,
       image: druid.image,
       releaseDate: row("date")?.text,
       cost: row("cost"),

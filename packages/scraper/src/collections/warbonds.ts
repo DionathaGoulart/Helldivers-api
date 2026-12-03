@@ -64,9 +64,17 @@ export const warbondsPipeline: CollectionPipeline<"warbonds"> = {
     const entities: Warbond[] = [];
     const images: ImageRequest[] = [];
     const grids = new Map<Id, { page: number; title: string }[]>();
+    let pending = 0; // upcoming warbonds whose pages list no items yet
     for (const row of rows) {
       const page = await source.page(row.page.title);
       const raw = parseWarbondPage(page.html, { url: page.url });
+      if (raw.pages.length === 0) {
+        // Upcoming (the parser allows no other) with every page table pending: published once
+        // the wiki lists its items. Skipped before its id is locked.
+        warnings.push(`warbonds: ${raw.title}: contents not announced; skipped`);
+        pending += 1;
+        continue;
+      }
       const stem = warbondStem(raw.title);
       if (stem === null) {
         throw new NormalizeError(page.url, raw.title, "not a warbond page title");
@@ -214,7 +222,7 @@ export const warbondsPipeline: CollectionPipeline<"warbonds"> = {
     return {
       collection: "warbonds",
       entities,
-      indexCount: rows.length,
+      indexCount: rows.length - pending,
       warnings,
       conflicts: [],
       images,

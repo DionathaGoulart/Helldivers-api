@@ -107,6 +107,20 @@ describe("warbond-page parser (infobox)", () => {
     expect(() => parseWarbondPage($.html(), { url: upcoming.url })).toThrow("cost");
     expect(() => parseWarbondPage($.html(), { url: upcoming.url })).toThrow("creditsClaimable");
   });
+
+  it("skips pending page tables only on an upcoming warbond", async () => {
+    const upcoming = await fixture("Ironclad Democracy Premium Warbond");
+    const $ = cheerio.load(upcoming.html);
+    $(".mw-parser-output table.wikitable").replaceWith("<p>Content Tables Pending…</p>");
+    expect(parseWarbondPage($.html(), { url: upcoming.url }).pages).toEqual([]);
+
+    $("#catlinks li")
+      .filter((_, li) => $(li).text().trim() === "Unreleased Content")
+      .remove();
+    expect(() => parseWarbondPage($.html(), { url: upcoming.url })).toThrow(
+      "expected 1 table, found 0",
+    );
+  });
 });
 
 describe("warbond-page parser (page tables)", async () => {
