@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "apiVersion": "v1",
+    "dataVersion": "2026-12-04.c25801a4",
+    "generatedAt": "2026-12-04T11:52:06Z",
+    "source": {
+      "name": "The Helldivers Wiki",
+      "url": "https://helldivers.wiki.gg"
+    }
+  },
+  "data": {
+    "id": "vector-of-victory",
+    "slug": "vector-of-victory",
+    "name": "Vector of Victory",
+    "upcoming": true,
+    "aliases": [],
+    "description": "Vector of Victory is a cape and a player card in Helldivers 2.",
+    "image": null,
+    "wiki": {
+      "title": "Vector of Victory",
+      "url": "https://helldivers.wiki.gg/wiki/Vector_of_Victory",
+      "flags": []
+    },
+    "setIds": [
+      "kdm-763-pacesetter"
+    ],
+    "playerCardId": "vector-of-victory",
+    "source": {
+      "type": "warbond",
+      "label": "Helldrivers",
+      "warbondId": "helldrivers",
+      "page": 1,
+      "cost": null,
+      "rotating": null
+    }
+  }
+}

@@ -1,9 +1,9 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-11-29.10d0ce6a",
-    "generatedAt": "2026-11-29T01:59:33Z",
-    "count": 58,
+    "dataVersion": "2026-12-04.c25801a4",
+    "generatedAt": "2026-12-04T11:52:06Z",
+    "count": 59,
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -848,6 +848,30 @@
         "label": "Level 100",
         "warbondId": null,
         "page": null,
+        "cost": null,
+        "rotating": null
+      }
+    },
+    {
+      "id": "helldriver",
+      "slug": "helldriver",
+      "name": "Helldriver",
+      "upcoming": false,
+      "aliases": [],
+      "description": null,
+      "image": null,
+      "wiki": {
+        "title": "Helldriver",
+        "url": "https://helldivers.wiki.gg/wiki/Helldriver",
+        "flags": []
+      },
+      "kind": "acquirable",
+      "levelEarned": null,
+      "source": {
+        "type": "warbond",
+        "label": "Helldrivers",
+        "warbondId": "helldrivers",
+        "page": 2,
         "cost": null,
         "rotating": null
       }

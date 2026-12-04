@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "apiVersion": "v1",
+    "dataVersion": "2026-12-04.c25801a4",
+    "generatedAt": "2026-12-04T11:52:06Z",
+    "source": {
+      "name": "The Helldivers Wiki",
+      "url": "https://helldivers.wiki.gg"
+    }
+  },
+  "data": {
+    "id": "kdm-73-dragoon",
+    "slug": "kdm-73-dragoon",
+    "name": "KDM-73 Dragoon",
+    "upcoming": true,
+    "aliases": [],
+    "description": "KDM-73 Dragoon is a set of Medium Armor in Helldivers 2.",
+    "image": null,
+    "wiki": {
+      "title": "KDM-73 Dragoon",
+      "url": "https://helldivers.wiki.gg/wiki/KDM-73_Dragoon",
+      "flags": [
+        "broken_file_links"
+      ]
+    },
+    "weight": "medium",
+    "armorRating": 100,
+    "speed": 500,
+    "staminaRegen": 100,
+    "passiveId": "kinetic-displacement-mitigation",
+    "setIds": [
+      "kdm-73-dragoon"
+    ],
+    "source": {
+      "type": "warbond",
+      "label": "Helldrivers",
+      "warbondId": "helldrivers",
+      "page": 2,
+      "cost": null,
+      "rotating": null
+    }
+  }
+}

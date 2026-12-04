@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "apiVersion": "v1",
+    "dataVersion": "2026-12-04.c25801a4",
+    "generatedAt": "2026-12-04T11:52:06Z",
+    "source": {
+      "name": "The Helldivers Wiki",
+      "url": "https://helldivers.wiki.gg"
+    }
+  },
+  "data": {
+    "id": "kdm-763-pacesetter",
+    "slug": "kdm-763-pacesetter",
+    "name": "KDM-763 Pacesetter",
+    "upcoming": true,
+    "wiki": {
+      "title": "KDM-763 Pacesetter",
+      "url": "https://helldivers.wiki.gg/wiki/KDM-763_Pacesetter",
+      "flags": [
+        "broken_file_links"
+      ]
+    },
+    "armorId": "kdm-763-pacesetter",
+    "helmetId": "kdm-763-pacesetter",
+    "capeId": "vector-of-victory",
+    "capeLink": {
+      "method": "warbond_page",
+      "evidence": "helldrivers page 1 lists exactly one armor (KDM-763 Pacesetter) and one cape (Vector of Victory)"
+    }
+  }
+}

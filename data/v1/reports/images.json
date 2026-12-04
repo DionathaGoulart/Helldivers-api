@@ -6913,6 +6913,15 @@
       "bytes": 96348
     },
     {
+      "url": "/images/v1/warbonds/helldrivers.a3edc025.webp",
+      "wikiFile": "Helldrivers_Essential_Warbond_Cover.png",
+      "version": "28c1b8",
+      "rendition": "cover",
+      "width": 1024,
+      "height": 562,
+      "bytes": 80898
+    },
+    {
       "url": "/images/v1/warbonds/ironclad-democracy.f6ff792b.webp",
       "wikiFile": "Ironclad_Democracy_Premium_Warbond_Cover.png",
       "version": "24038d",
@@ -8020,22 +8029,5 @@
       "bytes": 9122
     }
   ],
-  "orphans": [
-    {
-      "url": "/images/v1/weapons/ar-23l-liberator-legacy.75026c8c.webp",
-      "since": "2026-11-04"
-    },
-    {
-      "url": "/images/v1/weapons/g-11-caltrops.fbcc95ee.webp",
-      "since": "2026-11-04"
-    },
-    {
-      "url": "/images/v1/weapons/p-44-mist.c421216e.webp",
-      "since": "2026-11-04"
-    },
-    {
-      "url": "/images/v1/weapons/r-40-sightliner.f6f6e8af.webp",
-      "since": "2026-11-04"
-    }
-  ]
+  "orphans": []
 }

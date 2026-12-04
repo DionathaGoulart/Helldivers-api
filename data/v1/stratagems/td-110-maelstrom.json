@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-11-29.10d0ce6a",
-    "generatedAt": "2026-11-29T01:59:33Z",
+    "dataVersion": "2026-12-04.c25801a4",
+    "generatedAt": "2026-12-04T11:52:06Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -25,6 +25,7 @@
       "title": "TD-110 Maelstrom",
       "url": "https://helldivers.wiki.gg/wiki/TD-110_Maelstrom",
       "flags": [
+        "potentially_outdated",
         "broken_file_links"
       ]
     },

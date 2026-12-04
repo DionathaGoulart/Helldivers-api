@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-11-29.10d0ce6a",
-    "generatedAt": "2026-11-29T01:59:33Z",
+    "dataVersion": "2026-12-04.c25801a4",
+    "generatedAt": "2026-12-04T11:52:06Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -34,7 +34,7 @@
     "playerCardId": "mimetic-mesh",
     "source": {
       "type": "warbond",
-      "label": "Scope of AuthorityP1",
+      "label": "Scope of Authority P1",
       "warbondId": "scope-of-authority",
       "page": 1,
       "cost": {

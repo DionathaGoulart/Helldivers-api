@@ -1,15 +1,254 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-11-29.10d0ce6a",
-    "generatedAt": "2026-11-29T01:59:33Z",
-    "count": 57,
+    "dataVersion": "2026-12-04.c25801a4",
+    "generatedAt": "2026-12-04T11:52:06Z",
+    "count": 58,
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
     }
   },
   "data": [
+    {
+      "dataVersion": "2026-12-04.c25801a4",
+      "date": "2026-12-04",
+      "summary": {
+        "added": 12,
+        "changed": 21,
+        "removed": 0
+      },
+      "changes": [
+        {
+          "collection": "warbonds",
+          "id": "helldrivers",
+          "kind": "added"
+        },
+        {
+          "collection": "stratagems",
+          "id": "td-110-maelstrom",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "armors",
+          "id": "kdm-73-dragoon",
+          "kind": "added"
+        },
+        {
+          "collection": "armors",
+          "id": "kdm-763-pacesetter",
+          "kind": "added"
+        },
+        {
+          "collection": "armors",
+          "id": "ss-15-focal-point",
+          "kind": "changed",
+          "paths": [
+            "source.label"
+          ]
+        },
+        {
+          "collection": "helmets",
+          "id": "kdm-73-dragoon",
+          "kind": "added"
+        },
+        {
+          "collection": "helmets",
+          "id": "kdm-763-pacesetter",
+          "kind": "added"
+        },
+        {
+          "collection": "helmets",
+          "id": "ss-15-focal-point",
+          "kind": "changed",
+          "paths": [
+            "source.label"
+          ]
+        },
+        {
+          "collection": "capes",
+          "id": "boundary-banker",
+          "kind": "changed",
+          "paths": [
+            "source.label"
+          ]
+        },
+        {
+          "collection": "capes",
+          "id": "mimetic-mesh",
+          "kind": "changed",
+          "paths": [
+            "source.label"
+          ]
+        },
+        {
+          "collection": "capes",
+          "id": "podium-of-prosperity",
+          "kind": "added"
+        },
+        {
+          "collection": "capes",
+          "id": "vector-of-victory",
+          "kind": "added"
+        },
+        {
+          "collection": "armor-sets",
+          "id": "kdm-73-dragoon",
+          "kind": "added"
+        },
+        {
+          "collection": "armor-sets",
+          "id": "kdm-763-pacesetter",
+          "kind": "added"
+        },
+        {
+          "collection": "boosters",
+          "id": "surplus-eat-allocation",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "passives",
+          "id": "kinetic-displacement-mitigation",
+          "kind": "changed",
+          "paths": [
+            "armorIds"
+          ]
+        },
+        {
+          "collection": "player-cards",
+          "id": "boundary-banker",
+          "kind": "changed",
+          "paths": [
+            "source.label"
+          ]
+        },
+        {
+          "collection": "player-cards",
+          "id": "mimetic-mesh",
+          "kind": "changed",
+          "paths": [
+            "source.label"
+          ]
+        },
+        {
+          "collection": "player-cards",
+          "id": "podium-of-prosperity",
+          "kind": "added"
+        },
+        {
+          "collection": "player-cards",
+          "id": "vector-of-victory",
+          "kind": "added"
+        },
+        {
+          "collection": "patterns",
+          "id": "arctic",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "patterns",
+          "id": "arctic-camo",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "patterns",
+          "id": "default",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "patterns",
+          "id": "desert",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "patterns",
+          "id": "desert-camo",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "patterns",
+          "id": "forest",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "patterns",
+          "id": "forest-camo",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "patterns",
+          "id": "helldiver",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "patterns",
+          "id": "night",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "patterns",
+          "id": "urban",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "patterns",
+          "id": "urban-camo",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "patterns",
+          "id": "venus",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "titles",
+          "id": "helldriver",
+          "kind": "added"
+        }
+      ]
+    },
     {
       "dataVersion": "2026-11-29.10d0ce6a",
       "date": "2026-11-29",

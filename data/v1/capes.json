@@ -1,9 +1,9 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-11-29.10d0ce6a",
-    "generatedAt": "2026-11-29T01:59:33Z",
-    "count": 94,
+    "dataVersion": "2026-12-04.c25801a4",
+    "generatedAt": "2026-12-04T11:52:06Z",
+    "count": 96,
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -267,7 +267,7 @@
       "playerCardId": "boundary-banker",
       "source": {
         "type": "warbond",
-        "label": "Scope of AuthorityP2",
+        "label": "Scope of Authority P2",
         "warbondId": "scope-of-authority",
         "page": 2,
         "cost": {
@@ -1694,7 +1694,7 @@
       "playerCardId": "mimetic-mesh",
       "source": {
         "type": "warbond",
-        "label": "Scope of AuthorityP1",
+        "label": "Scope of Authority P1",
         "warbondId": "scope-of-authority",
         "page": 1,
         "cost": {
@@ -2002,6 +2002,32 @@
           "currency": "medals",
           "amount": 20
         },
+        "rotating": null
+      }
+    },
+    {
+      "id": "podium-of-prosperity",
+      "slug": "podium-of-prosperity",
+      "name": "Podium of Prosperity",
+      "upcoming": true,
+      "aliases": [],
+      "description": "Podium of Prosperity is a cape and a player card in Helldivers 2.",
+      "image": null,
+      "wiki": {
+        "title": "Podium of Prosperity",
+        "url": "https://helldivers.wiki.gg/wiki/Podium_of_Prosperity",
+        "flags": []
+      },
+      "setIds": [
+        "kdm-73-dragoon"
+      ],
+      "playerCardId": "podium-of-prosperity",
+      "source": {
+        "type": "warbond",
+        "label": "Helldrivers",
+        "warbondId": "helldrivers",
+        "page": 2,
+        "cost": null,
         "rotating": null
       }
     },
@@ -2870,6 +2896,32 @@
         "label": "Major Order A3-5-6",
         "warbondId": null,
         "page": null,
+        "cost": null,
+        "rotating": null
+      }
+    },
+    {
+      "id": "vector-of-victory",
+      "slug": "vector-of-victory",
+      "name": "Vector of Victory",
+      "upcoming": true,
+      "aliases": [],
+      "description": "Vector of Victory is a cape and a player card in Helldivers 2.",
+      "image": null,
+      "wiki": {
+        "title": "Vector of Victory",
+        "url": "https://helldivers.wiki.gg/wiki/Vector_of_Victory",
+        "flags": []
+      },
+      "setIds": [
+        "kdm-763-pacesetter"
+      ],
+      "playerCardId": "vector-of-victory",
+      "source": {
+        "type": "warbond",
+        "label": "Helldrivers",
+        "warbondId": "helldrivers",
+        "page": 1,
         "cost": null,
         "rotating": null
       }
