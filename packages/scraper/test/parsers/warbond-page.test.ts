@@ -24,6 +24,27 @@ describe("warbonds-index parser", async () => {
     });
   });
 
+  it("reads an Essential section when the page has one", () => {
+    const essential =
+      '<h3><span class="mw-headline" id="Essential">Essential</span></h3>' +
+      '<div class="Custom_gallery"><ul class="gallery"><li class="gallerybox">' +
+      '<div class="gallerytext"><a href="/wiki/Helldrivers_Essential_Warbond">Helldrivers</a></div>' +
+      "</li></ul></div>";
+    const html = index.html.replace(
+      '<h3><span class="mw-headline" id="Premium">',
+      `${essential}<h3><span class="mw-headline" id="Premium">`,
+    );
+    const withEssential = parseWarbondsIndex(html, { url: index.url });
+    expect(withEssential.filter((row) => row.type === "Essential")).toEqual([
+      {
+        name: "Helldrivers",
+        page: { label: "Helldrivers", title: "Helldrivers Essential Warbond", anchor: null },
+        type: "Essential",
+      },
+    ]);
+    expect(withEssential).toHaveLength(rows.length + 1);
+  });
+
   it("keeps links through redirects for the warbond page to resolve", () => {
     expect(rows.find((row) => row.name === "Democratic Detonation")?.page.title).toBe(
       "Democratic Detonation",

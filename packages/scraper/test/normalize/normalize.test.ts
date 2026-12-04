@@ -94,6 +94,7 @@ describe("warbonds", () => {
     ["Helldivers Mobilize Warbond", "helldivers-mobilize"],
     ["Castellan's Creed Legendary Warbond", "castellans-creed"],
     ["Freedom's Flame Premium Warbond", "freedoms-flame"],
+    ["Helldrivers Essential Warbond", "helldrivers"],
     [
       "Obedient Democracy Support Troopers Legendary Warbond",
       "obedient-democracy-support-troopers",

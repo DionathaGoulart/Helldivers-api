@@ -28,7 +28,12 @@ import type { CollectionPipeline, ScrapeContext } from "./types.ts";
 // the table's until `linkWarbondCosts` applies rule 1 over the merged dataset. `/wiki/Superstore`
 // is read here too, to check the Superstore sources of those entities (rule 5).
 
-const TYPES = { Standard: "standard", Premium: "premium", Legendary: "legendary" } as const;
+const TYPES = {
+  Standard: "standard",
+  Essential: "essential",
+  Premium: "premium",
+  Legendary: "legendary",
+} as const;
 
 const SOURCED = [
   "weapons",
@@ -113,7 +118,7 @@ export const warbondsPipeline: CollectionPipeline<"warbonds"> = {
       }
 
       const typeCategory = raw.categories.find((c) =>
-        /^(?:Standard|Premium|Legendary) Warbonds$/.test(c),
+        /^(?:Standard|Essential|Premium|Legendary) Warbonds$/.test(c),
       );
       if (typeCategory && typeCategory !== `${row.type} Warbonds`) {
         note(`listed as ${row.type} on ${WARBONDS_INDEX}, category says ${typeCategory}`);

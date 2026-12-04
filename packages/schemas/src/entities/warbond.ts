@@ -31,7 +31,7 @@ export const WarbondItem = z.object({
 export const Warbond = z
   .object({
     ...Base,
-    type: z.enum(["standard", "premium", "legendary"]),
+    type: z.enum(["standard", "essential", "premium", "legendary"]),
     releaseDate: z.iso.date(),
     cost: Cost.nullable(), // super_credits; 0 for standard, null if upcoming price is unannounced
     superCreditsClaimable: z.number().int().nonnegative().nullable(), // null if upcoming amount is unannounced; "None" = 0

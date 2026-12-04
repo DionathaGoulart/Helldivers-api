@@ -5,7 +5,7 @@ import { NormalizeError } from "../errors.ts";
 // a link through a redirect (`Helldivers 2 x Killzone Legendary Warbond`) can be re-pointed. The
 // ids are not checked here: integrity fails on a warbond id the warbonds collection lacks.
 
-const TITLE_SUFFIX = /\s+(?:(?:Standard|Premium|Legendary)\s+)?Warbond$/i;
+const TITLE_SUFFIX = /\s+(?:(?:Standard|Essential|Premium|Legendary)\s+)?Warbond$/i;
 
 /** `Castellan's Creed Legendary Warbond` → `Castellan's Creed`; null for other pages. */
 export function warbondStem(title: string): string | null {
