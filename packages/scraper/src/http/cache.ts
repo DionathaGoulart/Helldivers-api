@@ -47,7 +47,10 @@ export class HttpCache {
       }
       const body = await readFile(join(this.dir, `${key}.body`));
       const legacyTimestamp = meta.fetchedAt === undefined;
-      const fetchedAt = meta.fetchedAt ?? (await stat(join(this.dir, `${key}.body`))).mtimeMs;
+      // mtimeMs carries sub-millisecond digits; Date.now() does not. Floor it so a body
+      // written in the current millisecond is not read as fetched in the future.
+      const fetchedAt =
+        meta.fetchedAt ?? Math.floor((await stat(join(this.dir, `${key}.body`))).mtimeMs);
       return { etag: meta.etag, lastModified: meta.lastModified, body, fetchedAt, legacyTimestamp };
     } catch {
       return null;
