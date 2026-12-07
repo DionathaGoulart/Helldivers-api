@@ -54,11 +54,17 @@ export const boostersPipeline: CollectionPipeline<"boosters"> = {
       const page = await source.page(row.page.title);
       const raw = parseBoosterPage(page.html, { url: page.url });
       const id = idLock.resolve("boosters", raw.title, row.name);
+      const upcoming = isUpcoming(raw.categories);
+      // An announced booster can list `?? Medals` until its price is known.
+      const priceKnown = /\d|^free$/i.test(row.price.text.trim());
+      if (!priceKnown && upcoming) {
+        warnings.push(`boosters/${id}: price not announced`);
+      }
       const draft = {
         id,
         slug: slugify(row.name),
         name: row.name,
-        upcoming: isUpcoming(raw.categories),
+        upcoming,
         aliases: [...new Set([row.page.title, raw.title])].filter((t) => t !== row.name).sort(),
         description: raw.lead,
         image: null, // attached in step 7
@@ -73,7 +79,7 @@ export const boostersPipeline: CollectionPipeline<"boosters"> = {
           label: row.warbond.label,
           warbondId: warbonds.resolve(row.warbond, row.warbond.label, index.url),
           page: await pageOf(row, [raw.title, row.page.title]),
-          cost: parseCost(row.price, index.url),
+          cost: !priceKnown && upcoming ? null : parseCost(row.price, index.url),
           rotating: null,
         },
       };
