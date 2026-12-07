@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "apiVersion": "v1",
+    "dataVersion": "2026-12-07.33811546",
+    "generatedAt": "2026-12-07T11:37:51Z",
+    "source": {
+      "name": "The Helldivers Wiki",
+      "url": "https://helldivers.wiki.gg"
+    }
+  },
+  "data": {
+    "id": "frv-support-supply",
+    "slug": "frv-support-supply",
+    "name": "FRV Support: Supply",
+    "upcoming": true,
+    "aliases": [],
+    "description": "FRV Support: Supply is a Booster in Helldivers 2. When equipped, a Helldiver squad gets ?? free uses of the M-103 Supply FRV vehicle per mission.",
+    "image": {
+      "url": "/images/v1/boosters/frv-support-supply.e2d343f6.webp",
+      "width": 256,
+      "height": 256,
+      "wikiFile": "FRV_Support_Supply_Booster_Icon.svg"
+    },
+    "wiki": {
+      "title": "FRV Support: Supply",
+      "url": "https://helldivers.wiki.gg/wiki/FRV_Support:_Supply",
+      "flags": []
+    },
+    "effect": "Grants ?? free uses of the M-103 Supply FRV Stratagem per mission.",
+    "source": {
+      "type": "warbond",
+      "label": "Helldrivers Essential",
+      "warbondId": "helldrivers",
+      "page": 2,
+      "cost": null,
+      "rotating": null
+    }
+  }
+}

@@ -1,9 +1,9 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-04.c25801a4",
-    "generatedAt": "2026-12-04T11:52:06Z",
-    "count": 20,
+    "dataVersion": "2026-12-07.33811546",
+    "generatedAt": "2026-12-07T11:37:51Z",
+    "count": 23,
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -224,6 +224,90 @@
           "currency": "medals",
           "amount": 75
         },
+        "rotating": null
+      }
+    },
+    {
+      "id": "frv-support-gunner",
+      "slug": "frv-support-gunner",
+      "name": "FRV Support: Gunner",
+      "upcoming": true,
+      "aliases": [],
+      "description": "FRV Support: Gunner is a Booster in Helldivers 2. When equipped, a Helldiver squad gets ?? free uses of the M-102 Gunner FRV vehicle per mission.",
+      "image": {
+        "url": "/images/v1/boosters/frv-support-gunner.7ea9fca1.webp",
+        "width": 256,
+        "height": 256,
+        "wikiFile": "FRV_Support_Gunner_Booster_Icon.svg"
+      },
+      "wiki": {
+        "title": "FRV Support: Gunner",
+        "url": "https://helldivers.wiki.gg/wiki/FRV_Support:_Gunner",
+        "flags": []
+      },
+      "effect": "Grants ?? free uses of the M-102 Gunner FRV Stratagem per mission.",
+      "source": {
+        "type": "warbond",
+        "label": "Helldrivers Essential",
+        "warbondId": "helldrivers",
+        "page": 1,
+        "cost": null,
+        "rotating": null
+      }
+    },
+    {
+      "id": "frv-support-incinerator",
+      "slug": "frv-support-incinerator",
+      "name": "FRV Support: Incinerator",
+      "upcoming": true,
+      "aliases": [],
+      "description": "FRV Support: Incinerator is a Booster in Helldivers 2. When equipped, a Helldiver squad gets ?? free uses of the M-104 Incinerator FRV vehicle per mission.",
+      "image": {
+        "url": "/images/v1/boosters/frv-support-incinerator.46af3fa4.webp",
+        "width": 256,
+        "height": 256,
+        "wikiFile": "FRV_Support_Incinerator_Booster_Icon.svg"
+      },
+      "wiki": {
+        "title": "FRV Support: Incinerator",
+        "url": "https://helldivers.wiki.gg/wiki/FRV_Support:_Incinerator",
+        "flags": []
+      },
+      "effect": "Grants ?? free uses of the M-104 Incinerator FRV Stratagem per mission.",
+      "source": {
+        "type": "warbond",
+        "label": "Helldrivers Essential",
+        "warbondId": "helldrivers",
+        "page": 2,
+        "cost": null,
+        "rotating": null
+      }
+    },
+    {
+      "id": "frv-support-supply",
+      "slug": "frv-support-supply",
+      "name": "FRV Support: Supply",
+      "upcoming": true,
+      "aliases": [],
+      "description": "FRV Support: Supply is a Booster in Helldivers 2. When equipped, a Helldiver squad gets ?? free uses of the M-103 Supply FRV vehicle per mission.",
+      "image": {
+        "url": "/images/v1/boosters/frv-support-supply.e2d343f6.webp",
+        "width": 256,
+        "height": 256,
+        "wikiFile": "FRV_Support_Supply_Booster_Icon.svg"
+      },
+      "wiki": {
+        "title": "FRV Support: Supply",
+        "url": "https://helldivers.wiki.gg/wiki/FRV_Support:_Supply",
+        "flags": []
+      },
+      "effect": "Grants ?? free uses of the M-103 Supply FRV Stratagem per mission.",
+      "source": {
+        "type": "warbond",
+        "label": "Helldrivers Essential",
+        "warbondId": "helldrivers",
+        "page": 2,
+        "cost": null,
         "rotating": null
       }
     },

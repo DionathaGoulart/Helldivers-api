@@ -1081,6 +1081,33 @@
       "bytes": 5138
     },
     {
+      "url": "/images/v1/boosters/frv-support-gunner.7ea9fca1.webp",
+      "wikiFile": "FRV_Support_Gunner_Booster_Icon.svg",
+      "version": "33c268",
+      "rendition": "icon",
+      "width": 256,
+      "height": 256,
+      "bytes": 4494
+    },
+    {
+      "url": "/images/v1/boosters/frv-support-incinerator.46af3fa4.webp",
+      "wikiFile": "FRV_Support_Incinerator_Booster_Icon.svg",
+      "version": "7f701c",
+      "rendition": "icon",
+      "width": 256,
+      "height": 256,
+      "bytes": 4484
+    },
+    {
+      "url": "/images/v1/boosters/frv-support-supply.e2d343f6.webp",
+      "wikiFile": "FRV_Support_Supply_Booster_Icon.svg",
+      "version": "e57c5f",
+      "rendition": "icon",
+      "width": 256,
+      "height": 256,
+      "bytes": 4362
+    },
+    {
       "url": "/images/v1/boosters/hellpod-space-optimization.2e64b927.webp",
       "wikiFile": "Hellpod_Space_Optimization_Booster_Icon.svg",
       "version": "7aa15a",

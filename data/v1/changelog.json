@@ -1,15 +1,60 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-04.c25801a4",
-    "generatedAt": "2026-12-04T11:52:06Z",
-    "count": 58,
+    "dataVersion": "2026-12-07.33811546",
+    "generatedAt": "2026-12-07T11:37:51Z",
+    "count": 59,
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
     }
   },
   "data": [
+    {
+      "dataVersion": "2026-12-07.33811546",
+      "date": "2026-12-07",
+      "summary": {
+        "added": 3,
+        "changed": 2,
+        "removed": 0
+      },
+      "changes": [
+        {
+          "collection": "warbonds",
+          "id": "helldrivers",
+          "kind": "changed",
+          "paths": [
+            "aliases",
+            "pages[0].items[7].ref",
+            "pages[1].items[6].ref",
+            "pages[1].items[7].ref"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "m-103-supply-frv",
+          "kind": "changed",
+          "paths": [
+            "source.label"
+          ]
+        },
+        {
+          "collection": "boosters",
+          "id": "frv-support-gunner",
+          "kind": "added"
+        },
+        {
+          "collection": "boosters",
+          "id": "frv-support-incinerator",
+          "kind": "added"
+        },
+        {
+          "collection": "boosters",
+          "id": "frv-support-supply",
+          "kind": "added"
+        }
+      ]
+    },
     {
       "dataVersion": "2026-12-04.c25801a4",
       "date": "2026-12-04",
