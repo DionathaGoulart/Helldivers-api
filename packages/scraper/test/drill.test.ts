@@ -1,4 +1,4 @@
-import { cp, mkdtemp, readdir, readFile, rm } from "node:fs/promises";
+import { copyFile, cp, mkdir, mkdtemp, readdir, readFile, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join, relative } from "node:path";
 import type { Collection } from "@hd2/schemas";
@@ -17,6 +17,13 @@ import { fakeBackend } from "./images/fake-backend.ts";
 // copy of the published `data/`, which is what a drill run on a branch works on too.
 
 const repoData = join(import.meta.dirname, "..", "..", "..", "data");
+/** Hand-kept overrides a run reads; the rest of data/ is scraper output. */
+const INPUT_OVERRIDES = [
+  "warbond-aliases.json",
+  "source-labels.json",
+  "trait-aliases.json",
+  "armor-sets.json",
+];
 
 let dir: string;
 let dataDir: string;
@@ -102,7 +109,16 @@ describe("SCRAPER_DRILL", () => {
   );
 
   it("images fails when the bucket refuses the uploads", async () => {
-    // The published manifest already holds every booster picture: a plain run uploads nothing,
+    // The live data/ moves with the wiki and the fixtures do not (new boosters would trip
+    // count-drop), so this drill starts from a dataset published from the fixtures.
+    await rm(dataDir, { recursive: true, force: true });
+    await mkdir(join(dataDir, "overrides"), { recursive: true });
+    for (const file of INPUT_OVERRIDES) {
+      await copyFile(join(repoData, "overrides", file), join(dataDir, "overrides", file));
+    }
+    const baseline = await run(new FixtureSource(FIXTURES_DIR), fakeBackend(), null);
+    expect(baseline.failure).toBeNull();
+    // The published manifest now holds every booster picture: a plain run uploads nothing,
     // so the drill has to get past the manifest to reach the refused PUT.
     const plain = await run(new FixtureSource(FIXTURES_DIR), fakeBackend());
     expect(plain.images?.reused).toBeGreaterThan(0);
@@ -112,7 +128,7 @@ describe("SCRAPER_DRILL", () => {
     expect(report.failure?.kind).toBe("images");
     expect(report.failure?.messages.join(" ")).toContain("drill: upload refused");
     expect(await readTree(join(dataDir, "v1"))).toEqual(published);
-  }, 15_000); // Two full dataset validations and a recoverable disk publication.
+  }, 120_000); // A full fixture run, two dataset validations and a recoverable publication.
 
   it("blocked stops the client after three refusals in a row", async () => {
     const http = new HttpClient({
