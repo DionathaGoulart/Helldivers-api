@@ -208,14 +208,20 @@ class MislinkedBoosterSource implements WikiSource {
   }
 }
 
-/** Fixture source whose Firebomb Hellpods row lists `?? Medals`, as an announced booster's
- *  does until its price is known (2026-12-07). `released` drops the Unreleased Content
- *  category but keeps the unknown price, which has to fail. */
+/** Fixture source whose Firebomb Hellpods row on `/wiki/Boosters` lists `?? Medals`, as the FRV
+ *  Support boosters' rows do while their price is unknown (2026-12-09). `announced` adds the
+ *  Unreleased Content category to the booster page; `warbond: "unknown"` blanks the price on the
+ *  Freedom's Flame page table too, leaving nothing to price the booster with. */
 class UnpricedBoosterSource implements WikiSource {
   readonly offline = true;
   readonly #inner = new FixtureSource(FIXTURES_DIR);
 
-  constructor(readonly state: "announced" | "released" = "announced") {}
+  constructor(
+    readonly options: {
+      state?: "announced" | "released";
+      warbond?: "priced" | "unknown";
+    } = {},
+  ) {}
 
   robotsTxt(): Promise<string> {
     return this.#inner.robotsTxt();
@@ -223,21 +229,28 @@ class UnpricedBoosterSource implements WikiSource {
 
   async page(title: string): Promise<WikiPage> {
     const page = await this.#inner.page(title);
-    if (title === "Firebomb Hellpods" && this.state === "announced") {
+    if (title === "Firebomb Hellpods" && this.options.state !== "released") {
       const html = page.html.replace(
         '<li><a href="/wiki/Category:Boosters" title="Category:Boosters">Boosters</a></li>',
         '<li><a href="/wiki/Category:Boosters" title="Category:Boosters">Boosters</a></li><li><a href="/wiki/Category:Unreleased_Content" title="Category:Unreleased Content">Unreleased Content</a></li>',
       );
       return { ...page, html };
     }
+    if (title === "Freedom's Flame Premium Warbond" && this.options.warbond === "unknown") {
+      return { ...page, html: unknownPrice(page.html) };
+    }
     if (title !== "Boosters") {
       return page;
     }
-    const row = page.html.indexOf('title="Firebomb Hellpods"');
-    const price = page.html.indexOf("</span> 60</span>", row);
-    const html = `${page.html.slice(0, price)}</span> ??</span>${page.html.slice(price + "</span> 60</span>".length)}`;
-    return { ...page, html };
+    return { ...page, html: unknownPrice(page.html) };
   }
+}
+
+/** `60` → `??` in the Firebomb Hellpods price cell of an index or warbond page table. */
+function unknownPrice(html: string): string {
+  const row = html.indexOf('title="Firebomb Hellpods"');
+  const price = html.indexOf("</span> 60</span>", row);
+  return `${html.slice(0, price)}</span> ??</span>${html.slice(price + "</span> 60</span>".length)}`;
 }
 
 /** Fixture source whose Stratagems index lists the announced TD-110 Maelstrom (2026-09-19). */
@@ -1360,30 +1373,61 @@ describe("pnpm scrape --offline", { timeout: 300_000 }, () => {
     });
   });
 
-  it("publishes an announced booster whose index price is not known yet", async () => {
+  it.each(["announced", "released"] as const)(
+    "takes the warbond page price when the index price of a %s booster is not known yet",
+    async (state) => {
+      await fromBaseline();
+
+      const report = await run(
+        "2026-12-07T02:28:00Z",
+        new UnpricedBoosterSource({ state }),
+        false,
+        ["boosters"],
+      );
+      expect(report).toMatchObject({ ok: true, failure: null });
+      expect(report.warnings).not.toContain("boosters/firebomb-hellpods: price not announced");
+      const file = JSON.parse(
+        await readFile(join(dataDir, "v1", "boosters", "firebomb-hellpods.json"), "utf8"),
+      );
+      // Rule 1's second account of the price: the warbond page table lists it for 60 medals.
+      expect(file.data).toMatchObject({
+        upcoming: state === "announced",
+        source: { type: "warbond", page: 3, cost: { currency: "medals", amount: 60 } },
+      });
+    },
+  );
+
+  it("warns when no page prices an announced booster yet", async () => {
     await fromBaseline();
 
-    const report = await run("2026-12-07T02:28:00Z", new UnpricedBoosterSource(), false, [
-      "boosters",
-    ]);
+    const report = await run(
+      "2026-12-07T02:28:00Z",
+      new UnpricedBoosterSource({ warbond: "unknown" }),
+      false,
+      ["boosters"],
+    );
     expect(report).toMatchObject({ ok: true, failure: null });
     expect(report.warnings).toContain("boosters/firebomb-hellpods: price not announced");
     const file = JSON.parse(
       await readFile(join(dataDir, "v1", "boosters", "firebomb-hellpods.json"), "utf8"),
     );
-    // Rule 1: the warbond page table still prices it, so the published cost comes from there.
+    // The scrape leaves the cost null; rule 1 then takes the published warbond row's price,
+    // since this run did not scrape the warbonds.
     expect(file.data).toMatchObject({
       upcoming: true,
-      source: { type: "warbond", cost: { currency: "medals", amount: 60 } },
+      source: { type: "warbond", page: 3, cost: { currency: "medals", amount: 60 } },
     });
   });
 
-  it("still fails on a released booster without a price", async () => {
+  it("still fails on a released booster no page prices", async () => {
     await fromBaseline();
 
-    const report = await run("2026-12-07T02:28:00Z", new UnpricedBoosterSource("released"), false, [
-      "boosters",
-    ]);
+    const report = await run(
+      "2026-12-07T02:28:00Z",
+      new UnpricedBoosterSource({ state: "released", warbond: "unknown" }),
+      false,
+      ["boosters"],
+    );
     expect(report).toMatchObject({
       ok: false,
       failure: {

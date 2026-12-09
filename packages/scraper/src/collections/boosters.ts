@@ -1,4 +1,4 @@
-import { Booster, slugify } from "@hd2/schemas";
+import { Booster, type Cost, slugify } from "@hd2/schemas";
 import { z } from "zod";
 import { NormalizeError } from "../errors.ts";
 import type { ImageRequest } from "../images/attach.ts";
@@ -10,12 +10,17 @@ import {
   parseBoostersIndex,
   type RawBoosterRow,
 } from "../parsers/boosters-index.ts";
-import { findItemPage, parseWarbondPage, type RawWarbondPage } from "../parsers/warbond-page.ts";
+import type { RawCost } from "../parsers/raw.ts";
+import { findItem, parseWarbondPage, type RawWarbondPage } from "../parsers/warbond-page.ts";
 import { flagsFromCategories, isUpcoming } from "../wiki/page.ts";
 import { wikiUrl } from "../wiki/title.ts";
 import type { CollectionPipeline, ScrapeContext } from "./types.ts";
 
 // `/wiki/Boosters` rows + each booster's lead paragraph (arch §4.3, §5.4).
+
+/** `?? Medals`: the cell names the currency but not the amount yet (FRV Support boosters,
+ *  2026-12-09). An empty cell, `N/A` or `Free` are amounts parseCost reads. */
+const priceUnknown = (cost: RawCost) => cost.currency !== null && !/\d|free/i.test(cost.text);
 
 export const boostersPipeline: CollectionPipeline<"boosters"> = {
   collection: "boosters",
@@ -27,12 +32,8 @@ export const boostersPipeline: CollectionPipeline<"boosters"> = {
     const warbondPages = new Map<string, RawWarbondPage>();
     const warnings: string[] = [];
 
-    // Rule 3 page order: href anchor, then the warbond page table that lists the booster.
-    const pageOf = async (row: RawBoosterRow, titles: readonly string[]): Promise<number> => {
-      const fromAnchor = pageFromAnchor(row.warbond.anchor);
-      if (fromAnchor !== null) {
-        return fromAnchor;
-      }
+    /** The warbond page table row that lists the booster, read once per warbond page. */
+    const listedOn = async (row: RawBoosterRow, titles: readonly string[]) => {
       let warbond = warbondPages.get(row.warbond.title);
       if (!warbond) {
         const page = await source.page(row.warbond.title);
@@ -40,12 +41,47 @@ export const boostersPipeline: CollectionPipeline<"boosters"> = {
         warbondPages.set(row.warbond.title, warbond);
       }
       for (const title of titles) {
-        const found = findItemPage(warbond, title, "Booster");
-        if (found !== null) {
-          return found;
+        const found = findItem(warbond, title, "Booster");
+        if (found) {
+          return { url: wikiUrl(warbond.title), ...found };
         }
       }
-      throw new NormalizeError(index.url, row.name, `no page lists it on ${row.warbond.title}`);
+      return null;
+    };
+
+    /**
+     * Rule 3 page order: the href anchor, then the warbond page table that lists the booster.
+     * That table is also rule 1's second account of the price, and the one the index falls back
+     * on while it still says `?? Medals`; an upcoming booster neither prices gets a null cost
+     * and a warning, a released one fails.
+     */
+    const sourceOf = async (
+      row: RawBoosterRow,
+      titles: readonly string[],
+      item: { id: string; upcoming: boolean },
+    ): Promise<{ page: number; cost: Cost | null }> => {
+      const anchorPage = pageFromAnchor(row.warbond.anchor);
+      const unknown = priceUnknown(row.price);
+      if (anchorPage !== null && !unknown) {
+        return { page: anchorPage, cost: parseCost(row.price, index.url) };
+      }
+      const listed = await listedOn(row, titles);
+      const page = anchorPage ?? listed?.page ?? null;
+      if (page === null) {
+        throw new NormalizeError(index.url, row.name, `no page lists it on ${row.warbond.title}`);
+      }
+      if (!unknown) {
+        return { page, cost: parseCost(row.price, index.url) };
+      }
+      if (listed && !priceUnknown(listed.item.cost)) {
+        return { page, cost: parseCost(listed.item.cost, listed.url) };
+      }
+      if (item.upcoming) {
+        warnings.push(`boosters/${item.id}: price not announced`);
+        return { page, cost: null };
+      }
+      // Nothing prices a released booster: fail on the index cell the wiki left unknown.
+      return { page, cost: parseCost(row.price, index.url) };
     };
 
     const entities: Booster[] = [];
@@ -55,11 +91,7 @@ export const boostersPipeline: CollectionPipeline<"boosters"> = {
       const raw = parseBoosterPage(page.html, { url: page.url });
       const id = idLock.resolve("boosters", raw.title, row.name);
       const upcoming = isUpcoming(raw.categories);
-      // An announced booster can list `?? Medals` until its price is known.
-      const priceKnown = /\d|^free$/i.test(row.price.text.trim());
-      if (!priceKnown && upcoming) {
-        warnings.push(`boosters/${id}: price not announced`);
-      }
+      const resolved = await sourceOf(row, [raw.title, row.page.title], { id, upcoming });
       const draft = {
         id,
         slug: slugify(row.name),
@@ -78,8 +110,8 @@ export const boostersPipeline: CollectionPipeline<"boosters"> = {
           type: "warbond",
           label: row.warbond.label,
           warbondId: warbonds.resolve(row.warbond, row.warbond.label, index.url),
-          page: await pageOf(row, [raw.title, row.page.title]),
-          cost: !priceKnown && upcoming ? null : parseCost(row.price, index.url),
+          page: resolved.page,
+          cost: resolved.cost,
           rotating: null,
         },
       };
