@@ -1,50 +1,50 @@
 {
   "apiVersion": "v1",
-  "dataVersion": "2026-12-07.33811546",
-  "generatedAt": "2026-12-07T11:37:51Z",
+  "dataVersion": "2026-12-09.a4380f24",
+  "generatedAt": "2026-12-09T20:23:08Z",
   "source": {
     "name": "The Helldivers Wiki",
     "url": "https://helldivers.wiki.gg"
   },
   "collections": {
     "armor-sets": {
-      "count": 115
+      "count": 117
     },
     "armors": {
-      "count": 115
+      "count": 117
     },
     "boosters": {
       "count": 23
     },
     "capes": {
-      "count": 96
+      "count": 98
     },
     "emotes": {
       "count": 51
     },
     "helmets": {
-      "count": 116
+      "count": 118
     },
     "passives": {
-      "count": 32
+      "count": 33
     },
     "patterns": {
       "count": 30
     },
     "player-cards": {
-      "count": 82
+      "count": 84
     },
     "stratagems": {
-      "count": 119
+      "count": 121
     },
     "titles": {
       "count": 59
     },
     "warbonds": {
-      "count": 27
+      "count": 28
     },
     "weapon-traits": {
-      "count": 28
+      "count": 30
     },
     "weapons": {
       "count": 109

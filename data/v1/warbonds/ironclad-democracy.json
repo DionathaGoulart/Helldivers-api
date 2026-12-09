@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-07.33811546",
-    "generatedAt": "2026-12-07T11:37:51Z",
+    "dataVersion": "2026-12-09.a4380f24",
+    "generatedAt": "2026-12-09T20:23:08Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -19,7 +19,7 @@
     ],
     "description": "Ironclad Democracy is a Premium Warbond available for 1,000 Super Credits in the Warbonds tab of the Acquisition Center.",
     "image": {
-      "url": "/images/v1/warbonds/ironclad-democracy.f6ff792b.webp",
+      "url": "/images/v1/warbonds/ironclad-democracy.436a2cc3.webp",
       "width": 1024,
       "height": 512,
       "wikiFile": "Ironclad_Democracy_Premium_Warbond_Cover.png"
@@ -198,19 +198,6 @@
             }
           },
           {
-            "name": "Surplus EAT Allocation",
-            "wikiType": "Booster",
-            "ref": {
-              "collection": "boosters",
-              "id": "surplus-eat-allocation",
-              "variant": null
-            },
-            "cost": {
-              "currency": "medals",
-              "amount": 55
-            }
-          },
-          {
             "name": "Shroud of the Juggernaut",
             "wikiType": "Cape",
             "ref": {
@@ -234,6 +221,19 @@
             "cost": {
               "currency": "medals",
               "amount": 7
+            }
+          },
+          {
+            "name": "Integrated Extinguishers",
+            "wikiType": "Booster",
+            "ref": {
+              "collection": "boosters",
+              "id": "integrated-extinguishers",
+              "variant": null
+            },
+            "cost": {
+              "currency": "medals",
+              "amount": 55
             }
           },
           {
@@ -303,6 +303,19 @@
             }
           },
           {
+            "name": "Surplus EAT Allocation",
+            "wikiType": "Booster",
+            "ref": {
+              "collection": "boosters",
+              "id": "surplus-eat-allocation",
+              "variant": null
+            },
+            "cost": {
+              "currency": "medals",
+              "amount": 65
+            }
+          },
+          {
             "name": "Executive Onyx",
             "wikiType": "Pattern",
             "ref": {
@@ -326,19 +339,6 @@
             "cost": {
               "currency": "medals",
               "amount": 20
-            }
-          },
-          {
-            "name": "Integrated Extinguishers",
-            "wikiType": "Booster",
-            "ref": {
-              "collection": "boosters",
-              "id": "integrated-extinguishers",
-              "variant": null
-            },
-            "cost": {
-              "currency": "medals",
-              "amount": 65
             }
           }
         ]

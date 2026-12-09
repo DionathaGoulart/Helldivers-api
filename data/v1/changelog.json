@@ -1,15 +1,713 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-07.33811546",
-    "generatedAt": "2026-12-07T11:37:51Z",
-    "count": 59,
+    "dataVersion": "2026-12-09.a4380f24",
+    "generatedAt": "2026-12-09T20:23:08Z",
+    "count": 60,
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
     }
   },
   "data": [
+    {
+      "dataVersion": "2026-12-09.a4380f24",
+      "date": "2026-12-09",
+      "summary": {
+        "added": 16,
+        "changed": 53,
+        "removed": 0
+      },
+      "changes": [
+        {
+          "collection": "warbonds",
+          "id": "borderline-justice",
+          "kind": "changed",
+          "paths": [
+            "pages[0].items[1].wikiType"
+          ]
+        },
+        {
+          "collection": "warbonds",
+          "id": "desert-legionnaires",
+          "kind": "added"
+        },
+        {
+          "collection": "warbonds",
+          "id": "helldrivers",
+          "kind": "changed",
+          "paths": [
+            "upcoming",
+            "image.url",
+            "image.height",
+            "wiki.flags",
+            "medalsAllPages",
+            "medalsAllItems",
+            "pages[0].items[0].name",
+            "pages[0].items[0].wikiType",
+            "pages[0].items[0].ref",
+            "pages[0].items[0].cost",
+            "pages[0].items[1].name",
+            "pages[0].items[1].wikiType",
+            "pages[0].items[1].ref",
+            "pages[0].items[1].cost",
+            "pages[0].items[2].wikiType",
+            "pages[0].items[2].ref.collection",
+            "pages[0].items[2].cost",
+            "pages[0].items[3].wikiType",
+            "pages[0].items[3].ref.collection",
+            "pages[0].items[3].cost",
+            "pages[0].items[4].name",
+            "pages[0].items[4].wikiType",
+            "pages[0].items[4].ref",
+            "pages[0].items[4].cost",
+            "pages[0].items[5].name",
+            "pages[0].items[5].wikiType",
+            "pages[0].items[5].ref",
+            "pages[0].items[5].cost",
+            "pages[0].items[6].name",
+            "pages[0].items[6].wikiType",
+            "pages[0].items[6].ref",
+            "pages[0].items[6].cost",
+            "pages[0].items[7].name",
+            "pages[0].items[7].wikiType",
+            "pages[0].items[7].ref.collection",
+            "pages[0].items[7].ref.id",
+            "pages[0].items[7].cost",
+            "pages[1].items[0].name",
+            "pages[1].items[0].wikiType",
+            "pages[1].items[0].ref",
+            "pages[1].items[0].cost",
+            "pages[1].items[1].name",
+            "pages[1].items[1].wikiType",
+            "pages[1].items[1].ref",
+            "pages[1].items[1].cost",
+            "pages[1].items[2].name",
+            "pages[1].items[2].wikiType",
+            "pages[1].items[2].ref.collection",
+            "pages[1].items[2].ref.id",
+            "pages[1].items[2].cost",
+            "pages[1].items[3].name",
+            "pages[1].items[3].wikiType",
+            "pages[1].items[3].ref.collection",
+            "pages[1].items[3].ref.id",
+            "pages[1].items[3].cost",
+            "pages[1].items[4].name",
+            "pages[1].items[4].wikiType",
+            "pages[1].items[4].ref.collection",
+            "pages[1].items[4].ref.id",
+            "pages[1].items[4].cost",
+            "pages[1].items[5].name",
+            "pages[1].items[5].wikiType",
+            "pages[1].items[5].ref.collection",
+            "pages[1].items[5].ref.id",
+            "pages[1].items[5].cost",
+            "pages[1].items[6].name",
+            "pages[1].items[6].wikiType",
+            "pages[1].items[6].ref",
+            "pages[1].items[6].cost",
+            "pages[1].items[7].name",
+            "pages[1].items[7].wikiType",
+            "pages[1].items[7].ref.collection",
+            "pages[1].items[7].ref.id",
+            "pages[1].items[7].cost"
+          ]
+        },
+        {
+          "collection": "warbonds",
+          "id": "ironclad-democracy",
+          "kind": "changed",
+          "paths": [
+            "pages[1].items[4].name",
+            "pages[1].items[4].wikiType",
+            "pages[1].items[4].ref.collection",
+            "pages[1].items[4].ref.id",
+            "pages[1].items[4].cost.amount",
+            "pages[1].items[5].wikiType",
+            "pages[1].items[5].ref.collection",
+            "pages[1].items[5].cost.amount",
+            "pages[1].items[6].name",
+            "pages[1].items[6].wikiType",
+            "pages[1].items[6].ref.collection",
+            "pages[1].items[6].ref.id",
+            "pages[1].items[6].cost.amount",
+            "pages[2].items[4].name",
+            "pages[2].items[4].wikiType",
+            "pages[2].items[4].ref.collection",
+            "pages[2].items[4].ref.id",
+            "pages[2].items[4].ref.variant",
+            "pages[2].items[4].cost.amount",
+            "pages[2].items[5].name",
+            "pages[2].items[5].wikiType",
+            "pages[2].items[5].ref.collection",
+            "pages[2].items[5].ref.id",
+            "pages[2].items[5].ref.variant",
+            "pages[2].items[5].cost.amount",
+            "pages[2].items[6].name",
+            "pages[2].items[6].wikiType",
+            "pages[2].items[6].ref.collection",
+            "pages[2].items[6].ref.id",
+            "pages[2].items[6].cost.amount"
+          ]
+        },
+        {
+          "collection": "weapons",
+          "id": "las-13-trident",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapons",
+          "id": "p-4-senator",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags",
+            "firearm.spareMagazines",
+            "firearm.startingMagazines",
+            "firearm.magazinesFromSupply",
+            "firearm.magazinesFromAmmoBox",
+            "statsRaw[\"Spare Rounds\"]",
+            "statsRaw[\"Supply Box Refill\"]",
+            "statsRaw[\"Ammo Box Refill\"]",
+            "statsRaw[\"P-4 SENATOR › Spare Rounds\"]",
+            "statsRaw[\"P-4 SENATOR › Starting Rounds\"]",
+            "statsRaw[\"P-4 SENATOR › Rounds from Supply\"]",
+            "statsRaw[\"P-4 SENATOR › Rounds from Ammo Box\"]"
+          ]
+        },
+        {
+          "collection": "weapons",
+          "id": "sg-20-halt",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "a-las-98-laser-sentry",
+          "kind": "changed",
+          "paths": [
+            "statsRaw[\"LASER SENTRY B › Beam › Beam Max Falloff\"]"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "b-100-portable-hellbomb",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "b-md-c4-pack",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "bom-30-stone-burner",
+          "kind": "added"
+        },
+        {
+          "collection": "stratagems",
+          "id": "cqc-20-breaching-hammer",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags",
+            "attacks[1].area.innerRadiusM",
+            "statsRaw[\"CQC-20 BREACHING HAMMER IE › Area of Effect › Inner Radius\"]"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "cqc-9-defoliation-tool",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags",
+            "attacks[0].damage.durable",
+            "statsRaw[\"CQC-9 DEFOLIATION TOOL_dm › Damage › vs. Durable\"]"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "di-2-shield-piercer",
+          "kind": "added"
+        },
+        {
+          "collection": "stratagems",
+          "id": "eat-700-expendable-napalm",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags",
+            "cooldownS",
+            "cooldownVariants[0].seconds",
+            "cooldownVariants[1].seconds",
+            "cooldownVariants[2].seconds",
+            "statsRaw[\"Base Cooldown\"]",
+            "statsRaw[\"General › Cooldown › Standard\"]",
+            "statsRaw[\"General › Cooldown › With Morale Augmentation\"]",
+            "statsRaw[\"General › Cooldown › With Streamlined Request Process\"]",
+            "statsRaw[\"General › Cooldown › With All Upgrades\"]"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "las-44-nova",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "lift-182-warp-pack",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "lift-850-jump-pack",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "lift-860-hover-pack",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "m-102-gunner-frv",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags",
+            "statsRaw[\"GUNNER FRV › SWP HEAVY MACHINE GUN › Drift Recoil\"]",
+            "statsRaw[\"GUNNER FRV › SWP HEAVY MACHINE GUN › Climb Recoil\"]",
+            "statsRaw[\"GUNNER FRV › SWP HEAVY MACHINE GUN › Spare Magazines\"]",
+            "statsRaw[\"GUNNER FRV › SWP HEAVY MACHINE GUN › Starting Magazines\"]"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "ms-11-solo-silo",
+          "kind": "changed",
+          "paths": [
+            "description",
+            "wiki.flags",
+            "traitIds",
+            "statsRaw.Traits",
+            "statsRaw[\"Weapon Category\"]"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "orbital-laser",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "orbital-railcannon-strike",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "armors",
+          "id": "kdm-73-dragoon",
+          "kind": "changed",
+          "paths": [
+            "upcoming",
+            "description",
+            "image",
+            "source.cost"
+          ]
+        },
+        {
+          "collection": "armors",
+          "id": "kdm-763-pacesetter",
+          "kind": "changed",
+          "paths": [
+            "upcoming",
+            "description",
+            "image",
+            "source.cost"
+          ]
+        },
+        {
+          "collection": "armors",
+          "id": "ps-01-interplanetary-soldier",
+          "kind": "added"
+        },
+        {
+          "collection": "armors",
+          "id": "ps-26-death-commando",
+          "kind": "added"
+        },
+        {
+          "collection": "helmets",
+          "id": "kdm-73-dragoon",
+          "kind": "changed",
+          "paths": [
+            "upcoming",
+            "image",
+            "source.cost"
+          ]
+        },
+        {
+          "collection": "helmets",
+          "id": "kdm-763-pacesetter",
+          "kind": "changed",
+          "paths": [
+            "upcoming",
+            "image",
+            "source.cost"
+          ]
+        },
+        {
+          "collection": "helmets",
+          "id": "ps-01-interplanetary-soldier",
+          "kind": "added"
+        },
+        {
+          "collection": "helmets",
+          "id": "ps-26-death-commando",
+          "kind": "added"
+        },
+        {
+          "collection": "capes",
+          "id": "conquerors-mantle",
+          "kind": "added"
+        },
+        {
+          "collection": "capes",
+          "id": "herald-of-death",
+          "kind": "added"
+        },
+        {
+          "collection": "capes",
+          "id": "mimetic-mesh",
+          "kind": "changed",
+          "paths": [
+            "image.url",
+            "image.width",
+            "image.height",
+            "image.wikiFile"
+          ]
+        },
+        {
+          "collection": "capes",
+          "id": "podium-of-prosperity",
+          "kind": "changed",
+          "paths": [
+            "upcoming",
+            "image",
+            "source.cost"
+          ]
+        },
+        {
+          "collection": "capes",
+          "id": "vector-of-victory",
+          "kind": "changed",
+          "paths": [
+            "upcoming",
+            "image",
+            "source.cost"
+          ]
+        },
+        {
+          "collection": "armor-sets",
+          "id": "kdm-73-dragoon",
+          "kind": "changed",
+          "paths": [
+            "upcoming"
+          ]
+        },
+        {
+          "collection": "armor-sets",
+          "id": "kdm-763-pacesetter",
+          "kind": "changed",
+          "paths": [
+            "upcoming"
+          ]
+        },
+        {
+          "collection": "armor-sets",
+          "id": "ps-01-interplanetary-soldier",
+          "kind": "added"
+        },
+        {
+          "collection": "armor-sets",
+          "id": "ps-26-death-commando",
+          "kind": "added"
+        },
+        {
+          "collection": "boosters",
+          "id": "frv-support-gunner",
+          "kind": "changed",
+          "paths": [
+            "upcoming",
+            "description",
+            "source.cost"
+          ]
+        },
+        {
+          "collection": "boosters",
+          "id": "frv-support-incinerator",
+          "kind": "changed",
+          "paths": [
+            "upcoming",
+            "description",
+            "source.page",
+            "source.cost"
+          ]
+        },
+        {
+          "collection": "boosters",
+          "id": "frv-support-supply",
+          "kind": "changed",
+          "paths": [
+            "upcoming",
+            "description",
+            "source.cost"
+          ]
+        },
+        {
+          "collection": "boosters",
+          "id": "integrated-extinguishers",
+          "kind": "changed",
+          "paths": [
+            "source.page",
+            "source.cost.amount"
+          ]
+        },
+        {
+          "collection": "boosters",
+          "id": "surplus-eat-allocation",
+          "kind": "changed",
+          "paths": [
+            "source.page",
+            "source.cost.amount"
+          ]
+        },
+        {
+          "collection": "passives",
+          "id": "personal-shield",
+          "kind": "added"
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "explosive",
+          "kind": "changed",
+          "paths": [
+            "stratagemIds"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "guided",
+          "kind": "changed",
+          "paths": [
+            "stratagemIds"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "hellpod",
+          "kind": "changed",
+          "paths": [
+            "stratagemIds"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "laser-guided",
+          "kind": "added"
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "support-weapon",
+          "kind": "changed",
+          "paths": [
+            "stratagemIds[10]",
+            "stratagemIds[11]",
+            "stratagemIds[12]",
+            "stratagemIds[13]",
+            "stratagemIds[14]",
+            "stratagemIds[15]",
+            "stratagemIds[16]",
+            "stratagemIds[17]",
+            "stratagemIds[18]",
+            "stratagemIds[19]",
+            "stratagemIds[20]",
+            "stratagemIds[21]",
+            "stratagemIds[22]",
+            "stratagemIds[23]",
+            "stratagemIds[24]",
+            "stratagemIds[25]",
+            "stratagemIds[26]",
+            "stratagemIds[27]",
+            "stratagemIds[28]"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "utility-item",
+          "kind": "added"
+        },
+        {
+          "collection": "player-cards",
+          "id": "conquerors-mantle",
+          "kind": "added"
+        },
+        {
+          "collection": "player-cards",
+          "id": "herald-of-death",
+          "kind": "added"
+        },
+        {
+          "collection": "player-cards",
+          "id": "podium-of-prosperity",
+          "kind": "changed",
+          "paths": [
+            "upcoming",
+            "image",
+            "source.cost"
+          ]
+        },
+        {
+          "collection": "player-cards",
+          "id": "vector-of-victory",
+          "kind": "changed",
+          "paths": [
+            "upcoming",
+            "image",
+            "source.cost"
+          ]
+        },
+        {
+          "collection": "patterns",
+          "id": "arctic",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "patterns",
+          "id": "arctic-camo",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "patterns",
+          "id": "default",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "patterns",
+          "id": "desert",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "patterns",
+          "id": "desert-camo",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "patterns",
+          "id": "forest",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "patterns",
+          "id": "forest-camo",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "patterns",
+          "id": "helldiver",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "patterns",
+          "id": "night",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "patterns",
+          "id": "urban",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "patterns",
+          "id": "urban-camo",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "patterns",
+          "id": "venus",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "titles",
+          "id": "helldriver",
+          "kind": "changed",
+          "paths": [
+            "image",
+            "source.cost"
+          ]
+        }
+      ]
+    },
     {
       "dataVersion": "2026-12-07.33811546",
       "date": "2026-12-07",

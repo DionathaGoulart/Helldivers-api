@@ -1,9 +1,9 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-07.33811546",
-    "generatedAt": "2026-12-07T11:37:51Z",
-    "count": 28,
+    "dataVersion": "2026-12-09.a4380f24",
+    "generatedAt": "2026-12-09T20:23:08Z",
+    "count": 30,
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -313,6 +313,7 @@
         "a-m-23-ems-mortar-sentry",
         "a-mls-4x-rocket-sentry",
         "b-100-portable-hellbomb",
+        "bom-30-stone-burner",
         "cqc-20-breaching-hammer",
         "e-gl-21-grenadier-battlement",
         "eagle-110mm-rocket-pods",
@@ -366,6 +367,7 @@
         "p-92-warrant"
       ],
       "stratagemIds": [
+        "di-2-shield-piercer",
         "faf-14-spear",
         "sta-x3-wasp-launcher"
       ]
@@ -474,6 +476,7 @@
         "b-1-supply-pack",
         "b-100-portable-hellbomb",
         "b-flam-80-cremator",
+        "bom-30-stone-burner",
         "dark-fluid-vessel",
         "e-at-12-anti-tank-emplacement",
         "e-gl-21-grenadier-battlement",
@@ -531,6 +534,24 @@
         "m-104-incinerator-frv",
         "md-i4-incendiary-mines",
         "orbital-napalm-barrage"
+      ]
+    },
+    {
+      "id": "laser-guided",
+      "slug": "laser-guided",
+      "name": "Laser Guided",
+      "upcoming": false,
+      "aliases": [],
+      "description": null,
+      "image": null,
+      "wiki": {
+        "title": "Equipment Traits",
+        "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Laser_Guided",
+        "flags": []
+      },
+      "weaponIds": [],
+      "stratagemIds": [
+        "ms-11-solo-silo"
       ]
     },
     {
@@ -956,6 +977,7 @@
         "cqc-1-one-true-flag",
         "cqc-20-breaching-hammer",
         "cqc-9-defoliation-tool",
+        "di-2-shield-piercer",
         "eat-17-expendable-anti-tank",
         "eat-411-leveller",
         "eat-700-expendable-napalm",
@@ -974,7 +996,6 @@
         "mg-43-machine-gun",
         "mgx-42-bullet-storm",
         "mls-4x-commando",
-        "ms-11-solo-silo",
         "plas-45-epoch",
         "rl-77-airburst-rocket-launcher",
         "rs-422-railgun",
@@ -1003,6 +1024,24 @@
         "r-72-censor"
       ],
       "stratagemIds": []
+    },
+    {
+      "id": "utility-item",
+      "slug": "utility-item",
+      "name": "Utility Item",
+      "upcoming": false,
+      "aliases": [],
+      "description": null,
+      "image": null,
+      "wiki": {
+        "title": "Equipment Traits",
+        "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Utility_Item",
+        "flags": []
+      },
+      "weaponIds": [],
+      "stratagemIds": [
+        "ms-11-solo-silo"
+      ]
     },
     {
       "id": "vehicle",

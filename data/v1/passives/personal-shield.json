@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "apiVersion": "v1",
+    "dataVersion": "2026-12-09.a4380f24",
+    "generatedAt": "2026-12-09T20:23:08Z",
+    "source": {
+      "name": "The Helldivers Wiki",
+      "url": "https://helldivers.wiki.gg"
+    }
+  },
+  "data": {
+    "id": "personal-shield",
+    "slug": "personal-shield",
+    "name": "Personal Shield",
+    "upcoming": false,
+    "aliases": [],
+    "description": "Fear is the mind killer. Armored by these, you must not fear because both are protected by the Personal Shield passive. However, take caution: firing the CE-96 Lasgun on a Personal Shield wearer may result in an undesired frequency harmonization that causes a sub-atomic reaction.",
+    "image": {
+      "url": "/images/v1/passives/personal-shield.8415b658.webp",
+      "width": 256,
+      "height": 256,
+      "wikiFile": "Personal_Shield_Armor_Passive_Icon.svg"
+    },
+    "wiki": {
+      "title": "Personal Shield",
+      "url": "https://helldivers.wiki.gg/wiki/Personal_Shield",
+      "flags": []
+    },
+    "effects": [
+      "Fear is the mind killer. Armored by these, you must not fear because both are protected by the Personal Shield passive. However, take caution: firing the CE-96 Lasgun on a Personal Shield wearer may result in an undesired frequency harmonization that causes a sub-atomic reaction."
+    ],
+    "armorIds": [
+      "ps-01-interplanetary-soldier",
+      "ps-26-death-commando"
+    ]
+  }
+}

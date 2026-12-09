@@ -1,9 +1,9 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-07.33811546",
-    "generatedAt": "2026-12-07T11:37:51Z",
-    "count": 116,
+    "dataVersion": "2026-12-09.a4380f24",
+    "generatedAt": "2026-12-09T20:23:08Z",
+    "count": 118,
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -2436,10 +2436,15 @@
       "id": "kdm-73-dragoon",
       "slug": "kdm-73-dragoon",
       "name": "KDM-73 Dragoon",
-      "upcoming": true,
+      "upcoming": false,
       "aliases": [],
       "description": null,
-      "image": null,
+      "image": {
+        "url": "/images/v1/helmets/kdm-73-dragoon.cdcf7db1.webp",
+        "width": 512,
+        "height": 512,
+        "wikiFile": "KDM-73_Dragoon_Helmet_Render.png"
+      },
       "wiki": {
         "title": "KDM-73 Dragoon",
         "url": "https://helldivers.wiki.gg/wiki/KDM-73_Dragoon",
@@ -2455,7 +2460,10 @@
         "label": "Helldrivers",
         "warbondId": "helldrivers",
         "page": 2,
-        "cost": null,
+        "cost": {
+          "currency": "medals",
+          "amount": 45
+        },
         "rotating": null
       }
     },
@@ -2463,10 +2471,15 @@
       "id": "kdm-763-pacesetter",
       "slug": "kdm-763-pacesetter",
       "name": "KDM-763 Pacesetter",
-      "upcoming": true,
+      "upcoming": false,
       "aliases": [],
       "description": null,
-      "image": null,
+      "image": {
+        "url": "/images/v1/helmets/kdm-763-pacesetter.e788f96a.webp",
+        "width": 512,
+        "height": 512,
+        "wikiFile": "KDM-763_Pacesetter_Helmet_Render.png"
+      },
       "wiki": {
         "title": "KDM-763 Pacesetter",
         "url": "https://helldivers.wiki.gg/wiki/KDM-763_Pacesetter",
@@ -2482,7 +2495,10 @@
         "label": "Helldrivers",
         "warbondId": "helldrivers",
         "page": 1,
-        "cost": null,
+        "cost": {
+          "currency": "medals",
+          "amount": 30
+        },
         "rotating": null
       }
     },
@@ -2681,6 +2697,60 @@
           "currency": "medals",
           "amount": 30
         },
+        "rotating": null
+      }
+    },
+    {
+      "id": "ps-01-interplanetary-soldier",
+      "slug": "ps-01-interplanetary-soldier",
+      "name": "PS-01 Interplanetary Soldier",
+      "upcoming": true,
+      "aliases": [],
+      "description": null,
+      "image": null,
+      "wiki": {
+        "title": "PS-01 Interplanetary Soldier",
+        "url": "https://helldivers.wiki.gg/wiki/PS-01_Interplanetary_Soldier",
+        "flags": [
+          "broken_file_links"
+        ]
+      },
+      "setIds": [
+        "ps-01-interplanetary-soldier"
+      ],
+      "source": {
+        "type": "warbond",
+        "label": "Desert Legionnaires",
+        "warbondId": "desert-legionnaires",
+        "page": 2,
+        "cost": null,
+        "rotating": null
+      }
+    },
+    {
+      "id": "ps-26-death-commando",
+      "slug": "ps-26-death-commando",
+      "name": "PS-26 Death Commando",
+      "upcoming": true,
+      "aliases": [],
+      "description": null,
+      "image": null,
+      "wiki": {
+        "title": "PS-26 Death Commando",
+        "url": "https://helldivers.wiki.gg/wiki/PS-26_Death_Commando",
+        "flags": [
+          "broken_file_links"
+        ]
+      },
+      "setIds": [
+        "ps-26-death-commando"
+      ],
+      "source": {
+        "type": "warbond",
+        "label": "Desert Legionnaires",
+        "warbondId": "desert-legionnaires",
+        "page": 1,
+        "cost": null,
         "rotating": null
       }
     },

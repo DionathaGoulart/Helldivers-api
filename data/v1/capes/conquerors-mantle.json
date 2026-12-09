@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "apiVersion": "v1",
+    "dataVersion": "2026-12-09.a4380f24",
+    "generatedAt": "2026-12-09T20:23:08Z",
+    "source": {
+      "name": "The Helldivers Wiki",
+      "url": "https://helldivers.wiki.gg"
+    }
+  },
+  "data": {
+    "id": "conquerors-mantle",
+    "slug": "conquerors-mantle",
+    "name": "Conqueror's Mantle",
+    "upcoming": true,
+    "aliases": [],
+    "description": "Conqueror's Mantle is a cape and a player card in Helldivers 2.",
+    "image": null,
+    "wiki": {
+      "title": "Conqueror's Mantle",
+      "url": "https://helldivers.wiki.gg/wiki/Conqueror's_Mantle",
+      "flags": []
+    },
+    "setIds": [
+      "ps-01-interplanetary-soldier"
+    ],
+    "playerCardId": "conquerors-mantle",
+    "source": {
+      "type": "warbond",
+      "label": "Desert Legionnaires",
+      "warbondId": "desert-legionnaires",
+      "page": 2,
+      "cost": null,
+      "rotating": null
+    }
+  }
+}

@@ -1,9 +1,9 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-07.33811546",
-    "generatedAt": "2026-12-07T11:37:51Z",
-    "count": 115,
+    "dataVersion": "2026-12-09.a4380f24",
+    "generatedAt": "2026-12-09T20:23:08Z",
+    "count": 117,
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -1262,7 +1262,7 @@
       "id": "kdm-73-dragoon",
       "slug": "kdm-73-dragoon",
       "name": "KDM-73 Dragoon",
-      "upcoming": true,
+      "upcoming": false,
       "wiki": {
         "title": "KDM-73 Dragoon",
         "url": "https://helldivers.wiki.gg/wiki/KDM-73_Dragoon",
@@ -1282,7 +1282,7 @@
       "id": "kdm-763-pacesetter",
       "slug": "kdm-763-pacesetter",
       "name": "KDM-763 Pacesetter",
-      "upcoming": true,
+      "upcoming": false,
       "wiki": {
         "title": "KDM-763 Pacesetter",
         "url": "https://helldivers.wiki.gg/wiki/KDM-763_Pacesetter",
@@ -1401,6 +1401,46 @@
       "capeLink": {
         "method": "warbond_page",
         "evidence": "viper-commandos page 1 lists exactly one armor (PH-9 Predator) and one cape (Mark of the Crimson Fang)"
+      }
+    },
+    {
+      "id": "ps-01-interplanetary-soldier",
+      "slug": "ps-01-interplanetary-soldier",
+      "name": "PS-01 Interplanetary Soldier",
+      "upcoming": true,
+      "wiki": {
+        "title": "PS-01 Interplanetary Soldier",
+        "url": "https://helldivers.wiki.gg/wiki/PS-01_Interplanetary_Soldier",
+        "flags": [
+          "broken_file_links"
+        ]
+      },
+      "armorId": "ps-01-interplanetary-soldier",
+      "helmetId": "ps-01-interplanetary-soldier",
+      "capeId": "conquerors-mantle",
+      "capeLink": {
+        "method": "warbond_page",
+        "evidence": "desert-legionnaires page 2 lists exactly one armor (PS-01 Interplanetary Soldier) and one cape (Conqueror's Mantle)"
+      }
+    },
+    {
+      "id": "ps-26-death-commando",
+      "slug": "ps-26-death-commando",
+      "name": "PS-26 Death Commando",
+      "upcoming": true,
+      "wiki": {
+        "title": "PS-26 Death Commando",
+        "url": "https://helldivers.wiki.gg/wiki/PS-26_Death_Commando",
+        "flags": [
+          "broken_file_links"
+        ]
+      },
+      "armorId": "ps-26-death-commando",
+      "helmetId": "ps-26-death-commando",
+      "capeId": "herald-of-death",
+      "capeLink": {
+        "method": "warbond_page",
+        "evidence": "desert-legionnaires page 1 lists exactly one armor (PS-26 Death Commando) and one cape (Herald of Death)"
       }
     },
     {

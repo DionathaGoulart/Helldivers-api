@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-07.33811546",
-    "generatedAt": "2026-12-07T11:37:51Z",
+    "dataVersion": "2026-12-09.a4380f24",
+    "generatedAt": "2026-12-09T20:23:08Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -12,10 +12,15 @@
     "id": "podium-of-prosperity",
     "slug": "podium-of-prosperity",
     "name": "Podium of Prosperity",
-    "upcoming": true,
+    "upcoming": false,
     "aliases": [],
     "description": "Podium of Prosperity is a cape and a player card in Helldivers 2.",
-    "image": null,
+    "image": {
+      "url": "/images/v1/capes/podium-of-prosperity.18e80cfb.webp",
+      "width": 512,
+      "height": 512,
+      "wikiFile": "Podium_of_Prosperity_Cape_Render.png"
+    },
     "wiki": {
       "title": "Podium of Prosperity",
       "url": "https://helldivers.wiki.gg/wiki/Podium_of_Prosperity",
@@ -30,7 +35,10 @@
       "label": "Helldrivers",
       "warbondId": "helldrivers",
       "page": 2,
-      "cost": null,
+      "cost": {
+        "currency": "medals",
+        "amount": 25
+      },
       "rotating": null
     }
   }

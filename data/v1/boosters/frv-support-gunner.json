@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-07.33811546",
-    "generatedAt": "2026-12-07T11:37:51Z",
+    "dataVersion": "2026-12-09.a4380f24",
+    "generatedAt": "2026-12-09T20:23:08Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -12,9 +12,9 @@
     "id": "frv-support-gunner",
     "slug": "frv-support-gunner",
     "name": "FRV Support: Gunner",
-    "upcoming": true,
+    "upcoming": false,
     "aliases": [],
-    "description": "FRV Support: Gunner is a Booster in Helldivers 2. When equipped, a Helldiver squad gets ?? free uses of the M-102 Gunner FRV vehicle per mission.",
+    "description": "FRV Support: Gunner is a Booster in Helldivers 2. When equipped, a Helldiver squad gets unlimited free uses of the M-102 Gunner FRV vehicle per mission, albeit with a shared cooldown among the members of the squad.",
     "image": {
       "url": "/images/v1/boosters/frv-support-gunner.7ea9fca1.webp",
       "width": 256,
@@ -32,7 +32,10 @@
       "label": "Helldrivers Essential",
       "warbondId": "helldrivers",
       "page": 1,
-      "cost": null,
+      "cost": {
+        "currency": "medals",
+        "amount": 45
+      },
       "rotating": null
     }
   }

@@ -1,9 +1,9 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-07.33811546",
-    "generatedAt": "2026-12-07T11:37:51Z",
-    "count": 82,
+    "dataVersion": "2026-12-09.a4380f24",
+    "generatedAt": "2026-12-09T20:23:08Z",
+    "count": 84,
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -348,6 +348,29 @@
           "currency": "medals",
           "amount": 2
         },
+        "rotating": null
+      }
+    },
+    {
+      "id": "conquerors-mantle",
+      "slug": "conquerors-mantle",
+      "name": "Conqueror's Mantle",
+      "upcoming": true,
+      "aliases": [],
+      "description": null,
+      "image": null,
+      "wiki": {
+        "title": "Conqueror's Mantle",
+        "url": "https://helldivers.wiki.gg/wiki/Conqueror's_Mantle",
+        "flags": []
+      },
+      "pairedCapeId": "conquerors-mantle",
+      "source": {
+        "type": "warbond",
+        "label": "Desert Legionnaires",
+        "warbondId": "desert-legionnaires",
+        "page": 2,
+        "cost": null,
         "rotating": null
       }
     },
@@ -939,6 +962,29 @@
           "currency": "medals",
           "amount": 2
         },
+        "rotating": null
+      }
+    },
+    {
+      "id": "herald-of-death",
+      "slug": "herald-of-death",
+      "name": "Herald of Death",
+      "upcoming": true,
+      "aliases": [],
+      "description": null,
+      "image": null,
+      "wiki": {
+        "title": "Herald of Death",
+        "url": "https://helldivers.wiki.gg/wiki/Herald_of_Death",
+        "flags": []
+      },
+      "pairedCapeId": "herald-of-death",
+      "source": {
+        "type": "warbond",
+        "label": "Desert Legionnaires",
+        "warbondId": "desert-legionnaires",
+        "page": 1,
+        "cost": null,
         "rotating": null
       }
     },
@@ -1568,10 +1614,15 @@
       "id": "podium-of-prosperity",
       "slug": "podium-of-prosperity",
       "name": "Podium of Prosperity",
-      "upcoming": true,
+      "upcoming": false,
       "aliases": [],
       "description": null,
-      "image": null,
+      "image": {
+        "url": "/images/v1/player-cards/podium-of-prosperity.da9410d3.webp",
+        "width": 256,
+        "height": 512,
+        "wikiFile": "Podium_of_Prosperity_Player_Card_Icon.png"
+      },
       "wiki": {
         "title": "Podium of Prosperity",
         "url": "https://helldivers.wiki.gg/wiki/Podium_of_Prosperity",
@@ -1583,7 +1634,10 @@
         "label": "Helldrivers",
         "warbondId": "helldrivers",
         "page": 2,
-        "cost": null,
+        "cost": {
+          "currency": "medals",
+          "amount": 7
+        },
         "rotating": null
       }
     },
@@ -2332,10 +2386,15 @@
       "id": "vector-of-victory",
       "slug": "vector-of-victory",
       "name": "Vector of Victory",
-      "upcoming": true,
+      "upcoming": false,
       "aliases": [],
       "description": null,
-      "image": null,
+      "image": {
+        "url": "/images/v1/player-cards/vector-of-victory.ded9baad.webp",
+        "width": 256,
+        "height": 512,
+        "wikiFile": "Vector_of_Victory_Player_Card_Icon.png"
+      },
       "wiki": {
         "title": "Vector of Victory",
         "url": "https://helldivers.wiki.gg/wiki/Vector_of_Victory",
@@ -2347,7 +2406,10 @@
         "label": "Helldrivers",
         "warbondId": "helldrivers",
         "page": 1,
-        "cost": null,
+        "cost": {
+          "currency": "medals",
+          "amount": 2
+        },
         "rotating": null
       }
     },

@@ -1,9 +1,9 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-07.33811546",
-    "generatedAt": "2026-12-07T11:37:51Z",
-    "count": 115,
+    "dataVersion": "2026-12-09.a4380f24",
+    "generatedAt": "2026-12-09T20:23:08Z",
+    "count": 117,
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -2768,10 +2768,15 @@
       "id": "kdm-73-dragoon",
       "slug": "kdm-73-dragoon",
       "name": "KDM-73 Dragoon",
-      "upcoming": true,
+      "upcoming": false,
       "aliases": [],
-      "description": "KDM-73 Dragoon is a set of Medium Armor in Helldivers 2.",
-      "image": null,
+      "description": "Issued to the rapid-response enforcement wings of the Ministry of Prosperity. This armor provides the structural integrity necessary for aggressive pursuit maneuvers and the forceful redirection of traffic—whether civilian, military, dissident or hostile.",
+      "image": {
+        "url": "/images/v1/armors/kdm-73-dragoon.cb149785.webp",
+        "width": 512,
+        "height": 512,
+        "wikiFile": "KDM-73_Dragoon_Armor_Render.png"
+      },
       "wiki": {
         "title": "KDM-73 Dragoon",
         "url": "https://helldivers.wiki.gg/wiki/KDM-73_Dragoon",
@@ -2792,7 +2797,10 @@
         "label": "Helldrivers",
         "warbondId": "helldrivers",
         "page": 2,
-        "cost": null,
+        "cost": {
+          "currency": "medals",
+          "amount": 55
+        },
         "rotating": null
       }
     },
@@ -2800,10 +2808,15 @@
       "id": "kdm-763-pacesetter",
       "slug": "kdm-763-pacesetter",
       "name": "KDM-763 Pacesetter",
-      "upcoming": true,
+      "upcoming": false,
       "aliases": [],
-      "description": "KDM-763 Pacesetter is a set of Light Armor in Helldivers 2.",
-      "image": null,
+      "description": "Streamlined for maximum velocity, this armor was inspired by long-distance couriers who prioritized the delivery of ballots over personal safety, exemplifying our patriotic bonds. Features reinforced joints to withstand the violent transitions between high-speed travel and abrupt, unplanned stops.",
+      "image": {
+        "url": "/images/v1/armors/kdm-763-pacesetter.3c369e88.webp",
+        "width": 512,
+        "height": 512,
+        "wikiFile": "KDM-763_Pacesetter_Armor_Render.png"
+      },
       "wiki": {
         "title": "KDM-763 Pacesetter",
         "url": "https://helldivers.wiki.gg/wiki/KDM-763_Pacesetter",
@@ -2824,7 +2837,10 @@
         "label": "Helldrivers",
         "warbondId": "helldrivers",
         "page": 1,
-        "cost": null,
+        "cost": {
+          "currency": "medals",
+          "amount": 45
+        },
         "rotating": null
       }
     },
@@ -3053,6 +3069,70 @@
           "currency": "medals",
           "amount": 40
         },
+        "rotating": null
+      }
+    },
+    {
+      "id": "ps-01-interplanetary-soldier",
+      "slug": "ps-01-interplanetary-soldier",
+      "name": "PS-01 Interplanetary Soldier",
+      "upcoming": true,
+      "aliases": [],
+      "description": "PS-01 Interplanetary Soldier is a set of Medium Armor in Helldivers 2.",
+      "image": null,
+      "wiki": {
+        "title": "PS-01 Interplanetary Soldier",
+        "url": "https://helldivers.wiki.gg/wiki/PS-01_Interplanetary_Soldier",
+        "flags": [
+          "broken_file_links"
+        ]
+      },
+      "weight": "medium",
+      "armorRating": 100,
+      "speed": 500,
+      "staminaRegen": 100,
+      "passiveId": "personal-shield",
+      "setIds": [
+        "ps-01-interplanetary-soldier"
+      ],
+      "source": {
+        "type": "warbond",
+        "label": "Desert Legionnaires",
+        "warbondId": "desert-legionnaires",
+        "page": 2,
+        "cost": null,
+        "rotating": null
+      }
+    },
+    {
+      "id": "ps-26-death-commando",
+      "slug": "ps-26-death-commando",
+      "name": "PS-26 Death Commando",
+      "upcoming": true,
+      "aliases": [],
+      "description": "PS-26 Death Commando is a set of Light Armor in Helldivers 2.",
+      "image": null,
+      "wiki": {
+        "title": "PS-26 Death Commando",
+        "url": "https://helldivers.wiki.gg/wiki/PS-26_Death_Commando",
+        "flags": [
+          "broken_file_links"
+        ]
+      },
+      "weight": "light",
+      "armorRating": 50,
+      "speed": 550,
+      "staminaRegen": 125,
+      "passiveId": "personal-shield",
+      "setIds": [
+        "ps-26-death-commando"
+      ],
+      "source": {
+        "type": "warbond",
+        "label": "Desert Legionnaires",
+        "warbondId": "desert-legionnaires",
+        "page": 1,
+        "cost": null,
         "rotating": null
       }
     },

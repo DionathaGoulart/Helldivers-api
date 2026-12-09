@@ -301,6 +301,28 @@
     },
     {
       "collection": "warbonds",
+      "id": "desert-legionnaires",
+      "field": "pages[2].items[1].cost",
+      "rule": 1,
+      "chosen": null,
+      "candidates": [
+        {
+          "page": "https://helldivers.wiki.gg/wiki/Desert_Legionnaires_Legendary_Warbond",
+          "location": "Page 3 › BOM-30 Stone Burner",
+          "value": {
+            "currency": "medals",
+            "amount": 0
+          }
+        },
+        {
+          "page": "https://helldivers.wiki.gg/wiki/BOM-30_Stone_Burner",
+          "location": "stratagems/bom-30-stone-burner › source",
+          "value": null
+        }
+      ]
+    },
+    {
+      "collection": "warbonds",
       "id": "entrenched-division",
       "field": "medalsAllItems",
       "rule": 1,
@@ -323,7 +345,7 @@
       "id": "ironclad-democracy",
       "field": "pages[1].items[6]",
       "rule": 12,
-      "chosen": 3,
+      "chosen": 2,
       "candidates": [
         {
           "page": "https://helldivers.wiki.gg/wiki/Ironclad_Democracy_Premium_Warbond",
@@ -337,8 +359,36 @@
         },
         {
           "page": "https://helldivers.wiki.gg/wiki/Ironclad_Democracy_Premium_Warbond",
-          "location": "Page 3 › icon grid",
-          "value": 3
+          "location": "Page 2 › icon grid",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "collection": "warbonds",
+      "id": "ironclad-democracy",
+      "field": "pages[1].items[6].cost",
+      "rule": 1,
+      "chosen": {
+        "currency": "medals",
+        "amount": 55
+      },
+      "candidates": [
+        {
+          "page": "https://helldivers.wiki.gg/wiki/Ironclad_Democracy_Premium_Warbond",
+          "location": "Page 2 › Integrated Extinguishers",
+          "value": {
+            "currency": "medals",
+            "amount": 55
+          }
+        },
+        {
+          "page": "https://helldivers.wiki.gg/wiki/Integrated_Extinguishers",
+          "location": "boosters/integrated-extinguishers › source",
+          "value": {
+            "currency": "medals",
+            "amount": 65
+          }
         }
       ]
     },
@@ -347,7 +397,7 @@
       "id": "ironclad-democracy",
       "field": "pages[2].items[4]",
       "rule": 12,
-      "chosen": 2,
+      "chosen": 3,
       "candidates": [
         {
           "page": "https://helldivers.wiki.gg/wiki/Ironclad_Democracy_Premium_Warbond",
@@ -361,8 +411,36 @@
         },
         {
           "page": "https://helldivers.wiki.gg/wiki/Ironclad_Democracy_Premium_Warbond",
-          "location": "Page 2 › icon grid",
-          "value": 2
+          "location": "Page 3 › icon grid",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "collection": "warbonds",
+      "id": "ironclad-democracy",
+      "field": "pages[2].items[4].cost",
+      "rule": 1,
+      "chosen": {
+        "currency": "medals",
+        "amount": 65
+      },
+      "candidates": [
+        {
+          "page": "https://helldivers.wiki.gg/wiki/Ironclad_Democracy_Premium_Warbond",
+          "location": "Page 3 › Surplus EAT Allocation",
+          "value": {
+            "currency": "medals",
+            "amount": 65
+          }
+        },
+        {
+          "page": "https://helldivers.wiki.gg/wiki/Surplus_EAT_Allocation",
+          "location": "boosters/surplus-eat-allocation › source",
+          "value": {
+            "currency": "medals",
+            "amount": 55
+          }
         }
       ]
     },

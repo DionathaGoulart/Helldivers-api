@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-07.33811546",
-    "generatedAt": "2026-12-07T11:37:51Z",
+    "dataVersion": "2026-12-09.a4380f24",
+    "generatedAt": "2026-12-09T20:23:08Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -186,6 +186,7 @@
       "LASER SENTRY › Heat Data › LASER SENTRY B": "Beam",
       "LASER SENTRY › Heat Data › Fire": "status",
       "LASER SENTRY B › Beam › Beam Range": "200 m",
+      "LASER SENTRY B › Beam › Beam Max Falloff": "0 x DMG",
       "LASER SENTRY B › Damage › Standard": "350 Laser",
       "LASER SENTRY B › Damage › vs. Durable": "200 Laser",
       "LASER SENTRY B › Penetration › Direct": "Heavy",

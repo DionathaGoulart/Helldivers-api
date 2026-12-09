@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-07.33811546",
-    "generatedAt": "2026-12-07T11:37:51Z",
+    "dataVersion": "2026-12-09.a4380f24",
+    "generatedAt": "2026-12-09T20:23:08Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -12,10 +12,15 @@
     "id": "kdm-763-pacesetter",
     "slug": "kdm-763-pacesetter",
     "name": "KDM-763 Pacesetter",
-    "upcoming": true,
+    "upcoming": false,
     "aliases": [],
     "description": null,
-    "image": null,
+    "image": {
+      "url": "/images/v1/helmets/kdm-763-pacesetter.e788f96a.webp",
+      "width": 512,
+      "height": 512,
+      "wikiFile": "KDM-763_Pacesetter_Helmet_Render.png"
+    },
     "wiki": {
       "title": "KDM-763 Pacesetter",
       "url": "https://helldivers.wiki.gg/wiki/KDM-763_Pacesetter",
@@ -31,7 +36,10 @@
       "label": "Helldrivers",
       "warbondId": "helldrivers",
       "page": 1,
-      "cost": null,
+      "cost": {
+        "currency": "medals",
+        "amount": 30
+      },
       "rotating": null
     }
   }

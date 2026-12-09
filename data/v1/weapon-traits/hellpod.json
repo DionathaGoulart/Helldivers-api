@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-07.33811546",
-    "generatedAt": "2026-12-07T11:37:51Z",
+    "dataVersion": "2026-12-09.a4380f24",
+    "generatedAt": "2026-12-09T20:23:08Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -41,6 +41,7 @@
       "b-1-supply-pack",
       "b-100-portable-hellbomb",
       "b-flam-80-cremator",
+      "bom-30-stone-burner",
       "dark-fluid-vessel",
       "e-at-12-anti-tank-emplacement",
       "e-gl-21-grenadier-battlement",

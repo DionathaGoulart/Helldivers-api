@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-07.33811546",
-    "generatedAt": "2026-12-07T11:37:51Z",
+    "dataVersion": "2026-12-09.a4380f24",
+    "generatedAt": "2026-12-09T20:23:08Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -24,9 +24,7 @@
     "wiki": {
       "title": "CQC-9 Defoliation Tool",
       "url": "https://helldivers.wiki.gg/wiki/CQC-9_Defoliation_Tool",
-      "flags": [
-        "potentially_outdated"
-      ]
+      "flags": []
     },
     "permitType": "supply",
     "availability": "loadout",
@@ -88,7 +86,7 @@
         "kind": "other",
         "damage": {
           "standard": 450,
-          "durable": 225,
+          "durable": 325,
           "type": "Melee"
         },
         "penetration": {
@@ -131,7 +129,7 @@
       "CQC-9 DEFOLIATION TOOL › Stamina Cost": "5%",
       "CQC-9 DEFOLIATION TOOL › Attacks › CQC-9 DEFOLIATION TOOL_dm": "Damage",
       "CQC-9 DEFOLIATION TOOL_dm › Damage › Standard": "450 Melee",
-      "CQC-9 DEFOLIATION TOOL_dm › Damage › vs. Durable": "225 Melee",
+      "CQC-9 DEFOLIATION TOOL_dm › Damage › vs. Durable": "325 Melee",
       "CQC-9 DEFOLIATION TOOL_dm › Penetration › Direct": "Medium",
       "CQC-9 DEFOLIATION TOOL_dm › Penetration › Slight Angle": "Medium",
       "CQC-9 DEFOLIATION TOOL_dm › Penetration › Large Angle": "Medium",

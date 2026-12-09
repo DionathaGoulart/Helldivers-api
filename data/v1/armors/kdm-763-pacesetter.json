@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-07.33811546",
-    "generatedAt": "2026-12-07T11:37:51Z",
+    "dataVersion": "2026-12-09.a4380f24",
+    "generatedAt": "2026-12-09T20:23:08Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -12,10 +12,15 @@
     "id": "kdm-763-pacesetter",
     "slug": "kdm-763-pacesetter",
     "name": "KDM-763 Pacesetter",
-    "upcoming": true,
+    "upcoming": false,
     "aliases": [],
-    "description": "KDM-763 Pacesetter is a set of Light Armor in Helldivers 2.",
-    "image": null,
+    "description": "Streamlined for maximum velocity, this armor was inspired by long-distance couriers who prioritized the delivery of ballots over personal safety, exemplifying our patriotic bonds. Features reinforced joints to withstand the violent transitions between high-speed travel and abrupt, unplanned stops.",
+    "image": {
+      "url": "/images/v1/armors/kdm-763-pacesetter.3c369e88.webp",
+      "width": 512,
+      "height": 512,
+      "wikiFile": "KDM-763_Pacesetter_Armor_Render.png"
+    },
     "wiki": {
       "title": "KDM-763 Pacesetter",
       "url": "https://helldivers.wiki.gg/wiki/KDM-763_Pacesetter",
@@ -36,7 +41,10 @@
       "label": "Helldrivers",
       "warbondId": "helldrivers",
       "page": 1,
-      "cost": null,
+      "cost": {
+        "currency": "medals",
+        "amount": 45
+      },
       "rotating": null
     }
   }

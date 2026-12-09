@@ -649,6 +649,24 @@
       "bytes": 27178
     },
     {
+      "url": "/images/v1/armors/kdm-73-dragoon.cb149785.webp",
+      "wikiFile": "KDM-73_Dragoon_Armor_Render.png",
+      "version": "a5cbfe",
+      "rendition": "render",
+      "width": 512,
+      "height": 512,
+      "bytes": 26542
+    },
+    {
+      "url": "/images/v1/armors/kdm-763-pacesetter.3c369e88.webp",
+      "wikiFile": "KDM-763_Pacesetter_Armor_Render.png",
+      "version": "e1e0c0",
+      "rendition": "render",
+      "width": 512,
+      "height": 512,
+      "bytes": 24036
+    },
+    {
       "url": "/images/v1/armors/o-2-heavy-operator.5ce26951.webp",
       "wikiFile": "O-2_Heavy_Operator_Armor_Render.png",
       "version": "f2395b",
@@ -1675,13 +1693,13 @@
       "bytes": 23668
     },
     {
-      "url": "/images/v1/capes/mimetic-mesh.fb85ee4e.webp",
-      "wikiFile": "Mimetic_Mesh_Cape_Promo.png",
-      "version": "cdb09a",
+      "url": "/images/v1/capes/mimetic-mesh.b735adb5.webp",
+      "wikiFile": "Mimetic_Mesh_Cape_Render.png",
+      "version": "111ffc",
       "rendition": "render",
-      "width": 262,
-      "height": 354,
-      "bytes": 31150
+      "width": 512,
+      "height": 512,
+      "bytes": 32052
     },
     {
       "url": "/images/v1/capes/mirandas-legacy.e1ad9682.webp",
@@ -1763,6 +1781,15 @@
       "width": 512,
       "height": 512,
       "bytes": 24888
+    },
+    {
+      "url": "/images/v1/capes/podium-of-prosperity.18e80cfb.webp",
+      "wikiFile": "Podium_of_Prosperity_Cape_Render.png",
+      "version": "dc57ee",
+      "rendition": "render",
+      "width": 512,
+      "height": 512,
+      "bytes": 27176
     },
     {
       "url": "/images/v1/capes/pride-of-the-whistleblower.c0497c78.webp",
@@ -1997,6 +2024,15 @@
       "width": 512,
       "height": 512,
       "bytes": 24944
+    },
+    {
+      "url": "/images/v1/capes/vector-of-victory.ce700656.webp",
+      "wikiFile": "Vector_of_Victory_Cape_Render.png",
+      "version": "74ff63",
+      "rendition": "render",
+      "width": 512,
+      "height": 512,
+      "bytes": 26530
     },
     {
       "url": "/images/v1/capes/veil-of-the-valorous-vagabond.55102097.webp",
@@ -3187,6 +3223,24 @@
       "bytes": 35372
     },
     {
+      "url": "/images/v1/helmets/kdm-73-dragoon.cdcf7db1.webp",
+      "wikiFile": "KDM-73_Dragoon_Helmet_Render.png",
+      "version": "a6a6e5",
+      "rendition": "render",
+      "width": 512,
+      "height": 512,
+      "bytes": 38968
+    },
+    {
+      "url": "/images/v1/helmets/kdm-763-pacesetter.e788f96a.webp",
+      "wikiFile": "KDM-763_Pacesetter_Helmet_Render.png",
+      "version": "eece41",
+      "rendition": "render",
+      "width": 512,
+      "height": 512,
+      "bytes": 37106
+    },
+    {
       "url": "/images/v1/helmets/o-2-heavy-operator.97b8913b.webp",
       "wikiFile": "O-2_Heavy_Operator_Helmet_Render.png",
       "version": "a8567c",
@@ -3592,13 +3646,13 @@
       "bytes": 2776
     },
     {
-      "url": "/images/v1/passives/blunt-force-mitigation.ad98e519.webp",
+      "url": "/images/v1/passives/blunt-force-mitigation.52dbb49d.webp",
       "wikiFile": "Blunt-Force_Mitigation_Armor_Passive_Icon.svg",
-      "version": "218237",
+      "version": "f3ffbe",
       "rendition": "icon",
       "width": 256,
       "height": 256,
-      "bytes": 3212
+      "bytes": 3262
     },
     {
       "url": "/images/v1/passives/concussive-padding-grenadier.adf18057.webp",
@@ -3752,6 +3806,15 @@
       "width": 256,
       "height": 256,
       "bytes": 2652
+    },
+    {
+      "url": "/images/v1/passives/personal-shield.8415b658.webp",
+      "wikiFile": "Personal_Shield_Armor_Passive_Icon.svg",
+      "version": "f7fcf4",
+      "rendition": "icon",
+      "width": 256,
+      "height": 256,
+      "bytes": 3192
     },
     {
       "url": "/images/v1/passives/reduced-signature.9659dc48.webp",
@@ -4969,6 +5032,15 @@
       "bytes": 12730
     },
     {
+      "url": "/images/v1/player-cards/podium-of-prosperity.da9410d3.webp",
+      "wikiFile": "Podium_of_Prosperity_Player_Card_Icon.png",
+      "version": "f02642",
+      "rendition": "card",
+      "width": 256,
+      "height": 512,
+      "bytes": 14006
+    },
+    {
       "url": "/images/v1/player-cards/pride-of-the-whistleblower.eaebeac9.webp",
       "wikiFile": "Pride_of_the_Whistleblower_Player_Card_Icon.png",
       "version": "f2a930",
@@ -5183,6 +5255,15 @@
       "width": 276,
       "height": 512,
       "bytes": 9114
+    },
+    {
+      "url": "/images/v1/player-cards/vector-of-victory.ded9baad.webp",
+      "wikiFile": "Vector_of_Victory_Player_Card_Icon.png",
+      "version": "79718a",
+      "rendition": "card",
+      "width": 256,
+      "height": 512,
+      "bytes": 12096
     },
     {
       "url": "/images/v1/player-cards/veil-of-the-valorous-vagabond.95334a7a.webp",
@@ -5473,6 +5554,15 @@
       "bytes": 2462
     },
     {
+      "url": "/images/v1/stratagems/bom-30-stone-burner.5306e20e.webp",
+      "wikiFile": "Support_Weapon_Stratagem_Fallback_Icon.svg",
+      "version": "255891",
+      "rendition": "icon",
+      "width": 256,
+      "height": 256,
+      "bytes": 2542
+    },
+    {
       "url": "/images/v1/stratagems/call-in-super-destroyer.23d0ec25.webp",
       "wikiFile": "Call_In_Super_Destroyer_Stratagem_Icon_Background.svg",
       "version": "f8ee42",
@@ -5525,6 +5615,15 @@
       "width": 256,
       "height": 256,
       "bytes": 1812
+    },
+    {
+      "url": "/images/v1/stratagems/di-2-shield-piercer.5306e20e.webp",
+      "wikiFile": "Support_Weapon_Stratagem_Fallback_Icon.svg",
+      "version": "255891",
+      "rendition": "icon",
+      "width": 256,
+      "height": 256,
+      "bytes": 2542
     },
     {
       "url": "/images/v1/stratagems/e-at-12-anti-tank-emplacement.ec0c4751.webp",
@@ -6562,6 +6661,15 @@
       "bytes": 6812
     },
     {
+      "url": "/images/v1/titles/helldriver.b7ffe62c.webp",
+      "wikiFile": "Helldriver_Title_Icon.png",
+      "version": "b5bfa9",
+      "rendition": "icon",
+      "width": 256,
+      "height": 256,
+      "bytes": 7518
+    },
+    {
       "url": "/images/v1/titles/longshot.74c654db.webp",
       "wikiFile": "Longshot_Title_Icon.png",
       "version": "8f60fb",
@@ -6886,6 +6994,15 @@
       "bytes": 64678
     },
     {
+      "url": "/images/v1/warbonds/desert-legionnaires.c5cd1be2.webp",
+      "wikiFile": "Helldivers_2_X_Dune_Legendary_Warbond_Cover.png",
+      "version": "2c5081",
+      "rendition": "cover",
+      "width": 1024,
+      "height": 512,
+      "bytes": 37604
+    },
+    {
       "url": "/images/v1/warbonds/dust-devils.438c20c8.webp",
       "wikiFile": "Dust_Devils_Premium_Warbond_Cover.png",
       "version": "9092ac",
@@ -6940,22 +7057,22 @@
       "bytes": 96348
     },
     {
-      "url": "/images/v1/warbonds/helldrivers.a3edc025.webp",
+      "url": "/images/v1/warbonds/helldrivers.96699808.webp",
       "wikiFile": "Helldrivers_Essential_Warbond_Cover.png",
-      "version": "28c1b8",
-      "rendition": "cover",
-      "width": 1024,
-      "height": 562,
-      "bytes": 80898
-    },
-    {
-      "url": "/images/v1/warbonds/ironclad-democracy.f6ff792b.webp",
-      "wikiFile": "Ironclad_Democracy_Premium_Warbond_Cover.png",
-      "version": "24038d",
+      "version": "8e9e71",
       "rendition": "cover",
       "width": 1024,
       "height": 512,
-      "bytes": 74718
+      "bytes": 100734
+    },
+    {
+      "url": "/images/v1/warbonds/ironclad-democracy.436a2cc3.webp",
+      "wikiFile": "Ironclad_Democracy_Premium_Warbond_Cover.png",
+      "version": "ed015e",
+      "rendition": "cover",
+      "width": 1024,
+      "height": 512,
+      "bytes": 67638
     },
     {
       "url": "/images/v1/warbonds/masters-of-ceremony.47d1c3f5.webp",
@@ -7012,13 +7129,13 @@
       "bytes": 56116
     },
     {
-      "url": "/images/v1/warbonds/scope-of-authority.aafba35b.webp",
+      "url": "/images/v1/warbonds/scope-of-authority.79d65bbe.webp",
       "wikiFile": "Scope_of_Authority_Premium_Warbond_Cover.png",
-      "version": "ab311d",
+      "version": "79025a",
       "rendition": "cover",
       "width": 1024,
       "height": 512,
-      "bytes": 113900
+      "bytes": 129524
     },
     {
       "url": "/images/v1/warbonds/servants-of-freedom.e6bfbd64.webp",
@@ -8056,5 +8173,26 @@
       "bytes": 9122
     }
   ],
-  "orphans": []
+  "orphans": [
+    {
+      "url": "/images/v1/capes/mimetic-mesh.fb85ee4e.webp",
+      "since": "2026-12-09"
+    },
+    {
+      "url": "/images/v1/passives/blunt-force-mitigation.ad98e519.webp",
+      "since": "2026-12-09"
+    },
+    {
+      "url": "/images/v1/warbonds/helldrivers.a3edc025.webp",
+      "since": "2026-12-09"
+    },
+    {
+      "url": "/images/v1/warbonds/ironclad-democracy.f6ff792b.webp",
+      "since": "2026-12-09"
+    },
+    {
+      "url": "/images/v1/warbonds/scope-of-authority.aafba35b.webp",
+      "since": "2026-12-09"
+    }
+  ]
 }

@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-07.33811546",
-    "generatedAt": "2026-12-07T11:37:51Z",
+    "dataVersion": "2026-12-09.a4380f24",
+    "generatedAt": "2026-12-09T20:23:08Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -12,23 +12,21 @@
     "id": "helldrivers",
     "slug": "helldrivers",
     "name": "Helldrivers",
-    "upcoming": true,
+    "upcoming": false,
     "aliases": [
       "Helldrivers Essential"
     ],
     "description": "Helldrivers is an upcoming Essential Warbond that will be available for 700 Super Credits in the Warbonds tab of the Acquisition Center.",
     "image": {
-      "url": "/images/v1/warbonds/helldrivers.a3edc025.webp",
+      "url": "/images/v1/warbonds/helldrivers.96699808.webp",
       "width": 1024,
-      "height": 562,
+      "height": 512,
       "wikiFile": "Helldrivers_Essential_Warbond_Cover.png"
     },
     "wiki": {
       "title": "Helldrivers Essential Warbond",
       "url": "https://helldivers.wiki.gg/wiki/Helldrivers_Essential_Warbond",
-      "flags": [
-        "broken_file_links"
-      ]
+      "flags": []
     },
     "type": "essential",
     "releaseDate": "2026-12-08",
@@ -37,70 +35,12 @@
       "amount": 700
     },
     "superCreditsClaimable": 200,
-    "medalsAllPages": null,
-    "medalsAllItems": null,
+    "medalsAllPages": 160,
+    "medalsAllItems": 481,
     "pages": [
       {
         "number": 1,
         "items": [
-          {
-            "name": "100 Super Credits",
-            "wikiType": "Currency",
-            "ref": null,
-            "cost": null
-          },
-          {
-            "name": "LAS-22 Shear",
-            "wikiType": "Energy Rifle",
-            "ref": null,
-            "cost": null
-          },
-          {
-            "name": "KDM-763 Pacesetter",
-            "wikiType": "Helmet",
-            "ref": {
-              "collection": "helmets",
-              "id": "kdm-763-pacesetter",
-              "variant": null
-            },
-            "cost": null
-          },
-          {
-            "name": "KDM-763 Pacesetter",
-            "wikiType": "Light Armor",
-            "ref": {
-              "collection": "armors",
-              "id": "kdm-763-pacesetter",
-              "variant": null
-            },
-            "cost": null
-          },
-          {
-            "name": "Vector of Victory",
-            "wikiType": "Cape",
-            "ref": {
-              "collection": "capes",
-              "id": "vector-of-victory",
-              "variant": null
-            },
-            "cost": null
-          },
-          {
-            "name": "Vector of Victory",
-            "wikiType": "Player Card",
-            "ref": {
-              "collection": "player-cards",
-              "id": "vector-of-victory",
-              "variant": null
-            },
-            "cost": null
-          },
-          {
-            "name": "BE-3 Hive",
-            "wikiType": "Throwable",
-            "ref": null,
-            "cost": null
-          },
           {
             "name": "FRV Support: Gunner",
             "wikiType": "Booster",
@@ -109,78 +49,10 @@
               "id": "frv-support-gunner",
               "variant": null
             },
-            "cost": null
-          }
-        ]
-      },
-      {
-        "number": 2,
-        "items": [
-          {
-            "name": "100 Super Credits",
-            "wikiType": "Currency",
-            "ref": null,
-            "cost": null
-          },
-          {
-            "name": "Helldriver",
-            "wikiType": "Title",
-            "ref": {
-              "collection": "titles",
-              "id": "helldriver",
-              "variant": null
-            },
-            "cost": null
-          },
-          {
-            "name": "KDM-73 Dragoon",
-            "wikiType": "Helmet",
-            "ref": {
-              "collection": "helmets",
-              "id": "kdm-73-dragoon",
-              "variant": null
-            },
-            "cost": null
-          },
-          {
-            "name": "KDM-73 Dragoon",
-            "wikiType": "Medium Armor",
-            "ref": {
-              "collection": "armors",
-              "id": "kdm-73-dragoon",
-              "variant": null
-            },
-            "cost": null
-          },
-          {
-            "name": "Podium of Prosperity",
-            "wikiType": "Cape",
-            "ref": {
-              "collection": "capes",
-              "id": "podium-of-prosperity",
-              "variant": null
-            },
-            "cost": null
-          },
-          {
-            "name": "Podium of Prosperity",
-            "wikiType": "Player Card",
-            "ref": {
-              "collection": "player-cards",
-              "id": "podium-of-prosperity",
-              "variant": null
-            },
-            "cost": null
-          },
-          {
-            "name": "FRV Support: Supply",
-            "wikiType": "Booster",
-            "ref": {
-              "collection": "boosters",
-              "id": "frv-support-supply",
-              "variant": null
-            },
-            "cost": null
+            "cost": {
+              "currency": "medals",
+              "amount": 45
+            }
           },
           {
             "name": "FRV Support: Incinerator",
@@ -190,7 +62,181 @@
               "id": "frv-support-incinerator",
               "variant": null
             },
-            "cost": null
+            "cost": {
+              "currency": "medals",
+              "amount": 45
+            }
+          },
+          {
+            "name": "KDM-763 Pacesetter",
+            "wikiType": "Light Armor",
+            "ref": {
+              "collection": "armors",
+              "id": "kdm-763-pacesetter",
+              "variant": null
+            },
+            "cost": {
+              "currency": "medals",
+              "amount": 45
+            }
+          },
+          {
+            "name": "KDM-763 Pacesetter",
+            "wikiType": "Helmet",
+            "ref": {
+              "collection": "helmets",
+              "id": "kdm-763-pacesetter",
+              "variant": null
+            },
+            "cost": {
+              "currency": "medals",
+              "amount": 30
+            }
+          },
+          {
+            "name": "LAS-22 Shear",
+            "wikiType": "Energy Rifle",
+            "ref": null,
+            "cost": {
+              "currency": "medals",
+              "amount": 35
+            }
+          },
+          {
+            "name": "100 Super Credits",
+            "wikiType": "Currency",
+            "ref": null,
+            "cost": {
+              "currency": "medals",
+              "amount": 7
+            }
+          },
+          {
+            "name": "Vector of Victory",
+            "wikiType": "Cape",
+            "ref": {
+              "collection": "capes",
+              "id": "vector-of-victory",
+              "variant": null
+            },
+            "cost": {
+              "currency": "medals",
+              "amount": 8
+            }
+          },
+          {
+            "name": "Vector of Victory",
+            "wikiType": "Player Card",
+            "ref": {
+              "collection": "player-cards",
+              "id": "vector-of-victory",
+              "variant": null
+            },
+            "cost": {
+              "currency": "medals",
+              "amount": 2
+            }
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "items": [
+          {
+            "name": "KDM-73 Dragoon",
+            "wikiType": "Helmet",
+            "ref": {
+              "collection": "helmets",
+              "id": "kdm-73-dragoon",
+              "variant": null
+            },
+            "cost": {
+              "currency": "medals",
+              "amount": 45
+            }
+          },
+          {
+            "name": "BE-3 Hive",
+            "wikiType": "Throwable",
+            "ref": null,
+            "cost": {
+              "currency": "medals",
+              "amount": 45
+            }
+          },
+          {
+            "name": "Helldriver",
+            "wikiType": "Title",
+            "ref": {
+              "collection": "titles",
+              "id": "helldriver",
+              "variant": null
+            },
+            "cost": {
+              "currency": "medals",
+              "amount": 20
+            }
+          },
+          {
+            "name": "Podium of Prosperity",
+            "wikiType": "Cape",
+            "ref": {
+              "collection": "capes",
+              "id": "podium-of-prosperity",
+              "variant": null
+            },
+            "cost": {
+              "currency": "medals",
+              "amount": 25
+            }
+          },
+          {
+            "name": "KDM-73 Dragoon",
+            "wikiType": "Medium Armor",
+            "ref": {
+              "collection": "armors",
+              "id": "kdm-73-dragoon",
+              "variant": null
+            },
+            "cost": {
+              "currency": "medals",
+              "amount": 55
+            }
+          },
+          {
+            "name": "FRV Support: Supply",
+            "wikiType": "Booster",
+            "ref": {
+              "collection": "boosters",
+              "id": "frv-support-supply",
+              "variant": null
+            },
+            "cost": {
+              "currency": "medals",
+              "amount": 55
+            }
+          },
+          {
+            "name": "100 Super Credits",
+            "wikiType": "Currency",
+            "ref": null,
+            "cost": {
+              "currency": "medals",
+              "amount": 12
+            }
+          },
+          {
+            "name": "Podium of Prosperity",
+            "wikiType": "Player Card",
+            "ref": {
+              "collection": "player-cards",
+              "id": "podium-of-prosperity",
+              "variant": null
+            },
+            "cost": {
+              "currency": "medals",
+              "amount": 7
+            }
           }
         ]
       }

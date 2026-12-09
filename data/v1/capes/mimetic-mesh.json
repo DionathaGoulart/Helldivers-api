@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-07.33811546",
-    "generatedAt": "2026-12-07T11:37:51Z",
+    "dataVersion": "2026-12-09.a4380f24",
+    "generatedAt": "2026-12-09T20:23:08Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -16,10 +16,10 @@
     "aliases": [],
     "description": "Woven from breathable adaptive camouflage mesh designed to mimic surrounding biomes, allowing them to carry out discreet compliance checks completely unbothered by less observant hostiles.",
     "image": {
-      "url": "/images/v1/capes/mimetic-mesh.fb85ee4e.webp",
-      "width": 262,
-      "height": 354,
-      "wikiFile": "Mimetic_Mesh_Cape_Promo.png"
+      "url": "/images/v1/capes/mimetic-mesh.b735adb5.webp",
+      "width": 512,
+      "height": 512,
+      "wikiFile": "Mimetic_Mesh_Cape_Render.png"
     },
     "wiki": {
       "title": "Mimetic Mesh",

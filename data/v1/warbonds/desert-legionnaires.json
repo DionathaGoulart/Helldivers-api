@@ -1,0 +1,239 @@
+{
+  "meta": {
+    "apiVersion": "v1",
+    "dataVersion": "2026-12-09.a4380f24",
+    "generatedAt": "2026-12-09T20:23:08Z",
+    "source": {
+      "name": "The Helldivers Wiki",
+      "url": "https://helldivers.wiki.gg"
+    }
+  },
+  "data": {
+    "id": "desert-legionnaires",
+    "slug": "desert-legionnaires",
+    "name": "Desert Legionnaires",
+    "upcoming": true,
+    "aliases": [],
+    "description": "Desert Legionnaires is a Legendary Warbond that will be available on December 15th, 2026 for 1500 of Super Credits in the Warbonds tab of the Acquisition Center.",
+    "image": {
+      "url": "/images/v1/warbonds/desert-legionnaires.c5cd1be2.webp",
+      "width": 1024,
+      "height": 512,
+      "wikiFile": "Helldivers_2_X_Dune_Legendary_Warbond_Cover.png"
+    },
+    "wiki": {
+      "title": "Desert Legionnaires Legendary Warbond",
+      "url": "https://helldivers.wiki.gg/wiki/Desert_Legionnaires_Legendary_Warbond",
+      "flags": [
+        "broken_file_links"
+      ]
+    },
+    "type": "legendary",
+    "releaseDate": "2026-12-15",
+    "cost": {
+      "currency": "super_credits",
+      "amount": 1500
+    },
+    "superCreditsClaimable": 0,
+    "medalsAllPages": null,
+    "medalsAllItems": null,
+    "pages": [
+      {
+        "number": 1,
+        "items": [
+          {
+            "name": "100 Super Credits",
+            "wikiType": "Currency",
+            "ref": null,
+            "cost": {
+              "currency": "medals",
+              "amount": 0
+            }
+          },
+          {
+            "name": "CE-96 Lasgun",
+            "wikiType": "Energy-Based Primary",
+            "ref": null,
+            "cost": null
+          },
+          {
+            "name": "PS-26 Death Commando",
+            "wikiType": "Helmet",
+            "ref": {
+              "collection": "helmets",
+              "id": "ps-26-death-commando",
+              "variant": null
+            },
+            "cost": null
+          },
+          {
+            "name": "PS-26 Death Commando",
+            "wikiType": "Light Armor",
+            "ref": {
+              "collection": "armors",
+              "id": "ps-26-death-commando",
+              "variant": null
+            },
+            "cost": null
+          },
+          {
+            "name": "Spice Gray Hellpod",
+            "wikiType": "Pattern",
+            "ref": null,
+            "cost": null
+          },
+          {
+            "name": "Herald of Death",
+            "wikiType": "Cape",
+            "ref": {
+              "collection": "capes",
+              "id": "herald-of-death",
+              "variant": null
+            },
+            "cost": null
+          },
+          {
+            "name": "Herald of Death",
+            "wikiType": "Player Card",
+            "ref": {
+              "collection": "player-cards",
+              "id": "herald-of-death",
+              "variant": null
+            },
+            "cost": null
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "items": [
+          {
+            "name": "100 Super Credits",
+            "wikiType": "Currency",
+            "ref": null,
+            "cost": {
+              "currency": "medals",
+              "amount": 0
+            }
+          },
+          {
+            "name": "CQC-63 Crysknife",
+            "wikiType": "Meele",
+            "ref": null,
+            "cost": null
+          },
+          {
+            "name": "PS-01 Interplanetary Soldier",
+            "wikiType": "Helmet",
+            "ref": {
+              "collection": "helmets",
+              "id": "ps-01-interplanetary-soldier",
+              "variant": null
+            },
+            "cost": null
+          },
+          {
+            "name": "PS-01 Interplanetary Soldier",
+            "wikiType": "Medium Armor",
+            "ref": {
+              "collection": "armors",
+              "id": "ps-01-interplanetary-soldier",
+              "variant": null
+            },
+            "cost": null
+          },
+          {
+            "name": "Spice Gray FRV",
+            "wikiType": "Pattern",
+            "ref": null,
+            "cost": null
+          },
+          {
+            "name": "Spice Gray Exosuit",
+            "wikiType": "Pattern",
+            "ref": null,
+            "cost": null
+          },
+          {
+            "name": "Spice Gray Shuttle",
+            "wikiType": "Pattern",
+            "ref": null,
+            "cost": null
+          },
+          {
+            "name": "Conqueror's Mantle",
+            "wikiType": "Cape",
+            "ref": {
+              "collection": "capes",
+              "id": "conquerors-mantle",
+              "variant": null
+            },
+            "cost": null
+          },
+          {
+            "name": "Conqueror's Mantle",
+            "wikiType": "Player Card",
+            "ref": {
+              "collection": "player-cards",
+              "id": "conquerors-mantle",
+              "variant": null
+            },
+            "cost": null
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "items": [
+          {
+            "name": "100 Super Credits",
+            "wikiType": "Currency",
+            "ref": null,
+            "cost": {
+              "currency": "medals",
+              "amount": 0
+            }
+          },
+          {
+            "name": "BOM-30 Stone Burner",
+            "wikiType": "Stratagems",
+            "ref": {
+              "collection": "stratagems",
+              "id": "bom-30-stone-burner",
+              "variant": null
+            },
+            "cost": null
+          },
+          {
+            "name": "DI-2 Shield Piercer",
+            "wikiType": "Support Weapon",
+            "ref": {
+              "collection": "stratagems",
+              "id": "di-2-shield-piercer",
+              "variant": null
+            },
+            "cost": null
+          },
+          {
+            "name": "Spice Gray Tank",
+            "wikiType": "Pattern",
+            "ref": null,
+            "cost": null
+          },
+          {
+            "name": "Long Live the Fighters",
+            "wikiType": "Emote",
+            "ref": null,
+            "cost": null
+          },
+          {
+            "name": "Chosen One",
+            "wikiType": "Title",
+            "ref": null,
+            "cost": null
+          }
+        ]
+      }
+    ]
+  }
+}

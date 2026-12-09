@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-07.33811546",
-    "generatedAt": "2026-12-07T11:37:51Z",
+    "dataVersion": "2026-12-09.a4380f24",
+    "generatedAt": "2026-12-09T20:23:08Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -12,10 +12,15 @@
     "id": "kdm-73-dragoon",
     "slug": "kdm-73-dragoon",
     "name": "KDM-73 Dragoon",
-    "upcoming": true,
+    "upcoming": false,
     "aliases": [],
     "description": null,
-    "image": null,
+    "image": {
+      "url": "/images/v1/helmets/kdm-73-dragoon.cdcf7db1.webp",
+      "width": 512,
+      "height": 512,
+      "wikiFile": "KDM-73_Dragoon_Helmet_Render.png"
+    },
     "wiki": {
       "title": "KDM-73 Dragoon",
       "url": "https://helldivers.wiki.gg/wiki/KDM-73_Dragoon",
@@ -31,7 +36,10 @@
       "label": "Helldrivers",
       "warbondId": "helldrivers",
       "page": 2,
-      "cost": null,
+      "cost": {
+        "currency": "medals",
+        "amount": 45
+      },
       "rotating": null
     }
   }

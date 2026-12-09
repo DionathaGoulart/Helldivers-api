@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-07.33811546",
-    "generatedAt": "2026-12-07T11:37:51Z",
+    "dataVersion": "2026-12-09.a4380f24",
+    "generatedAt": "2026-12-09T20:23:08Z",
     "count": 30,
     "source": {
       "name": "The Helldivers Wiki",
@@ -26,9 +26,7 @@
       "wiki": {
         "title": "Cosmetics",
         "url": "https://helldivers.wiki.gg/wiki/Cosmetics#Patterns",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "scope": "weapon",
       "unlockLevel": 5,
@@ -71,9 +69,7 @@
       "wiki": {
         "title": "Cosmetics",
         "url": "https://helldivers.wiki.gg/wiki/Cosmetics#Patterns",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "scope": "weapon",
       "unlockLevel": 5,
@@ -530,9 +526,7 @@
       "wiki": {
         "title": "Cosmetics",
         "url": "https://helldivers.wiki.gg/wiki/Cosmetics#Patterns",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "scope": "weapon",
       "unlockLevel": 0,
@@ -575,9 +569,7 @@
       "wiki": {
         "title": "Cosmetics",
         "url": "https://helldivers.wiki.gg/wiki/Cosmetics#Patterns",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "scope": "weapon",
       "unlockLevel": 10,
@@ -620,9 +612,7 @@
       "wiki": {
         "title": "Cosmetics",
         "url": "https://helldivers.wiki.gg/wiki/Cosmetics#Patterns",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "scope": "weapon",
       "unlockLevel": 10,
@@ -813,9 +803,7 @@
       "wiki": {
         "title": "Cosmetics",
         "url": "https://helldivers.wiki.gg/wiki/Cosmetics#Patterns",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "scope": "weapon",
       "unlockLevel": 15,
@@ -858,9 +846,7 @@
       "wiki": {
         "title": "Cosmetics",
         "url": "https://helldivers.wiki.gg/wiki/Cosmetics#Patterns",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "scope": "weapon",
       "unlockLevel": 15,
@@ -948,9 +934,7 @@
       "wiki": {
         "title": "Cosmetics",
         "url": "https://helldivers.wiki.gg/wiki/Cosmetics#Patterns",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "scope": "weapon",
       "unlockLevel": 0,
@@ -1508,9 +1492,7 @@
       "wiki": {
         "title": "Cosmetics",
         "url": "https://helldivers.wiki.gg/wiki/Cosmetics#Patterns",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "scope": "weapon",
       "unlockLevel": 25,
@@ -2056,9 +2038,7 @@
       "wiki": {
         "title": "Cosmetics",
         "url": "https://helldivers.wiki.gg/wiki/Cosmetics#Patterns",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "scope": "weapon",
       "unlockLevel": 20,
@@ -2101,9 +2081,7 @@
       "wiki": {
         "title": "Cosmetics",
         "url": "https://helldivers.wiki.gg/wiki/Cosmetics#Patterns",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "scope": "weapon",
       "unlockLevel": 20,
@@ -2146,9 +2124,7 @@
       "wiki": {
         "title": "Cosmetics",
         "url": "https://helldivers.wiki.gg/wiki/Cosmetics#Patterns",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "scope": "weapon",
       "unlockLevel": 25,
