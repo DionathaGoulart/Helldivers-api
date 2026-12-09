@@ -33,7 +33,7 @@ export const RawEmoteRow = z.object({
   page: RawLink,
   cost: RawCost, // `/` = no cost
   source: RawSourceCell, // Acquisition column
-  emote: z.string().min(1), // ✅ / ❌
+  emote: z.string().min(1), // `✅` / `❌`, or the objective icon's file name
   victoryPose: z.string().min(1),
   icon: RawImage.nullable(),
 });
@@ -108,6 +108,10 @@ type Cell = ReturnType<typeof cellAt>;
 
 const costOf = (cell: Cell) => ({ text: textOf(cell), currency: detectCurrency(cell) });
 
+/** The `Emote` and `Victory Pose` columns: a `✅` / `❌` character, or since 2026-12-09 an
+ *  objective icon, whose file name stands in for it. */
+const flagOf = (cell: Cell) => textOf(cell) || firstImage(cell)?.file || "";
+
 const sourceOf = (cell: Cell) => ({
   label: textOf(cell),
   link: firstArticleLink(cell),
@@ -163,8 +167,8 @@ export function parseCosmeticsIndex(html: string, { url }: { url: string }): Raw
             page: firstArticleLink(cell("Name")),
             cost: costOf(cell("Cost")),
             source: sourceOf(cell("Acquisition")),
-            emote: textOf(cell("Emote")),
-            victoryPose: textOf(cell("Victory Pose")),
+            emote: flagOf(cell("Emote")),
+            victoryPose: flagOf(cell("Victory Pose")),
             icon: firstImage(cell("Icon")),
           },
           url,

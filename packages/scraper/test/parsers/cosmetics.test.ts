@@ -57,6 +57,26 @@ describe("cosmetics-index parser", async () => {
     });
   });
 
+  it("takes the objective icon's file name when a flag cell has no character", () => {
+    const icon = (file: string) =>
+      `<a href="/wiki/File:${file}" class="image"><img alt="${file.replaceAll("_", " ")}" src="/images/thumb/${file}/30px-${file}?63db50" decoding="async" loading="lazy" width="30" height="35" data-file-width="242" data-file-height="281" /></a>`;
+    const html = index.html
+      .replaceAll("✅", icon("HD2_Green_Obj_Check.png"))
+      .replaceAll("❌", icon("HD2_Red_Obj_X.png"));
+
+    const { emotes } = parseCosmeticsIndex(html, { url: index.url });
+    expect(emotes.find((emote) => emote.name === "Casual Salute")).toMatchObject({
+      emote: "HD2_Green_Obj_Check.png",
+      victoryPose: "HD2_Red_Obj_X.png",
+    });
+    expect(emotes.find((emote) => emote.name === "Clapping")).toMatchObject({
+      emote: "HD2_Red_Obj_X.png",
+      victoryPose: "HD2_Green_Obj_Check.png",
+      // The Icon column still gives the row's own picture, not the flag icons.
+      icon: { file: "Clapping_Victory_Pose_Icon.png" },
+    });
+  });
+
   it("lines vehicle pattern costs up with their columns, colspan rows included", () => {
     const [standard] = cosmetics.vehiclePatterns;
     const empty = { text: "", currency: null };

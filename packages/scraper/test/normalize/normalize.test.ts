@@ -32,6 +32,12 @@ describe("parseNumber", () => {
 describe("cosmetics cells", () => {
   it("reads emote flags and fails on anything else", () => {
     expect([parseFlag("✅", PAGE), parseFlag(" ❌ ", PAGE)]).toEqual([true, false]);
+    // The columns are drawn with the objective icons since 2026-12-09; the cell has no character
+    // then, so the parser passes the icon's file name.
+    expect([
+      parseFlag("HD2_Green_Obj_Check.png", PAGE),
+      parseFlag("HD2_Red_Obj_X.png", PAGE),
+    ]).toEqual([true, false]);
     expect(() => parseFlag("Yes", PAGE)).toThrow(NormalizeError);
   });
 
