@@ -34,8 +34,8 @@ catalogs:
       specifier: ^4.13.19
       version: 4.13.19
     robots-parser:
-      specifier: 3.0.1
-      version: 3.0.1
+      specifier: 3.1.2
+      version: 3.1.2
     sharp:
       specifier: 0.35.5
       version: 0.35.5
@@ -150,7 +150,7 @@ importers:
         version: 1.2.0
       robots-parser:
         specifier: 'catalog:'
-        version: 3.0.1
+        version: 3.1.2
       sharp:
         specifier: 'catalog:'
         version: 0.35.5(@types/node@24.19.2)
@@ -1323,8 +1323,8 @@ packages:
     resolution: {integrity: sha512-Xf0nWe6RseziFMu+Ap9biiUbmplq6S9/p+7w7YXP/JBHhrUDDUhwa+vANyubuqfZWTveU//DYVGsDG7RKL/vEw==}
     engines: {node: '>=0.10.0'}
 
-  robots-parser@3.0.1:
-    resolution: {integrity: sha512-s+pyvQeIKIZ0dx5iJiQk1tPLJAWln39+MI5jtM8wnyws+G5azk+dMnMX0qfbqNetKKNgcWWOdi0sfm+FbQbgdQ==}
+  robots-parser@3.1.2:
+    resolution: {integrity: sha512-smea6j7PZr2EACspuJLX6wlA1OfRSYcLjmMPiQOttvXaSjju8NLfi5xScYYM2tqz0011OUOYO+QDiLD1Z53UgA==}
     engines: {node: '>=10.0.0'}
 
   rolldown@1.2.8:
@@ -2412,7 +2412,7 @@ snapshots:
 
   require-from-string@2.0.2: {}
 
-  robots-parser@3.0.1: {}
+  robots-parser@3.1.2: {}
 
   rolldown@1.2.8:
     dependencies:
