@@ -1,15 +1,166 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-09.a4380f24",
-    "generatedAt": "2026-12-09T20:23:08Z",
-    "count": 60,
+    "dataVersion": "2026-12-10.c2a70764",
+    "generatedAt": "2026-12-10T09:27:19Z",
+    "count": 61,
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
     }
   },
   "data": [
+    {
+      "dataVersion": "2026-12-10.c2a70764",
+      "date": "2026-12-10",
+      "summary": {
+        "added": 0,
+        "changed": 13,
+        "removed": 0
+      },
+      "changes": [
+        {
+          "collection": "weapons",
+          "id": "g-40-k-melta-mine",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapons",
+          "id": "p-19-redeemer",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapons",
+          "id": "p-2-peacemaker",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags",
+            "attacks[0].damage.durable",
+            "statsRaw[\"P-2 P › Damage › vs. Durable\"]"
+          ]
+        },
+        {
+          "collection": "weapons",
+          "id": "sta-11-smg",
+          "kind": "changed",
+          "paths": [
+            "attacks[0].name",
+            "attacks[0].projectile.initialVelocityMps",
+            "attacks[0].forces.push",
+            "statsRaw[\"STA-11 SMG › Attacks › P-2 P\"]",
+            "statsRaw[\"P-2 P › Projectile › Size\"]",
+            "statsRaw[\"P-2 P › Projectile › Mass\"]",
+            "statsRaw[\"P-2 P › Projectile › Initial Velocity\"]",
+            "statsRaw[\"P-2 P › Projectile › Drag Coefficient\"]",
+            "statsRaw[\"P-2 P › Projectile › Gravity Factor\"]",
+            "statsRaw[\"P-2 P › Projectile › Penetration Slowdown\"]",
+            "statsRaw[\"P-2 P › Damage › Standard\"]",
+            "statsRaw[\"P-2 P › Damage › vs. Durable\"]",
+            "statsRaw[\"P-2 P › Penetration › Direct\"]",
+            "statsRaw[\"P-2 P › Penetration › Slight Angle\"]",
+            "statsRaw[\"P-2 P › Penetration › Large Angle\"]",
+            "statsRaw[\"P-2 P › Penetration › Extreme Angle\"]",
+            "statsRaw[\"P-2 P › Special Effects › Demolition Force\"]",
+            "statsRaw[\"P-2 P › Special Effects › Stagger Force\"]",
+            "statsRaw[\"P-2 P › Special Effects › Push Force\"]",
+            "statsRaw[\"STA-11 SMG › Attacks › StA-11 P\"]",
+            "statsRaw[\"StA-11 P › Projectile › Size\"]",
+            "statsRaw[\"StA-11 P › Projectile › Mass\"]",
+            "statsRaw[\"StA-11 P › Projectile › Initial Velocity\"]",
+            "statsRaw[\"StA-11 P › Projectile › Drag Coefficient\"]",
+            "statsRaw[\"StA-11 P › Projectile › Gravity Factor\"]",
+            "statsRaw[\"StA-11 P › Projectile › Penetration Slowdown\"]",
+            "statsRaw[\"StA-11 P › Damage › Standard\"]",
+            "statsRaw[\"StA-11 P › Damage › vs. Durable\"]",
+            "statsRaw[\"StA-11 P › Penetration › Direct\"]",
+            "statsRaw[\"StA-11 P › Penetration › Slight Angle\"]",
+            "statsRaw[\"StA-11 P › Penetration › Large Angle\"]",
+            "statsRaw[\"StA-11 P › Penetration › Extreme Angle\"]",
+            "statsRaw[\"StA-11 P › Special Effects › Demolition Force\"]",
+            "statsRaw[\"StA-11 P › Special Effects › Stagger Force\"]",
+            "statsRaw[\"StA-11 P › Special Effects › Push Force\"]"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "ax-tx-13-dog-breath",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "e-mg-101-hmg-emplacement",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "las-99-quasar-cannon",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "mgx-42-bullet-storm",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "armors",
+          "id": "ps-01-interplanetary-soldier",
+          "kind": "changed",
+          "paths": [
+            "image"
+          ]
+        },
+        {
+          "collection": "armors",
+          "id": "ps-26-death-commando",
+          "kind": "changed",
+          "paths": [
+            "image"
+          ]
+        },
+        {
+          "collection": "helmets",
+          "id": "ps-01-interplanetary-soldier",
+          "kind": "changed",
+          "paths": [
+            "image"
+          ]
+        },
+        {
+          "collection": "helmets",
+          "id": "ps-26-death-commando",
+          "kind": "changed",
+          "paths": [
+            "image"
+          ]
+        },
+        {
+          "collection": "player-cards",
+          "id": "herald-of-death",
+          "kind": "changed",
+          "paths": [
+            "image"
+          ]
+        }
+      ]
+    },
     {
       "dataVersion": "2026-12-09.a4380f24",
       "date": "2026-12-09",

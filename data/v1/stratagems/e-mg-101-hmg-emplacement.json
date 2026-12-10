@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-09.a4380f24",
-    "generatedAt": "2026-12-09T20:23:08Z",
+    "dataVersion": "2026-12-10.c2a70764",
+    "generatedAt": "2026-12-10T09:27:19Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -24,9 +24,7 @@
     "wiki": {
       "title": "E/MG-101 HMG Emplacement",
       "url": "https://helldivers.wiki.gg/wiki/E/MG-101_HMG_Emplacement",
-      "flags": [
-        "potentially_outdated"
-      ]
+      "flags": []
     },
     "permitType": "defensive",
     "availability": "loadout",

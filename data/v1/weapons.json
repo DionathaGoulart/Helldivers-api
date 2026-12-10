@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-09.a4380f24",
-    "generatedAt": "2026-12-09T20:23:08Z",
+    "dataVersion": "2026-12-10.c2a70764",
+    "generatedAt": "2026-12-10T09:27:19Z",
     "count": 109,
     "source": {
       "name": "The Helldivers Wiki",
@@ -5020,9 +5020,7 @@
       "wiki": {
         "title": "G/40-K Melta Mine",
         "url": "https://helldivers.wiki.gg/wiki/G/40-K_Melta_Mine",
-        "flags": [
-          "potentially_outdated"
-        ]
+        "flags": []
       },
       "category": "throwable",
       "subcategory": "special",
@@ -9119,9 +9117,7 @@
       "wiki": {
         "title": "P-19 Redeemer",
         "url": "https://helldivers.wiki.gg/wiki/P-19_Redeemer",
-        "flags": [
-          "potentially_outdated"
-        ]
+        "flags": []
       },
       "category": "secondary",
       "subcategory": "pistol",
@@ -9264,9 +9260,7 @@
       "wiki": {
         "title": "P-2 Peacemaker",
         "url": "https://helldivers.wiki.gg/wiki/P-2_Peacemaker",
-        "flags": [
-          "potentially_outdated"
-        ]
+        "flags": []
       },
       "category": "secondary",
       "subcategory": "pistol",
@@ -9311,7 +9305,7 @@
           "kind": "projectile",
           "damage": {
             "standard": 100,
-            "durable": 20,
+            "durable": 32,
             "type": "Ballistic"
           },
           "penetration": {
@@ -9372,7 +9366,7 @@
         "P-2 P › Projectile › Gravity Factor": "100%",
         "P-2 P › Projectile › Penetration Slowdown": "25%",
         "P-2 P › Damage › Standard": "100 Ballistic",
-        "P-2 P › Damage › vs. Durable": "20 Ballistic",
+        "P-2 P › Damage › vs. Durable": "32 Ballistic",
         "P-2 P › Penetration › Direct": "Light",
         "P-2 P › Penetration › Slight Angle": "Light",
         "P-2 P › Penetration › Large Angle": "Light",
@@ -16498,7 +16492,7 @@
       "melee": null,
       "attacks": [
         {
-          "name": "P-2 P",
+          "name": "StA-11 P",
           "kind": "projectile",
           "damage": {
             "standard": 100,
@@ -16514,7 +16508,7 @@
           "projectile": {
             "pellets": null,
             "massG": 7,
-            "initialVelocityMps": 320,
+            "initialVelocityMps": 375,
             "dragFactorPct": null,
             "gravityFactorPct": 100,
             "penetrationSlowdownPct": 25
@@ -16523,7 +16517,7 @@
           "forces": {
             "demolition": 10,
             "stagger": 10,
-            "push": 4
+            "push": 5
           }
         }
       ],
@@ -16556,22 +16550,22 @@
         "STA-11 SMG › Starting Magazines": "5",
         "STA-11 SMG › Mags from Supply": "7",
         "STA-11 SMG › Mags from Ammo Box": "3",
-        "STA-11 SMG › Attacks › P-2 P": "Projectile",
-        "P-2 P › Projectile › Size": "9 mm",
-        "P-2 P › Projectile › Mass": "7 g",
-        "P-2 P › Projectile › Initial Velocity": "320 m/s",
-        "P-2 P › Projectile › Drag Coefficient": "120%",
-        "P-2 P › Projectile › Gravity Factor": "100%",
-        "P-2 P › Projectile › Penetration Slowdown": "25%",
-        "P-2 P › Damage › Standard": "100 Ballistic",
-        "P-2 P › Damage › vs. Durable": "20 Ballistic",
-        "P-2 P › Penetration › Direct": "Light",
-        "P-2 P › Penetration › Slight Angle": "Light",
-        "P-2 P › Penetration › Large Angle": "Light",
-        "P-2 P › Penetration › Extreme Angle": "Unarmored",
-        "P-2 P › Special Effects › Demolition Force": "10",
-        "P-2 P › Special Effects › Stagger Force": "10",
-        "P-2 P › Special Effects › Push Force": "4"
+        "STA-11 SMG › Attacks › StA-11 P": "Projectile",
+        "StA-11 P › Projectile › Size": "9 mm",
+        "StA-11 P › Projectile › Mass": "7 g",
+        "StA-11 P › Projectile › Initial Velocity": "375 m/s",
+        "StA-11 P › Projectile › Drag Coefficient": "120%",
+        "StA-11 P › Projectile › Gravity Factor": "100%",
+        "StA-11 P › Projectile › Penetration Slowdown": "25%",
+        "StA-11 P › Damage › Standard": "100 Ballistic",
+        "StA-11 P › Damage › vs. Durable": "20 Ballistic",
+        "StA-11 P › Penetration › Direct": "Light",
+        "StA-11 P › Penetration › Slight Angle": "Light",
+        "StA-11 P › Penetration › Large Angle": "Light",
+        "StA-11 P › Penetration › Extreme Angle": "Unarmored",
+        "StA-11 P › Special Effects › Demolition Force": "10",
+        "StA-11 P › Special Effects › Stagger Force": "10",
+        "StA-11 P › Special Effects › Push Force": "5"
       },
       "source": {
         "type": "warbond",

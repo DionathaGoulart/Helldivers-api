@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-09.a4380f24",
-    "generatedAt": "2026-12-09T20:23:08Z",
+    "dataVersion": "2026-12-10.c2a70764",
+    "generatedAt": "2026-12-10T09:27:19Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -15,7 +15,12 @@
     "upcoming": true,
     "aliases": [],
     "description": null,
-    "image": null,
+    "image": {
+      "url": "/images/v1/helmets/ps-26-death-commando.dfbc76ad.webp",
+      "width": 172,
+      "height": 172,
+      "wikiFile": "PS-26_Death_Commando_Helmet_Render.png"
+    },
     "wiki": {
       "title": "PS-26 Death Commando",
       "url": "https://helldivers.wiki.gg/wiki/PS-26_Death_Commando",

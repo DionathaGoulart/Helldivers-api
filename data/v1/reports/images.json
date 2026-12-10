@@ -721,6 +721,24 @@
       "bytes": 26452
     },
     {
+      "url": "/images/v1/armors/ps-01-interplanetary-soldier.49ebda25.webp",
+      "wikiFile": "PS-01_Interplanetary_Soldier_Armor_Render.png",
+      "version": "a27784",
+      "rendition": "render",
+      "width": 512,
+      "height": 512,
+      "bytes": 31762
+    },
+    {
+      "url": "/images/v1/armors/ps-26-death-commando.a942e46e.webp",
+      "wikiFile": "PS-26_Death_Commando_Armor_Render.png",
+      "version": "5dc638",
+      "rendition": "render",
+      "width": 512,
+      "height": 512,
+      "bytes": 30108
+    },
+    {
       "url": "/images/v1/armors/re-1861-parade-commander.e53314de.webp",
       "wikiFile": "RE-1861_Parade_Commander_Armor_Render.png",
       "version": "505fcb",
@@ -3295,6 +3313,24 @@
       "bytes": 40058
     },
     {
+      "url": "/images/v1/helmets/ps-01-interplanetary-soldier.67747b46.webp",
+      "wikiFile": "PS-01_Interplanetary_Soldier_Helmet_Render.png",
+      "version": "ba060d",
+      "rendition": "render",
+      "width": 172,
+      "height": 172,
+      "bytes": 7870
+    },
+    {
+      "url": "/images/v1/helmets/ps-26-death-commando.dfbc76ad.webp",
+      "wikiFile": "PS-26_Death_Commando_Helmet_Render.png",
+      "version": "d4e723",
+      "rendition": "render",
+      "width": 172,
+      "height": 172,
+      "bytes": 8882
+    },
+    {
       "url": "/images/v1/helmets/re-1861-parade-commander.36a9dc23.webp",
       "wikiFile": "RE-1861_Parade_Commander_Helmet_Render.png",
       "version": "cf4e2a",
@@ -4850,6 +4886,15 @@
       "width": 276,
       "height": 512,
       "bytes": 7524
+    },
+    {
+      "url": "/images/v1/player-cards/herald-of-death.a48c012c.webp",
+      "wikiFile": "Herald_of_Death_Player_Card_Icon.png",
+      "version": "f98d80",
+      "rendition": "card",
+      "width": 152,
+      "height": 299,
+      "bytes": 9474
     },
     {
       "url": "/images/v1/player-cards/holder-of-the-yellow-line.4d52e1fb.webp",

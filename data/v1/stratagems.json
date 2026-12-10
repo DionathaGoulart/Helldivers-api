@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-09.a4380f24",
-    "generatedAt": "2026-12-09T20:23:08Z",
+    "dataVersion": "2026-12-10.c2a70764",
+    "generatedAt": "2026-12-10T09:27:19Z",
     "count": 121,
     "source": {
       "name": "The Helldivers Wiki",
@@ -4495,7 +4495,6 @@
         "title": "AX/TX-13 Dog Breath",
         "url": "https://helldivers.wiki.gg/wiki/AX/TX-13_Dog_Breath",
         "flags": [
-          "potentially_outdated",
           "broken_file_links"
         ]
       },
@@ -6558,9 +6557,7 @@
       "wiki": {
         "title": "E/MG-101 HMG Emplacement",
         "url": "https://helldivers.wiki.gg/wiki/E/MG-101_HMG_Emplacement",
-        "flags": [
-          "potentially_outdated"
-        ]
+        "flags": []
       },
       "permitType": "defensive",
       "availability": "loadout",
@@ -13166,9 +13163,7 @@
       "wiki": {
         "title": "LAS-99 Quasar Cannon",
         "url": "https://helldivers.wiki.gg/wiki/LAS-99_Quasar_Cannon",
-        "flags": [
-          "potentially_outdated"
-        ]
+        "flags": []
       },
       "permitType": "supply",
       "availability": "loadout",
@@ -15709,7 +15704,6 @@
         "title": "MGX-42 Bullet Storm",
         "url": "https://helldivers.wiki.gg/wiki/MGX-42_Bullet_Storm",
         "flags": [
-          "potentially_outdated",
           "broken_file_links"
         ]
       },

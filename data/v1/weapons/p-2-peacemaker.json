@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-09.a4380f24",
-    "generatedAt": "2026-12-09T20:23:08Z",
+    "dataVersion": "2026-12-10.c2a70764",
+    "generatedAt": "2026-12-10T09:27:19Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -24,9 +24,7 @@
     "wiki": {
       "title": "P-2 Peacemaker",
       "url": "https://helldivers.wiki.gg/wiki/P-2_Peacemaker",
-      "flags": [
-        "potentially_outdated"
-      ]
+      "flags": []
     },
     "category": "secondary",
     "subcategory": "pistol",
@@ -71,7 +69,7 @@
         "kind": "projectile",
         "damage": {
           "standard": 100,
-          "durable": 20,
+          "durable": 32,
           "type": "Ballistic"
         },
         "penetration": {
@@ -132,7 +130,7 @@
       "P-2 P › Projectile › Gravity Factor": "100%",
       "P-2 P › Projectile › Penetration Slowdown": "25%",
       "P-2 P › Damage › Standard": "100 Ballistic",
-      "P-2 P › Damage › vs. Durable": "20 Ballistic",
+      "P-2 P › Damage › vs. Durable": "32 Ballistic",
       "P-2 P › Penetration › Direct": "Light",
       "P-2 P › Penetration › Slight Angle": "Light",
       "P-2 P › Penetration › Large Angle": "Light",
