@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-10.c2a70764",
-    "generatedAt": "2026-12-10T09:27:19Z",
+    "dataVersion": "2026-12-11.f16ddcbc",
+    "generatedAt": "2026-12-11T10:53:11Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -24,7 +24,9 @@
     "wiki": {
       "title": "Seismic Probe",
       "url": "https://helldivers.wiki.gg/wiki/Seismic_Probe",
-      "flags": []
+      "flags": [
+        "broken_file_links"
+      ]
     },
     "permitType": "mission",
     "availability": "objective",

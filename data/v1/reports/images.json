@@ -4717,6 +4717,15 @@
       "bytes": 7402
     },
     {
+      "url": "/images/v1/player-cards/conquerors-mantle.2dfba4b8.webp",
+      "wikiFile": "Conqueror's_Mantle_Player_Card_Icon.png",
+      "version": "8d0484",
+      "rendition": "card",
+      "width": 152,
+      "height": 299,
+      "bytes": 12046
+    },
+    {
       "url": "/images/v1/player-cards/cover-of-darkness.e7922921.webp",
       "wikiFile": "Cover_of_Darkness_Player_Card_Icon.png",
       "version": "c1d1a6",
@@ -5599,15 +5608,6 @@
       "bytes": 2462
     },
     {
-      "url": "/images/v1/stratagems/bom-30-stone-burner.5306e20e.webp",
-      "wikiFile": "Support_Weapon_Stratagem_Fallback_Icon.svg",
-      "version": "255891",
-      "rendition": "icon",
-      "width": 256,
-      "height": 256,
-      "bytes": 2542
-    },
-    {
       "url": "/images/v1/stratagems/call-in-super-destroyer.23d0ec25.webp",
       "wikiFile": "Call_In_Super_Destroyer_Stratagem_Icon_Background.svg",
       "version": "f8ee42",
@@ -5660,15 +5660,6 @@
       "width": 256,
       "height": 256,
       "bytes": 1812
-    },
-    {
-      "url": "/images/v1/stratagems/di-2-shield-piercer.5306e20e.webp",
-      "wikiFile": "Support_Weapon_Stratagem_Fallback_Icon.svg",
-      "version": "255891",
-      "rendition": "icon",
-      "width": 256,
-      "height": 256,
-      "bytes": 2542
     },
     {
       "url": "/images/v1/stratagems/e-at-12-anti-tank-emplacement.ec0c4751.webp",
@@ -7345,6 +7336,15 @@
       "bytes": 8570
     },
     {
+      "url": "/images/v1/weapons/be-3-hive.06d18c14.webp",
+      "wikiFile": "BE-3_Hive_Throwable_Icon.png",
+      "version": "78e4d9",
+      "rendition": "render",
+      "width": 512,
+      "height": 512,
+      "bytes": 19766
+    },
+    {
       "url": "/images/v1/weapons/br-14-adjudicator.e0df31bd.webp",
       "wikiFile": "BR-14_Adjudicator_Primary_Render.png",
       "version": "e74a3d",
@@ -7712,6 +7712,15 @@
       "width": 512,
       "height": 288,
       "bytes": 14440
+    },
+    {
+      "url": "/images/v1/weapons/las-22-shear.e301f983.webp",
+      "wikiFile": "LAS-22_Shear_Primary_Render.png",
+      "version": "9f1659",
+      "rendition": "render",
+      "width": 512,
+      "height": 288,
+      "bytes": 10370
     },
     {
       "url": "/images/v1/weapons/las-5-scythe.b85e3206.webp",
@@ -8226,6 +8235,14 @@
     {
       "url": "/images/v1/passives/blunt-force-mitigation.ad98e519.webp",
       "since": "2026-12-09"
+    },
+    {
+      "url": "/images/v1/stratagems/bom-30-stone-burner.5306e20e.webp",
+      "since": "2026-12-11"
+    },
+    {
+      "url": "/images/v1/stratagems/di-2-shield-piercer.5306e20e.webp",
+      "since": "2026-12-11"
     },
     {
       "url": "/images/v1/warbonds/helldrivers.a3edc025.webp",

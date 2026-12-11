@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-10.c2a70764",
-    "generatedAt": "2026-12-10T09:27:19Z",
+    "dataVersion": "2026-12-11.f16ddcbc",
+    "generatedAt": "2026-12-11T10:53:11Z",
     "count": 30,
     "source": {
       "name": "The Helldivers Wiki",
@@ -21,7 +21,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Anti-Tank",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [
         "g-123-thermite",
@@ -83,7 +85,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Arc",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [
         "arc-12-blitzer",
@@ -107,7 +111,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Backpack",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [],
       "stratagemIds": [
@@ -148,9 +154,12 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Beam",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [
+        "las-22-shear",
         "las-5-scythe",
         "las-7-dagger"
       ],
@@ -172,7 +181,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Caustic",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [
         "g-4-gas",
@@ -199,7 +210,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Chargeup",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [
         "plas-101-purifier",
@@ -224,7 +237,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Eagle",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [],
       "stratagemIds": [
@@ -250,7 +265,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Expendable",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [],
       "stratagemIds": [
@@ -273,7 +290,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Explosive",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [
         "ar-gl-21-one-two",
@@ -358,7 +377,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Guided",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [
         "g-50-seeker",
@@ -383,13 +404,16 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Heat",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [
         "las-12-sai",
         "las-13-trident",
         "las-16-sickle",
         "las-17-double-edge-sickle",
+        "las-22-shear",
         "las-5-scythe",
         "las-58-talon",
         "las-7-dagger"
@@ -411,7 +435,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Heavy_Armor_Penetrating",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [
         "g-12-high-explosive",
@@ -454,7 +480,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Hellpod",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [],
       "stratagemIds": [
@@ -508,7 +536,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Incendiary",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [
         "ar-2-coyote",
@@ -547,7 +577,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Laser_Guided",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [],
       "stratagemIds": [
@@ -565,7 +597,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Light_Armor_Penetrating",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [
         "ar-11-arbitrator",
@@ -624,7 +658,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Medium_Armor_Penetrating",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [
         "ar-2-coyote",
@@ -693,7 +729,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Melee",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [
         "cqc-19-stun-lance",
@@ -721,7 +759,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#One_Handed",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [
         "cb-9-exploding-crossbow",
@@ -776,7 +816,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Orbital",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [],
       "stratagemIds": [
@@ -806,7 +848,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Rounds_Reload",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [
         "dbs-2-double-freedom",
@@ -838,7 +882,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Sentry",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [],
       "stratagemIds": [
@@ -865,7 +911,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Stationary_Reload",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [],
       "stratagemIds": [
@@ -891,7 +939,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Sticky",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [
         "g-109-urchin",
@@ -916,7 +966,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Stimulative",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [
         "p-11-stim-pistol"
@@ -934,7 +986,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Stun",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [
         "ar-32-pacifier",
@@ -960,7 +1014,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Support_Weapon",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [
         "cqc-72-entrenchment-tool",
@@ -1015,7 +1071,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Suppressed",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [
         "ar-59-suppressor",
@@ -1036,7 +1094,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Utility_Item",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [],
       "stratagemIds": [
@@ -1054,7 +1114,9 @@
       "wiki": {
         "title": "Equipment Traits",
         "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Vehicle",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "weaponIds": [],
       "stratagemIds": [

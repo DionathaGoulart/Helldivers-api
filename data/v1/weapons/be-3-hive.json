@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "apiVersion": "v1",
+    "dataVersion": "2026-12-11.f16ddcbc",
+    "generatedAt": "2026-12-11T10:53:11Z",
+    "source": {
+      "name": "The Helldivers Wiki",
+      "url": "https://helldivers.wiki.gg"
+    }
+  },
+  "data": {
+    "id": "be-3-hive",
+    "slug": "be-3-hive",
+    "name": "BE-3 Hive",
+    "upcoming": false,
+    "aliases": [],
+    "description": "The BE-3 Hive is a Special Throwable.",
+    "image": {
+      "url": "/images/v1/weapons/be-3-hive.06d18c14.webp",
+      "width": 512,
+      "height": 512,
+      "wikiFile": "BE-3_Hive_Throwable_Icon.png"
+    },
+    "wiki": {
+      "title": "BE-3 Hive",
+      "url": "https://helldivers.wiki.gg/wiki/BE-3_Hive",
+      "flags": [
+        "potentially_outdated",
+        "broken_file_links"
+      ]
+    },
+    "category": "throwable",
+    "subcategory": "special",
+    "traitIds": [],
+    "firearm": null,
+    "throwable": {
+      "capacity": 4,
+      "startingCount": 4,
+      "fromSupply": 2,
+      "fuseTimeS": null,
+      "cookable": null
+    },
+    "melee": null,
+    "attacks": [
+      {
+        "name": "BE-3 HIVE E",
+        "kind": "explosion",
+        "damage": {
+          "standard": 100,
+          "durable": 100,
+          "type": "Explosion"
+        },
+        "penetration": {
+          "direct": null,
+          "slightAngle": null,
+          "largeAngle": null,
+          "extremeAngle": null
+        },
+        "projectile": null,
+        "area": {
+          "innerRadiusM": 1,
+          "outerRadiusM": 2,
+          "shockwaveRadiusM": 2
+        },
+        "forces": {
+          "demolition": 10,
+          "stagger": 10,
+          "push": 7
+        }
+      },
+      {
+        "name": "BE-3 HIVE MISSILE P",
+        "kind": "projectile",
+        "damage": {
+          "standard": 150,
+          "durable": 150,
+          "type": "Ballistic"
+        },
+        "penetration": {
+          "direct": "heavy",
+          "slightAngle": "heavy",
+          "largeAngle": "heavy",
+          "extremeAngle": "heavy"
+        },
+        "projectile": {
+          "pellets": null,
+          "massG": 11,
+          "initialVelocityMps": 500,
+          "dragFactorPct": null,
+          "gravityFactorPct": 0,
+          "penetrationSlowdownPct": 25
+        },
+        "area": null,
+        "forces": {
+          "demolition": 30,
+          "stagger": 35,
+          "push": 25
+        }
+      },
+      {
+        "name": "BE-3 HIVE MISSILE P E",
+        "kind": "explosion",
+        "damage": {
+          "standard": 400,
+          "durable": 400,
+          "type": "Explosion"
+        },
+        "penetration": {
+          "direct": null,
+          "slightAngle": null,
+          "largeAngle": null,
+          "extremeAngle": null
+        },
+        "projectile": null,
+        "area": {
+          "innerRadiusM": 2.5,
+          "outerRadiusM": 5,
+          "shockwaveRadiusM": 7.5
+        },
+        "forces": {
+          "demolition": 30,
+          "stagger": 25,
+          "push": 50
+        }
+      }
+    ],
+    "statsRaw": {
+      "BE-3 HIVE › Throwables from Supply": "2",
+      "BE-3 HIVE › Max Rounds": "4",
+      "BE-3 HIVE › Starting Rounds": "4",
+      "BE-3 HIVE › Attacks › BE-3 HIVE E": "Explosion",
+      "BE-3 HIVE › Attacks › BE-3 HIVE MISSILE P": "Projectile",
+      "BE-3 HIVE › Attacks › BE-3 HIVE MISSILE P E": "Explosion",
+      "BE-3 HIVE E › Area of Effect › Inner Radius": "1 m",
+      "BE-3 HIVE E › Area of Effect › Outer Radius": "2 m",
+      "BE-3 HIVE E › Area of Effect › Shockwave Radius": "2 m",
+      "BE-3 HIVE E › Area of Effect › Damage Falloff Type": "Quick",
+      "BE-3 HIVE E › Area of Effect › Shrapnel Count": "6",
+      "BE-3 HIVE E › Area of Effect › Shrapnel": "BE-3 HIVE MISSILE_P",
+      "BE-3 HIVE E › Damage › Damage Element": "None",
+      "BE-3 HIVE E › Damage › Inner Radius": "100 Explosion",
+      "BE-3 HIVE E › Damage › Inner Durable": "100 Explosion",
+      "BE-3 HIVE E › Damage › Outer Radius": "99 - 0",
+      "BE-3 HIVE E › Damage › Outer Durable": "99 - 0",
+      "BE-3 HIVE E › Penetration › Inner AP": "Unarmored",
+      "BE-3 HIVE E › Penetration › Outer AP": "Light",
+      "BE-3 HIVE E › Penetration › Shockwave AP": "Unarmored",
+      "BE-3 HIVE E › AoE Effect › Demolition Force": "10",
+      "BE-3 HIVE E › AoE Effect › Stagger Force": "10",
+      "BE-3 HIVE E › AoE Effect › Push Force": "7",
+      "BE-3 HIVE MISSILE P › Projectile › Size": "1 mm",
+      "BE-3 HIVE MISSILE P › Projectile › Mass": "11 g",
+      "BE-3 HIVE MISSILE P › Projectile › Initial Velocity": "500 m/s",
+      "BE-3 HIVE MISSILE P › Projectile › Drag Coefficient": "0%",
+      "BE-3 HIVE MISSILE P › Projectile › Gravity Factor": "0%",
+      "BE-3 HIVE MISSILE P › Projectile › Penetration Slowdown": "25%",
+      "BE-3 HIVE MISSILE P › Projectile › Explosion On Impact": "BE-3 HIVE MISSILE_P_E",
+      "BE-3 HIVE MISSILE P › Damage › Standard": "150 Ballistic",
+      "BE-3 HIVE MISSILE P › Damage › vs. Durable": "150 Ballistic",
+      "BE-3 HIVE MISSILE P › Penetration › Direct": "Heavy",
+      "BE-3 HIVE MISSILE P › Penetration › Slight Angle": "Heavy",
+      "BE-3 HIVE MISSILE P › Penetration › Large Angle": "Heavy",
+      "BE-3 HIVE MISSILE P › Penetration › Extreme Angle": "Heavy",
+      "BE-3 HIVE MISSILE P › Special Effects › Demolition Force": "30",
+      "BE-3 HIVE MISSILE P › Special Effects › Stagger Force": "35",
+      "BE-3 HIVE MISSILE P › Special Effects › Push Force": "25",
+      "BE-3 HIVE MISSILE P E › Area of Effect › Inner Radius": "2.5 m",
+      "BE-3 HIVE MISSILE P E › Area of Effect › Outer Radius": "5 m",
+      "BE-3 HIVE MISSILE P E › Area of Effect › Shockwave Radius": "7.5 m",
+      "BE-3 HIVE MISSILE P E › Area of Effect › Damage Falloff Type": "Quick",
+      "BE-3 HIVE MISSILE P E › Damage › Damage Element": "None",
+      "BE-3 HIVE MISSILE P E › Damage › Inner Radius": "400 Explosion",
+      "BE-3 HIVE MISSILE P E › Damage › Inner Durable": "400 Explosion",
+      "BE-3 HIVE MISSILE P E › Damage › Outer Radius": "399 - 0",
+      "BE-3 HIVE MISSILE P E › Damage › Outer Durable": "399 - 0",
+      "BE-3 HIVE MISSILE P E › Penetration › Inner AP": "Medium",
+      "BE-3 HIVE MISSILE P E › Penetration › Outer AP": "Light",
+      "BE-3 HIVE MISSILE P E › Penetration › Shockwave AP": "Medium",
+      "BE-3 HIVE MISSILE P E › AoE Effect › Demolition Force": "30",
+      "BE-3 HIVE MISSILE P E › AoE Effect › Stagger Force": "25",
+      "BE-3 HIVE MISSILE P E › AoE Effect › Push Force": "50"
+    },
+    "source": {
+      "type": "warbond",
+      "label": "Helldrivers P2",
+      "warbondId": "helldrivers",
+      "page": 2,
+      "cost": {
+        "currency": "medals",
+        "amount": 45
+      },
+      "rotating": null
+    }
+  }
+}

@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-10.c2a70764",
-    "generatedAt": "2026-12-10T09:27:19Z",
+    "dataVersion": "2026-12-11.f16ddcbc",
+    "generatedAt": "2026-12-11T10:53:11Z",
     "count": 28,
     "source": {
       "name": "The Helldivers Wiki",
@@ -1931,7 +1931,7 @@
             },
             {
               "name": "CQC-63 Crysknife",
-              "wikiType": "Meele",
+              "wikiType": "Melee",
               "ref": null,
               "cost": null
             },
@@ -4784,7 +4784,8 @@
       "name": "Helldrivers",
       "upcoming": false,
       "aliases": [
-        "Helldrivers Essential"
+        "Helldrivers Essential",
+        "HelldriversP2"
       ],
       "description": "Helldrivers is an upcoming Essential Warbond that will be available for 700 Super Credits in the Warbonds tab of the Acquisition Center.",
       "image": {
@@ -4866,7 +4867,11 @@
             {
               "name": "LAS-22 Shear",
               "wikiType": "Energy Rifle",
-              "ref": null,
+              "ref": {
+                "collection": "weapons",
+                "id": "las-22-shear",
+                "variant": null
+              },
               "cost": {
                 "currency": "medals",
                 "amount": 35
@@ -4928,7 +4933,11 @@
             {
               "name": "BE-3 Hive",
               "wikiType": "Throwable",
-              "ref": null,
+              "ref": {
+                "collection": "weapons",
+                "id": "be-3-hive",
+                "variant": null
+              },
               "cost": {
                 "currency": "medals",
                 "amount": 45

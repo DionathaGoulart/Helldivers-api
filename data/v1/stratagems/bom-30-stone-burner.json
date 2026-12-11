@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-10.c2a70764",
-    "generatedAt": "2026-12-10T09:27:19Z",
+    "dataVersion": "2026-12-11.f16ddcbc",
+    "generatedAt": "2026-12-11T10:53:11Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -15,12 +15,7 @@
     "upcoming": true,
     "aliases": [],
     "description": "The Stone Burner is a Stratagem that deploys a massive explosive device that must be manually armed.",
-    "image": {
-      "url": "/images/v1/stratagems/bom-30-stone-burner.5306e20e.webp",
-      "width": 256,
-      "height": 256,
-      "wikiFile": "Support_Weapon_Stratagem_Fallback_Icon.svg"
-    },
+    "image": null,
     "wiki": {
       "title": "BOM-30 Stone Burner",
       "url": "https://helldivers.wiki.gg/wiki/BOM-30_Stone_Burner",

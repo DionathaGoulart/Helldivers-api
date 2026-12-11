@@ -1,7 +1,7 @@
 {
   "apiVersion": "v1",
-  "dataVersion": "2026-12-10.c2a70764",
-  "generatedAt": "2026-12-10T09:27:19Z",
+  "dataVersion": "2026-12-11.f16ddcbc",
+  "generatedAt": "2026-12-11T10:53:11Z",
   "source": {
     "name": "The Helldivers Wiki",
     "url": "https://helldivers.wiki.gg"
@@ -47,7 +47,7 @@
       "count": 30
     },
     "weapons": {
-      "count": 109
+      "count": 111
     }
   }
 }
