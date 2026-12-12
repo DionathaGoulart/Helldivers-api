@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-11.f16ddcbc",
-    "generatedAt": "2026-12-11T10:53:11Z",
+    "dataVersion": "2026-12-12.27826821",
+    "generatedAt": "2026-12-12T11:00:13Z",
     "count": 121,
     "source": {
       "name": "The Helldivers Wiki",
@@ -13194,7 +13194,10 @@
       "wiki": {
         "title": "LAS-99 Quasar Cannon",
         "url": "https://helldivers.wiki.gg/wiki/LAS-99_Quasar_Cannon",
-        "flags": []
+        "flags": [
+          "potentially_outdated",
+          "broken_file_links"
+        ]
       },
       "permitType": "supply",
       "availability": "loadout",
@@ -16352,7 +16355,9 @@
       "wiki": {
         "title": "NUX-223 Hellbomb",
         "url": "https://helldivers.wiki.gg/wiki/NUX-223_Hellbomb",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "permitType": "mission",
       "availability": "objective",

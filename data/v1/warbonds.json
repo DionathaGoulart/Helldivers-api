@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-11.f16ddcbc",
-    "generatedAt": "2026-12-11T10:53:11Z",
+    "dataVersion": "2026-12-12.27826821",
+    "generatedAt": "2026-12-12T11:00:13Z",
     "count": 28,
     "source": {
       "name": "The Helldivers Wiki",
@@ -4787,7 +4787,7 @@
         "Helldrivers Essential",
         "HelldriversP2"
       ],
-      "description": "Helldrivers is an upcoming Essential Warbond that will be available for 700 Super Credits in the Warbonds tab of the Acquisition Center.",
+      "description": "Helldrivers is an Essential Warbond that is available for 700 Super Credits in the Warbonds tab of the Acquisition Center.",
       "image": {
         "url": "/images/v1/warbonds/helldrivers.96699808.webp",
         "width": 1024,

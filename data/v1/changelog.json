@@ -1,15 +1,50 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-11.f16ddcbc",
-    "generatedAt": "2026-12-11T10:53:11Z",
-    "count": 62,
+    "dataVersion": "2026-12-12.27826821",
+    "generatedAt": "2026-12-12T11:00:13Z",
+    "count": 63,
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
     }
   },
   "data": [
+    {
+      "dataVersion": "2026-12-12.27826821",
+      "date": "2026-12-12",
+      "summary": {
+        "added": 0,
+        "changed": 3,
+        "removed": 0
+      },
+      "changes": [
+        {
+          "collection": "warbonds",
+          "id": "helldrivers",
+          "kind": "changed",
+          "paths": [
+            "description"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "las-99-quasar-cannon",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "nux-223-hellbomb",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        }
+      ]
+    },
     {
       "dataVersion": "2026-12-11.f16ddcbc",
       "date": "2026-12-11",
