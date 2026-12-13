@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-12.27826821",
-    "generatedAt": "2026-12-12T11:00:13Z",
+    "dataVersion": "2026-12-13.2ddbf471",
+    "generatedAt": "2026-12-13T09:05:22Z",
     "count": 121,
     "source": {
       "name": "The Helldivers Wiki",
@@ -659,7 +659,8 @@
         "title": "A/FLAM-40 Flame Sentry",
         "url": "https://helldivers.wiki.gg/wiki/A/FLAM-40_Flame_Sentry",
         "flags": [
-          "potentially_outdated"
+          "potentially_outdated",
+          "broken_file_links"
         ]
       },
       "permitType": "defensive",
@@ -2683,7 +2684,8 @@
         "title": "AC-8 Autocannon",
         "url": "https://helldivers.wiki.gg/wiki/AC-8_Autocannon",
         "flags": [
-          "potentially_outdated"
+          "potentially_outdated",
+          "broken_file_links"
         ]
       },
       "permitType": "supply",
@@ -3297,7 +3299,8 @@
         "title": "APW-1 Anti-Materiel Rifle",
         "url": "https://helldivers.wiki.gg/wiki/APW-1_Anti-Materiel_Rifle",
         "flags": [
-          "potentially_outdated"
+          "potentially_outdated",
+          "broken_file_links"
         ]
       },
       "permitType": "supply",
@@ -4081,7 +4084,8 @@
         "title": "AX/FLAM-75 Hot Dog",
         "url": "https://helldivers.wiki.gg/wiki/AX/FLAM-75_Hot_Dog",
         "flags": [
-          "potentially_outdated"
+          "potentially_outdated",
+          "broken_file_links"
         ]
       },
       "permitType": "supply",
@@ -4508,6 +4512,7 @@
         "title": "AX/TX-13 Dog Breath",
         "url": "https://helldivers.wiki.gg/wiki/AX/TX-13_Dog_Breath",
         "flags": [
+          "potentially_outdated",
           "broken_file_links"
         ]
       },
@@ -4818,7 +4823,10 @@
       "wiki": {
         "title": "B-100 Portable Hellbomb",
         "url": "https://helldivers.wiki.gg/wiki/B-100_Portable_Hellbomb",
-        "flags": []
+        "flags": [
+          "potentially_outdated",
+          "broken_file_links"
+        ]
       },
       "permitType": "supply",
       "availability": "loadout",
@@ -5207,6 +5215,7 @@
         "title": "B/MD C4 Pack",
         "url": "https://helldivers.wiki.gg/wiki/B/MD_C4_Pack",
         "flags": [
+          "potentially_outdated",
           "broken_file_links"
         ]
       },
@@ -5901,7 +5910,10 @@
       "wiki": {
         "title": "CQC-9 Defoliation Tool",
         "url": "https://helldivers.wiki.gg/wiki/CQC-9_Defoliation_Tool",
-        "flags": []
+        "flags": [
+          "potentially_outdated",
+          "broken_file_links"
+        ]
       },
       "permitType": "supply",
       "availability": "loadout",
@@ -6573,7 +6585,10 @@
       "wiki": {
         "title": "E/MG-101 HMG Emplacement",
         "url": "https://helldivers.wiki.gg/wiki/E/MG-101_HMG_Emplacement",
-        "flags": []
+        "flags": [
+          "potentially_outdated",
+          "broken_file_links"
+        ]
       },
       "permitType": "defensive",
       "availability": "loadout",
@@ -6922,7 +6937,8 @@
         "title": "Eagle 500kg Bomb",
         "url": "https://helldivers.wiki.gg/wiki/Eagle_500kg_Bomb",
         "flags": [
-          "potentially_outdated"
+          "potentially_outdated",
+          "broken_file_links"
         ]
       },
       "permitType": "offensive",
@@ -7171,7 +7187,8 @@
         "title": "Eagle Airstrike",
         "url": "https://helldivers.wiki.gg/wiki/Eagle_Airstrike",
         "flags": [
-          "potentially_outdated"
+          "potentially_outdated",
+          "broken_file_links"
         ]
       },
       "permitType": "offensive",
@@ -7800,7 +7817,8 @@
         "title": "Eagle Gas Airstrike",
         "url": "https://helldivers.wiki.gg/wiki/Eagle_Gas_Airstrike",
         "flags": [
-          "potentially_outdated"
+          "potentially_outdated",
+          "broken_file_links"
         ]
       },
       "permitType": "offensive",
@@ -8071,7 +8089,8 @@
         "title": "Eagle Napalm Airstrike",
         "url": "https://helldivers.wiki.gg/wiki/Eagle_Napalm_Airstrike",
         "flags": [
-          "potentially_outdated"
+          "potentially_outdated",
+          "broken_file_links"
         ]
       },
       "permitType": "offensive",
@@ -8357,7 +8376,9 @@
       "wiki": {
         "title": "Eagle Rearm",
         "url": "https://helldivers.wiki.gg/wiki/Eagle_Rearm",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "permitType": "mission",
       "availability": "mission",
@@ -8422,7 +8443,8 @@
         "title": "Eagle Smoke Strike",
         "url": "https://helldivers.wiki.gg/wiki/Eagle_Smoke_Strike",
         "flags": [
-          "potentially_outdated"
+          "potentially_outdated",
+          "broken_file_links"
         ]
       },
       "permitType": "offensive",
@@ -8621,7 +8643,8 @@
         "title": "Eagle Strafing Run",
         "url": "https://helldivers.wiki.gg/wiki/Eagle_Strafing_Run",
         "flags": [
-          "potentially_outdated"
+          "potentially_outdated",
+          "broken_file_links"
         ]
       },
       "permitType": "offensive",
@@ -9327,6 +9350,7 @@
         "title": "EAT-700 Expendable Napalm",
         "url": "https://helldivers.wiki.gg/wiki/EAT-700_Expendable_Napalm",
         "flags": [
+          "potentially_outdated",
           "broken_file_links"
         ]
       },
@@ -9741,7 +9765,8 @@
         "title": "EXO-45 Patriot Exosuit",
         "url": "https://helldivers.wiki.gg/wiki/EXO-45_Patriot_Exosuit",
         "flags": [
-          "potentially_outdated"
+          "potentially_outdated",
+          "broken_file_links"
         ]
       },
       "permitType": "supply",
@@ -11038,7 +11063,8 @@
         "title": "FAF-14 Spear",
         "url": "https://helldivers.wiki.gg/wiki/FAF-14_Spear",
         "flags": [
-          "potentially_outdated"
+          "potentially_outdated",
+          "broken_file_links"
         ]
       },
       "permitType": "supply",
@@ -13408,7 +13434,10 @@
       "wiki": {
         "title": "LIFT-182 Warp Pack",
         "url": "https://helldivers.wiki.gg/wiki/LIFT-182_Warp_Pack",
-        "flags": []
+        "flags": [
+          "potentially_outdated",
+          "broken_file_links"
+        ]
       },
       "permitType": "supply",
       "availability": "loadout",
@@ -13694,7 +13723,10 @@
       "wiki": {
         "title": "LIFT-860 Hover Pack",
         "url": "https://helldivers.wiki.gg/wiki/LIFT-860_Hover_Pack",
-        "flags": []
+        "flags": [
+          "potentially_outdated",
+          "broken_file_links"
+        ]
       },
       "permitType": "supply",
       "availability": "loadout",
@@ -13790,7 +13822,8 @@
         "title": "M-1000 Maxigun",
         "url": "https://helldivers.wiki.gg/wiki/M-1000_Maxigun",
         "flags": [
-          "potentially_outdated"
+          "potentially_outdated",
+          "broken_file_links"
         ]
       },
       "permitType": "supply",
@@ -13962,7 +13995,10 @@
       "wiki": {
         "title": "M-102 Gunner FRV",
         "url": "https://helldivers.wiki.gg/wiki/M-102_Gunner_FRV",
-        "flags": []
+        "flags": [
+          "potentially_outdated",
+          "broken_file_links"
+        ]
       },
       "permitType": "supply",
       "availability": "loadout",
@@ -16467,7 +16503,8 @@
         "title": "Orbital 120mm HE Barrage",
         "url": "https://helldivers.wiki.gg/wiki/Orbital_120mm_HE_Barrage",
         "flags": [
-          "potentially_outdated"
+          "potentially_outdated",
+          "broken_file_links"
         ]
       },
       "permitType": "offensive",
@@ -17303,7 +17340,8 @@
         "title": "Orbital EMS Strike",
         "url": "https://helldivers.wiki.gg/wiki/Orbital_EMS_Strike",
         "flags": [
-          "potentially_outdated"
+          "potentially_outdated",
+          "broken_file_links"
         ]
       },
       "permitType": "offensive",
@@ -17521,7 +17559,8 @@
         "title": "Orbital Gas Strike",
         "url": "https://helldivers.wiki.gg/wiki/Orbital_Gas_Strike",
         "flags": [
-          "potentially_outdated"
+          "potentially_outdated",
+          "broken_file_links"
         ]
       },
       "permitType": "offensive",
@@ -17775,7 +17814,8 @@
         "title": "Orbital Gatling Barrage",
         "url": "https://helldivers.wiki.gg/wiki/Orbital_Gatling_Barrage",
         "flags": [
-          "potentially_outdated"
+          "potentially_outdated",
+          "broken_file_links"
         ]
       },
       "permitType": "offensive",
@@ -18081,7 +18121,10 @@
       "wiki": {
         "title": "Orbital Laser",
         "url": "https://helldivers.wiki.gg/wiki/Orbital_Laser",
-        "flags": []
+        "flags": [
+          "potentially_outdated",
+          "broken_file_links"
+        ]
       },
       "permitType": "offensive",
       "availability": "loadout",
@@ -18254,7 +18297,8 @@
         "title": "Orbital Napalm Barrage",
         "url": "https://helldivers.wiki.gg/wiki/Orbital_Napalm_Barrage",
         "flags": [
-          "potentially_outdated"
+          "potentially_outdated",
+          "broken_file_links"
         ]
       },
       "permitType": "offensive",
@@ -18939,7 +18983,8 @@
         "title": "Orbital Smoke Strike",
         "url": "https://helldivers.wiki.gg/wiki/Orbital_Smoke_Strike",
         "flags": [
-          "potentially_outdated"
+          "potentially_outdated",
+          "broken_file_links"
         ]
       },
       "permitType": "offensive",
@@ -19121,7 +19166,8 @@
         "title": "Orbital Walking Barrage",
         "url": "https://helldivers.wiki.gg/wiki/Orbital_Walking_Barrage",
         "flags": [
-          "potentially_outdated"
+          "potentially_outdated",
+          "broken_file_links"
         ]
       },
       "permitType": "offensive",
@@ -19336,7 +19382,8 @@
         "title": "PLAS-45 Epoch",
         "url": "https://helldivers.wiki.gg/wiki/PLAS-45_Epoch",
         "flags": [
-          "potentially_outdated"
+          "potentially_outdated",
+          "broken_file_links"
         ]
       },
       "permitType": "supply",
@@ -21098,7 +21145,9 @@
       "wiki": {
         "title": "SEAF Artillery",
         "url": "https://helldivers.wiki.gg/wiki/SEAF_Artillery",
-        "flags": []
+        "flags": [
+          "broken_file_links"
+        ]
       },
       "permitType": "mission",
       "availability": "objective",
@@ -22922,7 +22971,8 @@
         "title": "TD-220 Bastion MK XVI",
         "url": "https://helldivers.wiki.gg/wiki/TD-220_Bastion_MK_XVI",
         "flags": [
-          "potentially_outdated"
+          "potentially_outdated",
+          "broken_file_links"
         ]
       },
       "permitType": "supply",

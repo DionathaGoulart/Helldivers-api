@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "apiVersion": "v1",
+    "dataVersion": "2026-12-13.2ddbf471",
+    "generatedAt": "2026-12-13T09:05:22Z",
+    "source": {
+      "name": "The Helldivers Wiki",
+      "url": "https://helldivers.wiki.gg"
+    }
+  },
+  "data": {
+    "id": "void-veteran",
+    "slug": "void-veteran",
+    "name": "Void Veteran",
+    "upcoming": false,
+    "aliases": [],
+    "description": "In memory of the brave souls that entered the Void and didn't return.",
+    "image": {
+      "url": "/images/v1/capes/void-veteran.2209ba08.webp",
+      "width": 512,
+      "height": 512,
+      "wikiFile": "Void_Veteran_Cape_Render.png"
+    },
+    "wiki": {
+      "title": "Void Veteran",
+      "url": "https://helldivers.wiki.gg/wiki/Void_Veteran",
+      "flags": []
+    },
+    "setIds": [],
+    "playerCardId": null,
+    "source": {
+      "type": "event",
+      "label": "Mental Fortitude",
+      "warbondId": null,
+      "page": null,
+      "cost": null,
+      "rotating": null
+    }
+  }
+}

@@ -2080,6 +2080,15 @@
       "bytes": 23890
     },
     {
+      "url": "/images/v1/capes/void-veteran.2209ba08.webp",
+      "wikiFile": "Void_Veteran_Cape_Render.png",
+      "version": "14370c",
+      "rendition": "render",
+      "width": 512,
+      "height": 512,
+      "bytes": 22478
+    },
+    {
       "url": "/images/v1/capes/watchful-compatriot.1cee0383.webp",
       "wikiFile": "Watchful_Compatriot_Cape_Render.png",
       "version": "e0f184",
@@ -2681,6 +2690,15 @@
       "width": 512,
       "height": 512,
       "bytes": 36082
+    },
+    {
+      "url": "/images/v1/helmets/b-01-tactical-hood.fd29d642.webp",
+      "wikiFile": "B-01_Tactical_Hood_Helmet_Render.png",
+      "version": "14b2c3",
+      "rendition": "render",
+      "width": 512,
+      "height": 512,
+      "bytes": 43682
     },
     {
       "url": "/images/v1/helmets/b-01-tactical.74b9a99e.webp",

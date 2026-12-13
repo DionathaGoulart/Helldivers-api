@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-12.27826821",
-    "generatedAt": "2026-12-12T11:00:13Z",
+    "dataVersion": "2026-12-13.2ddbf471",
+    "generatedAt": "2026-12-13T09:05:22Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -186,7 +186,7 @@
             }
           },
           {
-            "name": "Boundary Banker",
+            "name": "Boundary Banner",
             "wikiType": "Cape",
             "ref": {
               "collection": "capes",
@@ -199,7 +199,7 @@
             }
           },
           {
-            "name": "Boundary Banker",
+            "name": "Boundary Banner",
             "wikiType": "Player Card",
             "ref": {
               "collection": "player-cards",
