@@ -1,15 +1,112 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-13.2ddbf471",
-    "generatedAt": "2026-12-13T09:05:22Z",
-    "count": 64,
+    "dataVersion": "2026-12-14.0c5647dd",
+    "generatedAt": "2026-12-14T09:30:04Z",
+    "count": 65,
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
     }
   },
   "data": [
+    {
+      "dataVersion": "2026-12-14.0c5647dd",
+      "date": "2026-12-14",
+      "summary": {
+        "added": 0,
+        "changed": 9,
+        "removed": 0
+      },
+      "changes": [
+        {
+          "collection": "warbonds",
+          "id": "desert-legionnaires",
+          "kind": "changed",
+          "paths": [
+            "pages[0].items",
+            "pages[1].items",
+            "pages[2].items[0].name",
+            "pages[2].items[0].wikiType",
+            "pages[2].items[0].ref",
+            "pages[2].items[0].cost",
+            "pages[2].items[1].name",
+            "pages[2].items[1].wikiType",
+            "pages[2].items[1].ref",
+            "pages[2].items[2].name",
+            "pages[2].items[2].wikiType",
+            "pages[2].items[2].ref",
+            "pages[2].items[3].name",
+            "pages[2].items[3].wikiType"
+          ]
+        },
+        {
+          "collection": "weapons",
+          "id": "las-22-shear",
+          "kind": "changed",
+          "paths": [
+            "description",
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "di-2-shield-piercer",
+          "kind": "changed",
+          "paths": [
+            "source.page"
+          ]
+        },
+        {
+          "collection": "armors",
+          "id": "kdm-73-dragoon",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "armors",
+          "id": "kdm-763-pacesetter",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "helmets",
+          "id": "kdm-73-dragoon",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "helmets",
+          "id": "kdm-763-pacesetter",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "armor-sets",
+          "id": "kdm-73-dragoon",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "armor-sets",
+          "id": "kdm-763-pacesetter",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        }
+      ]
+    },
     {
       "dataVersion": "2026-12-13.2ddbf471",
       "date": "2026-12-13",

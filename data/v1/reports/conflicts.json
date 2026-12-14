@@ -302,7 +302,7 @@
     {
       "collection": "warbonds",
       "id": "desert-legionnaires",
-      "field": "pages[2].items[1].cost",
+      "field": "pages[2].items[0].cost",
       "rule": 1,
       "chosen": null,
       "candidates": [
