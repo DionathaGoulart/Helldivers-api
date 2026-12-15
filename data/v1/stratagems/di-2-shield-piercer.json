@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-14.0c5647dd",
-    "generatedAt": "2026-12-14T09:30:04Z",
+    "dataVersion": "2026-12-15.54686b9d",
+    "generatedAt": "2026-12-15T15:23:44Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -57,18 +57,176 @@
     ],
     "supportWeapon": null,
     "backpack": null,
-    "attacks": [],
+    "attacks": [
+      {
+        "name": "DI-2 P",
+        "kind": "projectile",
+        "damage": {
+          "standard": 1000,
+          "durable": 1000,
+          "type": "Ballistic"
+        },
+        "penetration": {
+          "direct": "anti_tank_ii",
+          "slightAngle": "anti_tank_ii",
+          "largeAngle": "anti_tank_ii",
+          "extremeAngle": "unarmored"
+        },
+        "projectile": {
+          "pellets": null,
+          "massG": 800,
+          "initialVelocityMps": 150,
+          "dragFactorPct": null,
+          "gravityFactorPct": 0,
+          "penetrationSlowdownPct": 85
+        },
+        "area": null,
+        "forces": {
+          "demolition": 30,
+          "stagger": 40,
+          "push": 25
+        }
+      },
+      {
+        "name": "DI-2 P IE",
+        "kind": "explosion",
+        "damage": {
+          "standard": 150,
+          "durable": 150,
+          "type": "Explosion"
+        },
+        "penetration": {
+          "direct": null,
+          "slightAngle": null,
+          "largeAngle": null,
+          "extremeAngle": null
+        },
+        "projectile": null,
+        "area": {
+          "innerRadiusM": 1.5,
+          "outerRadiusM": 3,
+          "shockwaveRadiusM": 6
+        },
+        "forces": {
+          "demolition": 30,
+          "stagger": 40,
+          "push": 40
+        }
+      },
+      {
+        "name": "DI-2 P1",
+        "kind": "projectile",
+        "damage": {
+          "standard": 1000,
+          "durable": 1000,
+          "type": "Ballistic"
+        },
+        "penetration": {
+          "direct": "anti_tank_ii",
+          "slightAngle": "anti_tank_ii",
+          "largeAngle": "anti_tank_ii",
+          "extremeAngle": "unarmored"
+        },
+        "projectile": {
+          "pellets": null,
+          "massG": 800,
+          "initialVelocityMps": 150,
+          "dragFactorPct": null,
+          "gravityFactorPct": 0,
+          "penetrationSlowdownPct": 85
+        },
+        "area": null,
+        "forces": {
+          "demolition": 30,
+          "stagger": 40,
+          "push": 25
+        }
+      }
+    ],
     "statsRaw": {
       "Permit Type": "Supply",
       "Traits": "Support Weapon • Guided",
-      "Weapon Category": "Support Weapons"
+      "Weapon Category": "Support Weapons",
+      "Standard Damage": "0",
+      "Armor Penetration": "0",
+      "Fire Rate": "100",
+      "Capacity": "3",
+      "Spare Mags": "12 Rounds",
+      "Ergonomics": "35",
+      "DI-2 SHIELD PIERCER › Fire Rate": "100 rpm",
+      "DI-2 SHIELD PIERCER › Drift Recoil": "↔[60.00] ↕[60.00]",
+      "DI-2 SHIELD PIERCER › Climb Recoil": "↔[50.00] ↕[240.00]",
+      "DI-2 SHIELD PIERCER › Spread": "↔[4.00] ↕[4.00]",
+      "DI-2 SHIELD PIERCER › Base Sway": "1",
+      "DI-2 SHIELD PIERCER › Base Ergonomics": "35",
+      "DI-2 SHIELD PIERCER › Noise When Firing": "Medium (~48m)",
+      "DI-2 SHIELD PIERCER › Capacity": "3",
+      "DI-2 SHIELD PIERCER › Spare Rounds": "12",
+      "DI-2 SHIELD PIERCER › Starting Rounds": "9",
+      "DI-2 SHIELD PIERCER › Rounds from Supply": "6",
+      "DI-2 SHIELD PIERCER › Rounds from Ammo Box": "3",
+      "DI-2 SHIELD PIERCER › Attacks › DI-2 P": "Projectile",
+      "DI-2 SHIELD PIERCER › Attacks › DI-2 P1": "Projectile",
+      "DI-2 SHIELD PIERCER › Attacks › DI-2 P IE": "Explosion",
+      "DI-2 P › Projectile › Size": "66 mm",
+      "DI-2 P › Projectile › Mass": "800 g",
+      "DI-2 P › Projectile › Initial Velocity": "150 m/s",
+      "DI-2 P › Projectile › Drag Coefficient": "0%",
+      "DI-2 P › Projectile › Gravity Factor": "0%",
+      "DI-2 P › Projectile › Lifetime": "12 sec",
+      "DI-2 P › Projectile › Penetration Slowdown": "85%",
+      "DI-2 P › Projectile › Explosion On Impact": "DI-2_P_IE",
+      "DI-2 P › Damage › Standard": "1000 Ballistic",
+      "DI-2 P › Damage › vs. Durable": "1000 Ballistic",
+      "DI-2 P › Penetration › Direct": "Anti-Tank II",
+      "DI-2 P › Penetration › Slight Angle": "Anti-Tank II",
+      "DI-2 P › Penetration › Large Angle": "Anti-Tank II",
+      "DI-2 P › Penetration › Extreme Angle": "Unarmored",
+      "DI-2 P › Special Effects › Demolition Force": "30",
+      "DI-2 P › Special Effects › Stagger Force": "40",
+      "DI-2 P › Special Effects › Push Force": "25",
+      "DI-2 P IE › Area of Effect › Inner Radius": "1.5 m",
+      "DI-2 P IE › Area of Effect › Outer Radius": "3 m",
+      "DI-2 P IE › Area of Effect › Shockwave Radius": "6 m",
+      "DI-2 P IE › Area of Effect › Damage Falloff Type": "Quick",
+      "DI-2 P IE › Damage › Damage Element": "None",
+      "DI-2 P IE › Damage › Inner Radius": "150 Explosion",
+      "DI-2 P IE › Damage › Inner Durable": "150 Explosion",
+      "DI-2 P IE › Damage › Outer Radius": "149 - 0",
+      "DI-2 P IE › Damage › Outer Durable": "149 - 0",
+      "DI-2 P IE › Penetration › Inner AP": "Medium",
+      "DI-2 P IE › Penetration › Outer AP": "Light",
+      "DI-2 P IE › Penetration › Shockwave AP": "Medium",
+      "DI-2 P IE › AoE Effect › Demolition Force": "30",
+      "DI-2 P IE › AoE Effect › Stagger Force": "40",
+      "DI-2 P IE › AoE Effect › Push Force": "40",
+      "DI-2 P1 › Projectile › Size": "66 mm",
+      "DI-2 P1 › Projectile › Mass": "800 g",
+      "DI-2 P1 › Projectile › Initial Velocity": "150 m/s",
+      "DI-2 P1 › Projectile › Drag Coefficient": "0%",
+      "DI-2 P1 › Projectile › Gravity Factor": "0%",
+      "DI-2 P1 › Projectile › Lifetime": "12 sec",
+      "DI-2 P1 › Projectile › Penetration Slowdown": "85%",
+      "DI-2 P1 › Projectile › Explosion On Impact": "DI-2_P_IE",
+      "DI-2 P1 › Damage › Standard": "1000 Ballistic",
+      "DI-2 P1 › Damage › vs. Durable": "1000 Ballistic",
+      "DI-2 P1 › Penetration › Direct": "Anti-Tank II",
+      "DI-2 P1 › Penetration › Slight Angle": "Anti-Tank II",
+      "DI-2 P1 › Penetration › Large Angle": "Anti-Tank II",
+      "DI-2 P1 › Penetration › Extreme Angle": "Unarmored",
+      "DI-2 P1 › Special Effects › Demolition Force": "30",
+      "DI-2 P1 › Special Effects › Stagger Force": "40",
+      "DI-2 P1 › Special Effects › Push Force": "25"
     },
     "source": {
       "type": "warbond",
       "label": "Desert Legionnaires",
       "warbondId": "desert-legionnaires",
-      "page": 2,
-      "cost": null,
+      "page": 3,
+      "cost": {
+        "currency": "medals",
+        "amount": 110
+      },
       "rotating": null
     }
   }

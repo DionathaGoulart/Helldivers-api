@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-14.0c5647dd",
-    "generatedAt": "2026-12-14T09:30:04Z",
+    "dataVersion": "2026-12-15.54686b9d",
+    "generatedAt": "2026-12-15T15:23:44Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -15,7 +15,12 @@
     "upcoming": true,
     "aliases": [],
     "description": "Herald of Death is a cape and a player card in Helldivers 2.",
-    "image": null,
+    "image": {
+      "url": "/images/v1/capes/herald-of-death.217a65ca.webp",
+      "width": 512,
+      "height": 512,
+      "wikiFile": "Herald_of_Death_Cape_Render.png"
+    },
     "wiki": {
       "title": "Herald of Death",
       "url": "https://helldivers.wiki.gg/wiki/Herald_of_Death",
@@ -30,7 +35,10 @@
       "label": "Desert Legionnaires",
       "warbondId": "desert-legionnaires",
       "page": 1,
-      "cost": null,
+      "cost": {
+        "currency": "medals",
+        "amount": 8
+      },
       "rotating": null
     }
   }

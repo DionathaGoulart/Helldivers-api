@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-14.0c5647dd",
-    "generatedAt": "2026-12-14T09:30:04Z",
+    "dataVersion": "2026-12-15.54686b9d",
+    "generatedAt": "2026-12-15T15:23:44Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -14,7 +14,7 @@
     "name": "R-2124 Constitution",
     "upcoming": false,
     "aliases": [],
-    "description": "The R-2124 Constitution is a bolt-action Primary Marksman Rifle reminiscent of pre-Democratic rifles. It is affixed with a bayonet, improving melee damage and range.",
+    "description": "The R-2124 Constitution is a bolt-action Primary Marksman Rifle reminiscent of pre-Democratic rifles. It is affixed with a bayonet, improving melee damage.",
     "image": {
       "url": "/images/v1/weapons/r-2124-constitution.ce51d779.webp",
       "width": 512,

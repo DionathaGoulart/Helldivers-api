@@ -1,15 +1,1291 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-14.0c5647dd",
-    "generatedAt": "2026-12-14T09:30:04Z",
-    "count": 65,
+    "dataVersion": "2026-12-15.54686b9d",
+    "generatedAt": "2026-12-15T15:23:44Z",
+    "count": 66,
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
     }
   },
   "data": [
+    {
+      "dataVersion": "2026-12-15.54686b9d",
+      "date": "2026-12-15",
+      "summary": {
+        "added": 0,
+        "changed": 142,
+        "removed": 0
+      },
+      "changes": [
+        {
+          "collection": "warbonds",
+          "id": "desert-legionnaires",
+          "kind": "changed",
+          "paths": [
+            "upcoming",
+            "description",
+            "image.url",
+            "image.wikiFile",
+            "wiki.flags",
+            "medalsAllPages",
+            "medalsAllItems",
+            "pages[0].items",
+            "pages[1].items",
+            "pages[2].items"
+          ]
+        },
+        {
+          "collection": "weapons",
+          "id": "r-2-amendment",
+          "kind": "changed",
+          "paths": [
+            "description"
+          ]
+        },
+        {
+          "collection": "weapons",
+          "id": "r-2124-constitution",
+          "kind": "changed",
+          "paths": [
+            "description"
+          ]
+        },
+        {
+          "collection": "weapons",
+          "id": "sg-97-sweeper",
+          "kind": "changed",
+          "paths": [
+            "description"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "a-ac-8-autocannon-sentry",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "a-arc-3-tesla-tower",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "a-flam-40-flame-sentry",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "a-g-16-gatling-sentry",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "a-gm-17-gas-mortar-sentry",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "a-las-98-laser-sentry",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "a-m-12-mortar-sentry",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "a-m-23-ems-mortar-sentry",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "a-mg-43-machine-gun-sentry",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "a-mls-4x-rocket-sentry",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "ac-8-autocannon",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "activate-e-711-extraction-drill",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "apw-1-anti-materiel-rifle",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "aquifer-drill",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "arc-3-arc-thrower",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "ax-flam-75-hot-dog",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "b-100-portable-hellbomb",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "b-flam-80-cremator",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "bom-30-stone-burner",
+          "kind": "changed",
+          "paths": [
+            "image",
+            "attacks",
+            "statsRaw[\"BOM-30 STONE BURNER › Attacks › BOM-30 STONE BURNER E\"]",
+            "statsRaw[\"BOM-30 STONE BURNER › Attacks › RadiationStingBomb\"]",
+            "statsRaw[\"BOM-30 STONE BURNER E › Area of Effect › Inner Radius\"]",
+            "statsRaw[\"BOM-30 STONE BURNER E › Area of Effect › Outer Radius\"]",
+            "statsRaw[\"BOM-30 STONE BURNER E › Area of Effect › Shockwave Radius\"]",
+            "statsRaw[\"BOM-30 STONE BURNER E › Area of Effect › AoE Duration\"]",
+            "statsRaw[\"BOM-30 STONE BURNER E › Area of Effect › Damage Falloff Type\"]",
+            "statsRaw[\"BOM-30 STONE BURNER E › Damage › Damage Element\"]",
+            "statsRaw[\"BOM-30 STONE BURNER E › Damage › Inner Radius\"]",
+            "statsRaw[\"BOM-30 STONE BURNER E › Damage › Inner Durable\"]",
+            "statsRaw[\"BOM-30 STONE BURNER E › Damage › Outer Radius\"]",
+            "statsRaw[\"BOM-30 STONE BURNER E › Damage › Outer Durable\"]",
+            "statsRaw[\"BOM-30 STONE BURNER E › Penetration › Inner AP\"]",
+            "statsRaw[\"BOM-30 STONE BURNER E › Penetration › Outer AP\"]",
+            "statsRaw[\"BOM-30 STONE BURNER E › Penetration › Shockwave AP\"]",
+            "statsRaw[\"BOM-30 STONE BURNER E › AoE Effect › Status\"]",
+            "statsRaw[\"BOM-30 STONE BURNER E › AoE Effect › Status Strength\"]",
+            "statsRaw[\"BOM-30 STONE BURNER E › AoE Effect › Demolition Force\"]",
+            "statsRaw[\"BOM-30 STONE BURNER E › AoE Effect › Stagger Force\"]",
+            "statsRaw[\"BOM-30 STONE BURNER E › AoE Effect › Push Force\"]",
+            "statsRaw[\"RadiationStingBomb › Status › Status Duration\"]",
+            "statsRaw[\"RadiationStingBomb › Damage › Standard\"]",
+            "statsRaw[\"RadiationStingBomb › Damage › vs. Durable\"]",
+            "statsRaw[\"RadiationStingBomb › Penetration › Direct\"]",
+            "statsRaw[\"RadiationStingBomb › Penetration › Slight Angle\"]",
+            "statsRaw[\"RadiationStingBomb › Penetration › Large Angle\"]",
+            "statsRaw[\"RadiationStingBomb › Penetration › Extreme Angle\"]",
+            "statsRaw[\"RadiationStingBomb › Special Effects › Demolition Force\"]",
+            "statsRaw[\"RadiationStingBomb › Special Effects › Stagger Force\"]",
+            "statsRaw[\"RadiationStingBomb › Special Effects › Push Force\"]",
+            "source.cost"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "call-in-super-destroyer",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "cargo-container",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "cqc-1-one-true-flag",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "cqc-20-breaching-hammer",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "cqc-9-defoliation-tool",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "dark-fluid-vessel",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "di-2-shield-piercer",
+          "kind": "changed",
+          "paths": [
+            "attacks",
+            "statsRaw[\"Standard Damage\"]",
+            "statsRaw[\"Armor Penetration\"]",
+            "statsRaw[\"Fire Rate\"]",
+            "statsRaw.Capacity",
+            "statsRaw[\"Spare Mags\"]",
+            "statsRaw.Ergonomics",
+            "statsRaw[\"DI-2 SHIELD PIERCER › Fire Rate\"]",
+            "statsRaw[\"DI-2 SHIELD PIERCER › Drift Recoil\"]",
+            "statsRaw[\"DI-2 SHIELD PIERCER › Climb Recoil\"]",
+            "statsRaw[\"DI-2 SHIELD PIERCER › Spread\"]",
+            "statsRaw[\"DI-2 SHIELD PIERCER › Base Sway\"]",
+            "statsRaw[\"DI-2 SHIELD PIERCER › Base Ergonomics\"]",
+            "statsRaw[\"DI-2 SHIELD PIERCER › Noise When Firing\"]",
+            "statsRaw[\"DI-2 SHIELD PIERCER › Capacity\"]",
+            "statsRaw[\"DI-2 SHIELD PIERCER › Spare Rounds\"]",
+            "statsRaw[\"DI-2 SHIELD PIERCER › Starting Rounds\"]",
+            "statsRaw[\"DI-2 SHIELD PIERCER › Rounds from Supply\"]",
+            "statsRaw[\"DI-2 SHIELD PIERCER › Rounds from Ammo Box\"]",
+            "statsRaw[\"DI-2 SHIELD PIERCER › Attacks › DI-2 P\"]",
+            "statsRaw[\"DI-2 SHIELD PIERCER › Attacks › DI-2 P1\"]",
+            "statsRaw[\"DI-2 SHIELD PIERCER › Attacks › DI-2 P IE\"]",
+            "statsRaw[\"DI-2 P › Projectile › Size\"]",
+            "statsRaw[\"DI-2 P › Projectile › Mass\"]",
+            "statsRaw[\"DI-2 P › Projectile › Initial Velocity\"]",
+            "statsRaw[\"DI-2 P › Projectile › Drag Coefficient\"]",
+            "statsRaw[\"DI-2 P › Projectile › Gravity Factor\"]",
+            "statsRaw[\"DI-2 P › Projectile › Lifetime\"]",
+            "statsRaw[\"DI-2 P › Projectile › Penetration Slowdown\"]",
+            "statsRaw[\"DI-2 P › Projectile › Explosion On Impact\"]",
+            "statsRaw[\"DI-2 P › Damage › Standard\"]",
+            "statsRaw[\"DI-2 P › Damage › vs. Durable\"]",
+            "statsRaw[\"DI-2 P › Penetration › Direct\"]",
+            "statsRaw[\"DI-2 P › Penetration › Slight Angle\"]",
+            "statsRaw[\"DI-2 P › Penetration › Large Angle\"]",
+            "statsRaw[\"DI-2 P › Penetration › Extreme Angle\"]",
+            "statsRaw[\"DI-2 P › Special Effects › Demolition Force\"]",
+            "statsRaw[\"DI-2 P › Special Effects › Stagger Force\"]",
+            "statsRaw[\"DI-2 P › Special Effects › Push Force\"]",
+            "statsRaw[\"DI-2 P IE › Area of Effect › Inner Radius\"]",
+            "statsRaw[\"DI-2 P IE › Area of Effect › Outer Radius\"]",
+            "statsRaw[\"DI-2 P IE › Area of Effect › Shockwave Radius\"]",
+            "statsRaw[\"DI-2 P IE › Area of Effect › Damage Falloff Type\"]",
+            "statsRaw[\"DI-2 P IE › Damage › Damage Element\"]",
+            "statsRaw[\"DI-2 P IE › Damage › Inner Radius\"]",
+            "statsRaw[\"DI-2 P IE › Damage › Inner Durable\"]",
+            "statsRaw[\"DI-2 P IE › Damage › Outer Radius\"]",
+            "statsRaw[\"DI-2 P IE › Damage › Outer Durable\"]",
+            "statsRaw[\"DI-2 P IE › Penetration › Inner AP\"]",
+            "statsRaw[\"DI-2 P IE › Penetration › Outer AP\"]",
+            "statsRaw[\"DI-2 P IE › Penetration › Shockwave AP\"]",
+            "statsRaw[\"DI-2 P IE › AoE Effect › Demolition Force\"]",
+            "statsRaw[\"DI-2 P IE › AoE Effect › Stagger Force\"]",
+            "statsRaw[\"DI-2 P IE › AoE Effect › Push Force\"]",
+            "statsRaw[\"DI-2 P1 › Projectile › Size\"]",
+            "statsRaw[\"DI-2 P1 › Projectile › Mass\"]",
+            "statsRaw[\"DI-2 P1 › Projectile › Initial Velocity\"]",
+            "statsRaw[\"DI-2 P1 › Projectile › Drag Coefficient\"]",
+            "statsRaw[\"DI-2 P1 › Projectile › Gravity Factor\"]",
+            "statsRaw[\"DI-2 P1 › Projectile › Lifetime\"]",
+            "statsRaw[\"DI-2 P1 › Projectile › Penetration Slowdown\"]",
+            "statsRaw[\"DI-2 P1 › Projectile › Explosion On Impact\"]",
+            "statsRaw[\"DI-2 P1 › Damage › Standard\"]",
+            "statsRaw[\"DI-2 P1 › Damage › vs. Durable\"]",
+            "statsRaw[\"DI-2 P1 › Penetration › Direct\"]",
+            "statsRaw[\"DI-2 P1 › Penetration › Slight Angle\"]",
+            "statsRaw[\"DI-2 P1 › Penetration › Large Angle\"]",
+            "statsRaw[\"DI-2 P1 › Penetration › Extreme Angle\"]",
+            "statsRaw[\"DI-2 P1 › Special Effects › Demolition Force\"]",
+            "statsRaw[\"DI-2 P1 › Special Effects › Stagger Force\"]",
+            "statsRaw[\"DI-2 P1 › Special Effects › Push Force\"]",
+            "source.page",
+            "source.cost"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "e-at-12-anti-tank-emplacement",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "e-gl-21-grenadier-battlement",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "e-mg-101-hmg-emplacement",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "eagle-110mm-rocket-pods",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "eagle-500kg-bomb",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "eagle-airstrike",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "eagle-cluster-bomb",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "eagle-gas-airstrike",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "eagle-napalm-airstrike",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "eagle-rearm",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "eagle-smoke-strike",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "eagle-strafing-run",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "eat-17-expendable-anti-tank",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "exo-45-patriot-exosuit",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "exo-49-emancipator-exosuit",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "exo-55-breakthrough-exosuit",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "faf-14-spear",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "flam-40-flamethrower",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "fx-12-shield-generator-relay",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "gl-21-grenade-launcher",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "gl-28-belt-fed-grenade-launcher",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "gl-52-de-escalator",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "gr-8-recoilless-rifle",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "hive-breaker-drill",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "las-98-laser-cannon",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "las-99-quasar-cannon",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "lift-182-warp-pack",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "lift-860-hover-pack",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "m-1000-maxigun",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "m-102-gunner-frv",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "m-105-stalwart",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "md-17-anti-tank-mines",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "md-6-anti-personnel-minefield",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "md-8-gas-mines",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "md-i4-incendiary-mines",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "mg-206-heavy-machine-gun",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "mg-43-machine-gun",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "mls-4x-commando",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "ms-11-solo-silo",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "nux-223-hellbomb",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "orbital-120mm-he-barrage",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "orbital-380mm-he-barrage",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "orbital-airburst-strike",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "orbital-ems-strike",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "orbital-gas-strike",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "orbital-gatling-barrage",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "orbital-illumination-flare",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "orbital-laser",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "orbital-napalm-barrage",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "orbital-precision-strike",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "orbital-railcannon-strike",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "orbital-smoke-strike",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "orbital-walking-barrage",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "plas-45-epoch",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "portable-comms-relay",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "prospecting-drill",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "reinforce",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "reinforcement-pods",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "resupply",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "rl-77-airburst-rocket-launcher",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "rs-422-railgun",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "s-11-speargun",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "seaf-artillery",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "seismic-probe",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "sh-51-directional-shield",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "sos-beacon",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "sssd-delivery",
+          "kind": "changed",
+          "paths": [
+            "description",
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "sta-x3-wasp-launcher",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "super-earth-flag",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "tactical-video-camera",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "td-220-bastion-mk-xvi",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "tectonic-drill",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "tx-41-sterilizer",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "upload-data",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "armors",
+          "id": "ps-01-interplanetary-soldier",
+          "kind": "changed",
+          "paths": [
+            "source.cost"
+          ]
+        },
+        {
+          "collection": "armors",
+          "id": "ps-26-death-commando",
+          "kind": "changed",
+          "paths": [
+            "source.cost"
+          ]
+        },
+        {
+          "collection": "helmets",
+          "id": "ps-01-interplanetary-soldier",
+          "kind": "changed",
+          "paths": [
+            "image.url",
+            "image.width",
+            "image.height",
+            "source.cost"
+          ]
+        },
+        {
+          "collection": "helmets",
+          "id": "ps-26-death-commando",
+          "kind": "changed",
+          "paths": [
+            "image.url",
+            "image.width",
+            "image.height",
+            "image.wikiFile",
+            "source.cost"
+          ]
+        },
+        {
+          "collection": "capes",
+          "id": "conquerors-mantle",
+          "kind": "changed",
+          "paths": [
+            "image",
+            "source.cost"
+          ]
+        },
+        {
+          "collection": "capes",
+          "id": "herald-of-death",
+          "kind": "changed",
+          "paths": [
+            "image",
+            "source.cost"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "anti-tank",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "arc",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "backpack",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "beam",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "caustic",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "chargeup",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "eagle",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "expendable",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "explosive",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "guided",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "heat",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "heavy-armor-penetrating",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "hellpod",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "incendiary",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "laser-guided",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "light-armor-penetrating",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "medium-armor-penetrating",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "melee",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "one-handed",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "orbital",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "rounds-reload",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "sentry",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "stationary-reload",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "sticky",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "stimulative",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "stun",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "support-weapon",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "suppressed",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "utility-item",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "vehicle",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "player-cards",
+          "id": "conquerors-mantle",
+          "kind": "changed",
+          "paths": [
+            "image.url",
+            "image.width",
+            "image.height",
+            "source.cost"
+          ]
+        },
+        {
+          "collection": "player-cards",
+          "id": "herald-of-death",
+          "kind": "changed",
+          "paths": [
+            "image.url",
+            "image.width",
+            "image.height",
+            "source.cost"
+          ]
+        }
+      ]
+    },
     {
       "dataVersion": "2026-12-14.0c5647dd",
       "date": "2026-12-14",

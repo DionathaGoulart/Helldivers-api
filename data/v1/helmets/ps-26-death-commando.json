@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-14.0c5647dd",
-    "generatedAt": "2026-12-14T09:30:04Z",
+    "dataVersion": "2026-12-15.54686b9d",
+    "generatedAt": "2026-12-15T15:23:44Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -16,10 +16,10 @@
     "aliases": [],
     "description": null,
     "image": {
-      "url": "/images/v1/helmets/ps-26-death-commando.dfbc76ad.webp",
-      "width": 172,
-      "height": 172,
-      "wikiFile": "PS-26_Death_Commando_Helmet_Render.png"
+      "url": "/images/v1/helmets/ps-26-death-commando.b3ea8909.webp",
+      "width": 512,
+      "height": 512,
+      "wikiFile": "PS-26_Death_Commando_Hood_Helmet_Render.png"
     },
     "wiki": {
       "title": "PS-26 Death Commando",
@@ -36,7 +36,10 @@
       "label": "Desert Legionnaires",
       "warbondId": "desert-legionnaires",
       "page": 1,
-      "cost": null,
+      "cost": {
+        "currency": "medals",
+        "amount": 15
+      },
       "rotating": null
     }
   }

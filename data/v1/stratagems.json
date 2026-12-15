@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-14.0c5647dd",
-    "generatedAt": "2026-12-14T09:30:04Z",
+    "dataVersion": "2026-12-15.54686b9d",
+    "generatedAt": "2026-12-15T15:23:44Z",
     "count": 121,
     "source": {
       "name": "The Helldivers Wiki",
@@ -260,8 +260,7 @@
         "title": "A/AC-8 Autocannon Sentry",
         "url": "https://helldivers.wiki.gg/wiki/A/AC-8_Autocannon_Sentry",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "defensive",
@@ -495,8 +494,7 @@
         "title": "A/ARC-3 Tesla Tower",
         "url": "https://helldivers.wiki.gg/wiki/A/ARC-3_Tesla_Tower",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "defensive",
@@ -659,8 +657,7 @@
         "title": "A/FLAM-40 Flame Sentry",
         "url": "https://helldivers.wiki.gg/wiki/A/FLAM-40_Flame_Sentry",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "defensive",
@@ -962,8 +959,7 @@
         "title": "A/G-16 Gatling Sentry",
         "url": "https://helldivers.wiki.gg/wiki/A/G-16_Gatling_Sentry",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "defensive",
@@ -1155,8 +1151,7 @@
         "title": "A/GM-17 Gas Mortar Sentry",
         "url": "https://helldivers.wiki.gg/wiki/A/GM-17_Gas_Mortar_Sentry",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "defensive",
@@ -1453,8 +1448,7 @@
         "title": "A/LAS-98 Laser Sentry",
         "url": "https://helldivers.wiki.gg/wiki/A/LAS-98_Laser_Sentry",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "defensive",
@@ -1668,8 +1662,7 @@
         "title": "A/M-12 Mortar Sentry",
         "url": "https://helldivers.wiki.gg/wiki/A/M-12_Mortar_Sentry",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "defensive",
@@ -1907,8 +1900,7 @@
         "title": "A/M-23 EMS Mortar Sentry",
         "url": "https://helldivers.wiki.gg/wiki/A/M-23_EMS_Mortar_Sentry",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "defensive",
@@ -2214,8 +2206,7 @@
         "title": "A/MG-43 Machine Gun Sentry",
         "url": "https://helldivers.wiki.gg/wiki/A/MG-43_Machine_Gun_Sentry",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "defensive",
@@ -2406,8 +2397,7 @@
         "title": "A/MLS-4X Rocket Sentry",
         "url": "https://helldivers.wiki.gg/wiki/A/MLS-4X_Rocket_Sentry",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "defensive",
@@ -2684,8 +2674,7 @@
         "title": "AC-8 Autocannon",
         "url": "https://helldivers.wiki.gg/wiki/AC-8_Autocannon",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -3049,9 +3038,7 @@
       "wiki": {
         "title": "Activate E-711 Extraction Drill",
         "url": "https://helldivers.wiki.gg/wiki/Activate_E-711_Extraction_Drill",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "permitType": "mission",
       "availability": "objective",
@@ -3299,8 +3286,7 @@
         "title": "APW-1 Anti-Materiel Rifle",
         "url": "https://helldivers.wiki.gg/wiki/APW-1_Anti-Materiel_Rifle",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -3485,7 +3471,6 @@
         "title": "Aquifer Drill",
         "url": "https://helldivers.wiki.gg/wiki/Aquifer_Drill",
         "flags": [
-          "broken_file_links",
           "stub"
         ]
       },
@@ -3552,8 +3537,7 @@
         "title": "ARC-3 Arc Thrower",
         "url": "https://helldivers.wiki.gg/wiki/ARC-3_Arc_Thrower",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -4084,8 +4068,7 @@
         "title": "AX/FLAM-75 Hot Dog",
         "url": "https://helldivers.wiki.gg/wiki/AX/FLAM-75_Hot_Dog",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -4824,8 +4807,7 @@
         "title": "B-100 Portable Hellbomb",
         "url": "https://helldivers.wiki.gg/wiki/B-100_Portable_Hellbomb",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -4963,8 +4945,7 @@
         "title": "B/FLAM-80 Cremator",
         "url": "https://helldivers.wiki.gg/wiki/B/FLAM-80_Cremator",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -5370,7 +5351,12 @@
       "upcoming": true,
       "aliases": [],
       "description": "The Stone Burner is a Stratagem that deploys a massive explosive device that must be manually armed.",
-      "image": null,
+      "image": {
+        "url": "/images/v1/stratagems/bom-30-stone-burner.2fec473a.webp",
+        "width": 256,
+        "height": 256,
+        "wikiFile": "Stone_Burner_Stratagem_Icon_Background.svg"
+      },
       "wiki": {
         "title": "BOM-30 Stone Burner",
         "url": "https://helldivers.wiki.gg/wiki/BOM-30_Stone_Burner",
@@ -5402,17 +5388,99 @@
       ],
       "supportWeapon": null,
       "backpack": null,
-      "attacks": [],
+      "attacks": [
+        {
+          "name": "BOM-30 STONE BURNER E",
+          "kind": "explosion",
+          "damage": {
+            "standard": 10000,
+            "durable": 10000,
+            "type": "Explosion"
+          },
+          "penetration": {
+            "direct": null,
+            "slightAngle": null,
+            "largeAngle": null,
+            "extremeAngle": null
+          },
+          "projectile": null,
+          "area": {
+            "innerRadiusM": 40,
+            "outerRadiusM": 40,
+            "shockwaveRadiusM": 75
+          },
+          "forces": {
+            "demolition": 60,
+            "stagger": 100,
+            "push": 50
+          }
+        },
+        {
+          "name": "RadiationStingBomb",
+          "kind": "status",
+          "damage": {
+            "standard": 4000,
+            "durable": 4000,
+            "type": "Damage"
+          },
+          "penetration": {
+            "direct": "anti_tank_vi",
+            "slightAngle": "anti_tank_vi",
+            "largeAngle": "anti_tank_vi",
+            "extremeAngle": "anti_tank_vi"
+          },
+          "projectile": null,
+          "area": null,
+          "forces": {
+            "demolition": 0,
+            "stagger": 0,
+            "push": 0
+          }
+        }
+      ],
       "statsRaw": {
         "Permit Type": "Supply",
-        "Traits": "Hellpod • Explosive"
+        "Traits": "Hellpod • Explosive",
+        "BOM-30 STONE BURNER › Attacks › BOM-30 STONE BURNER E": "Explosion",
+        "BOM-30 STONE BURNER › Attacks › RadiationStingBomb": "status",
+        "BOM-30 STONE BURNER E › Area of Effect › Inner Radius": "40 m",
+        "BOM-30 STONE BURNER E › Area of Effect › Outer Radius": "40 m",
+        "BOM-30 STONE BURNER E › Area of Effect › Shockwave Radius": "75 m",
+        "BOM-30 STONE BURNER E › Area of Effect › AoE Duration": "11.5 s",
+        "BOM-30 STONE BURNER E › Area of Effect › Damage Falloff Type": "Slow",
+        "BOM-30 STONE BURNER E › Damage › Damage Element": "None",
+        "BOM-30 STONE BURNER E › Damage › Inner Radius": "10000 Explosion",
+        "BOM-30 STONE BURNER E › Damage › Inner Durable": "10000 Explosion",
+        "BOM-30 STONE BURNER E › Damage › Outer Radius": "9999 - 0",
+        "BOM-30 STONE BURNER E › Damage › Outer Durable": "9999 - 0",
+        "BOM-30 STONE BURNER E › Penetration › Inner AP": "Anti-Tank VI",
+        "BOM-30 STONE BURNER E › Penetration › Outer AP": "Anti-Tank V",
+        "BOM-30 STONE BURNER E › Penetration › Shockwave AP": "Anti-Tank VI",
+        "BOM-30 STONE BURNER E › AoE Effect › Status": "RadiationStingBomb",
+        "BOM-30 STONE BURNER E › AoE Effect › Status Strength": "0.5",
+        "BOM-30 STONE BURNER E › AoE Effect › Demolition Force": "60",
+        "BOM-30 STONE BURNER E › AoE Effect › Stagger Force": "100",
+        "BOM-30 STONE BURNER E › AoE Effect › Push Force": "50",
+        "RadiationStingBomb › Status › Status Duration": "0.5 sec",
+        "RadiationStingBomb › Damage › Standard": "4000 Damage",
+        "RadiationStingBomb › Damage › vs. Durable": "4000 Damage",
+        "RadiationStingBomb › Penetration › Direct": "Anti-Tank VI",
+        "RadiationStingBomb › Penetration › Slight Angle": "Anti-Tank VI",
+        "RadiationStingBomb › Penetration › Large Angle": "Anti-Tank VI",
+        "RadiationStingBomb › Penetration › Extreme Angle": "Anti-Tank VI",
+        "RadiationStingBomb › Special Effects › Demolition Force": "0",
+        "RadiationStingBomb › Special Effects › Stagger Force": "0",
+        "RadiationStingBomb › Special Effects › Push Force": "0"
       },
       "source": {
         "type": "warbond",
         "label": "Desert Legionnaires",
         "warbondId": "desert-legionnaires",
         "page": 3,
-        "cost": null,
+        "cost": {
+          "currency": "medals",
+          "amount": 110
+        },
         "rotating": null
       }
     },
@@ -5432,9 +5500,7 @@
       "wiki": {
         "title": "Call In Super Destroyer",
         "url": "https://helldivers.wiki.gg/wiki/Call_In_Super_Destroyer",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "permitType": "mission",
       "availability": "mission",
@@ -5489,9 +5555,7 @@
       "wiki": {
         "title": "Cargo Container",
         "url": "https://helldivers.wiki.gg/wiki/Cargo_Container",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "permitType": "mission",
       "availability": "objective",
@@ -5554,8 +5618,7 @@
         "title": "CQC-1 One True Flag",
         "url": "https://helldivers.wiki.gg/wiki/CQC-1_One_True_Flag",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -5704,8 +5767,7 @@
         "title": "CQC-20 Breaching Hammer",
         "url": "https://helldivers.wiki.gg/wiki/CQC-20_Breaching_Hammer",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -5911,8 +5973,7 @@
         "title": "CQC-9 Defoliation Tool",
         "url": "https://helldivers.wiki.gg/wiki/CQC-9_Defoliation_Tool",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -6057,9 +6118,7 @@
       "wiki": {
         "title": "Dark Fluid Vessel",
         "url": "https://helldivers.wiki.gg/wiki/Dark_Fluid_Vessel",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "permitType": "mission",
       "availability": "objective",
@@ -6159,18 +6218,176 @@
       ],
       "supportWeapon": null,
       "backpack": null,
-      "attacks": [],
+      "attacks": [
+        {
+          "name": "DI-2 P",
+          "kind": "projectile",
+          "damage": {
+            "standard": 1000,
+            "durable": 1000,
+            "type": "Ballistic"
+          },
+          "penetration": {
+            "direct": "anti_tank_ii",
+            "slightAngle": "anti_tank_ii",
+            "largeAngle": "anti_tank_ii",
+            "extremeAngle": "unarmored"
+          },
+          "projectile": {
+            "pellets": null,
+            "massG": 800,
+            "initialVelocityMps": 150,
+            "dragFactorPct": null,
+            "gravityFactorPct": 0,
+            "penetrationSlowdownPct": 85
+          },
+          "area": null,
+          "forces": {
+            "demolition": 30,
+            "stagger": 40,
+            "push": 25
+          }
+        },
+        {
+          "name": "DI-2 P IE",
+          "kind": "explosion",
+          "damage": {
+            "standard": 150,
+            "durable": 150,
+            "type": "Explosion"
+          },
+          "penetration": {
+            "direct": null,
+            "slightAngle": null,
+            "largeAngle": null,
+            "extremeAngle": null
+          },
+          "projectile": null,
+          "area": {
+            "innerRadiusM": 1.5,
+            "outerRadiusM": 3,
+            "shockwaveRadiusM": 6
+          },
+          "forces": {
+            "demolition": 30,
+            "stagger": 40,
+            "push": 40
+          }
+        },
+        {
+          "name": "DI-2 P1",
+          "kind": "projectile",
+          "damage": {
+            "standard": 1000,
+            "durable": 1000,
+            "type": "Ballistic"
+          },
+          "penetration": {
+            "direct": "anti_tank_ii",
+            "slightAngle": "anti_tank_ii",
+            "largeAngle": "anti_tank_ii",
+            "extremeAngle": "unarmored"
+          },
+          "projectile": {
+            "pellets": null,
+            "massG": 800,
+            "initialVelocityMps": 150,
+            "dragFactorPct": null,
+            "gravityFactorPct": 0,
+            "penetrationSlowdownPct": 85
+          },
+          "area": null,
+          "forces": {
+            "demolition": 30,
+            "stagger": 40,
+            "push": 25
+          }
+        }
+      ],
       "statsRaw": {
         "Permit Type": "Supply",
         "Traits": "Support Weapon • Guided",
-        "Weapon Category": "Support Weapons"
+        "Weapon Category": "Support Weapons",
+        "Standard Damage": "0",
+        "Armor Penetration": "0",
+        "Fire Rate": "100",
+        "Capacity": "3",
+        "Spare Mags": "12 Rounds",
+        "Ergonomics": "35",
+        "DI-2 SHIELD PIERCER › Fire Rate": "100 rpm",
+        "DI-2 SHIELD PIERCER › Drift Recoil": "↔[60.00] ↕[60.00]",
+        "DI-2 SHIELD PIERCER › Climb Recoil": "↔[50.00] ↕[240.00]",
+        "DI-2 SHIELD PIERCER › Spread": "↔[4.00] ↕[4.00]",
+        "DI-2 SHIELD PIERCER › Base Sway": "1",
+        "DI-2 SHIELD PIERCER › Base Ergonomics": "35",
+        "DI-2 SHIELD PIERCER › Noise When Firing": "Medium (~48m)",
+        "DI-2 SHIELD PIERCER › Capacity": "3",
+        "DI-2 SHIELD PIERCER › Spare Rounds": "12",
+        "DI-2 SHIELD PIERCER › Starting Rounds": "9",
+        "DI-2 SHIELD PIERCER › Rounds from Supply": "6",
+        "DI-2 SHIELD PIERCER › Rounds from Ammo Box": "3",
+        "DI-2 SHIELD PIERCER › Attacks › DI-2 P": "Projectile",
+        "DI-2 SHIELD PIERCER › Attacks › DI-2 P1": "Projectile",
+        "DI-2 SHIELD PIERCER › Attacks › DI-2 P IE": "Explosion",
+        "DI-2 P › Projectile › Size": "66 mm",
+        "DI-2 P › Projectile › Mass": "800 g",
+        "DI-2 P › Projectile › Initial Velocity": "150 m/s",
+        "DI-2 P › Projectile › Drag Coefficient": "0%",
+        "DI-2 P › Projectile › Gravity Factor": "0%",
+        "DI-2 P › Projectile › Lifetime": "12 sec",
+        "DI-2 P › Projectile › Penetration Slowdown": "85%",
+        "DI-2 P › Projectile › Explosion On Impact": "DI-2_P_IE",
+        "DI-2 P › Damage › Standard": "1000 Ballistic",
+        "DI-2 P › Damage › vs. Durable": "1000 Ballistic",
+        "DI-2 P › Penetration › Direct": "Anti-Tank II",
+        "DI-2 P › Penetration › Slight Angle": "Anti-Tank II",
+        "DI-2 P › Penetration › Large Angle": "Anti-Tank II",
+        "DI-2 P › Penetration › Extreme Angle": "Unarmored",
+        "DI-2 P › Special Effects › Demolition Force": "30",
+        "DI-2 P › Special Effects › Stagger Force": "40",
+        "DI-2 P › Special Effects › Push Force": "25",
+        "DI-2 P IE › Area of Effect › Inner Radius": "1.5 m",
+        "DI-2 P IE › Area of Effect › Outer Radius": "3 m",
+        "DI-2 P IE › Area of Effect › Shockwave Radius": "6 m",
+        "DI-2 P IE › Area of Effect › Damage Falloff Type": "Quick",
+        "DI-2 P IE › Damage › Damage Element": "None",
+        "DI-2 P IE › Damage › Inner Radius": "150 Explosion",
+        "DI-2 P IE › Damage › Inner Durable": "150 Explosion",
+        "DI-2 P IE › Damage › Outer Radius": "149 - 0",
+        "DI-2 P IE › Damage › Outer Durable": "149 - 0",
+        "DI-2 P IE › Penetration › Inner AP": "Medium",
+        "DI-2 P IE › Penetration › Outer AP": "Light",
+        "DI-2 P IE › Penetration › Shockwave AP": "Medium",
+        "DI-2 P IE › AoE Effect › Demolition Force": "30",
+        "DI-2 P IE › AoE Effect › Stagger Force": "40",
+        "DI-2 P IE › AoE Effect › Push Force": "40",
+        "DI-2 P1 › Projectile › Size": "66 mm",
+        "DI-2 P1 › Projectile › Mass": "800 g",
+        "DI-2 P1 › Projectile › Initial Velocity": "150 m/s",
+        "DI-2 P1 › Projectile › Drag Coefficient": "0%",
+        "DI-2 P1 › Projectile › Gravity Factor": "0%",
+        "DI-2 P1 › Projectile › Lifetime": "12 sec",
+        "DI-2 P1 › Projectile › Penetration Slowdown": "85%",
+        "DI-2 P1 › Projectile › Explosion On Impact": "DI-2_P_IE",
+        "DI-2 P1 › Damage › Standard": "1000 Ballistic",
+        "DI-2 P1 › Damage › vs. Durable": "1000 Ballistic",
+        "DI-2 P1 › Penetration › Direct": "Anti-Tank II",
+        "DI-2 P1 › Penetration › Slight Angle": "Anti-Tank II",
+        "DI-2 P1 › Penetration › Large Angle": "Anti-Tank II",
+        "DI-2 P1 › Penetration › Extreme Angle": "Unarmored",
+        "DI-2 P1 › Special Effects › Demolition Force": "30",
+        "DI-2 P1 › Special Effects › Stagger Force": "40",
+        "DI-2 P1 › Special Effects › Push Force": "25"
       },
       "source": {
         "type": "warbond",
         "label": "Desert Legionnaires",
         "warbondId": "desert-legionnaires",
-        "page": 2,
-        "cost": null,
+        "page": 3,
+        "cost": {
+          "currency": "medals",
+          "amount": 110
+        },
         "rotating": null
       }
     },
@@ -6191,8 +6408,7 @@
         "title": "E/AT-12 Anti-Tank Emplacement",
         "url": "https://helldivers.wiki.gg/wiki/E/AT-12_Anti-Tank_Emplacement",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "defensive",
@@ -6382,8 +6598,7 @@
         "title": "E/GL-21 Grenadier Battlement",
         "url": "https://helldivers.wiki.gg/wiki/E/GL-21_Grenadier_Battlement",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "defensive",
@@ -6586,8 +6801,7 @@
         "title": "E/MG-101 HMG Emplacement",
         "url": "https://helldivers.wiki.gg/wiki/E/MG-101_HMG_Emplacement",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "defensive",
@@ -6736,8 +6950,7 @@
         "title": "Eagle 110mm Rocket Pods",
         "url": "https://helldivers.wiki.gg/wiki/Eagle_110mm_Rocket_Pods",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "offensive",
@@ -6937,8 +7150,7 @@
         "title": "Eagle 500kg Bomb",
         "url": "https://helldivers.wiki.gg/wiki/Eagle_500kg_Bomb",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "offensive",
@@ -7187,8 +7399,7 @@
         "title": "Eagle Airstrike",
         "url": "https://helldivers.wiki.gg/wiki/Eagle_Airstrike",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "offensive",
@@ -7398,8 +7609,7 @@
         "title": "Eagle Cluster Bomb",
         "url": "https://helldivers.wiki.gg/wiki/Eagle_Cluster_Bomb",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "offensive",
@@ -7817,8 +8027,7 @@
         "title": "Eagle Gas Airstrike",
         "url": "https://helldivers.wiki.gg/wiki/Eagle_Gas_Airstrike",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "offensive",
@@ -8089,8 +8298,7 @@
         "title": "Eagle Napalm Airstrike",
         "url": "https://helldivers.wiki.gg/wiki/Eagle_Napalm_Airstrike",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "offensive",
@@ -8376,9 +8584,7 @@
       "wiki": {
         "title": "Eagle Rearm",
         "url": "https://helldivers.wiki.gg/wiki/Eagle_Rearm",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "permitType": "mission",
       "availability": "mission",
@@ -8443,8 +8649,7 @@
         "title": "Eagle Smoke Strike",
         "url": "https://helldivers.wiki.gg/wiki/Eagle_Smoke_Strike",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "offensive",
@@ -8643,8 +8848,7 @@
         "title": "Eagle Strafing Run",
         "url": "https://helldivers.wiki.gg/wiki/Eagle_Strafing_Run",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "offensive",
@@ -8859,8 +9063,7 @@
         "title": "EAT-17 Expendable Anti-Tank",
         "url": "https://helldivers.wiki.gg/wiki/EAT-17_Expendable_Anti-Tank",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -9765,8 +9968,7 @@
         "title": "EXO-45 Patriot Exosuit",
         "url": "https://helldivers.wiki.gg/wiki/EXO-45_Patriot_Exosuit",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -10133,8 +10335,7 @@
         "title": "EXO-49 Emancipator Exosuit",
         "url": "https://helldivers.wiki.gg/wiki/EXO-49_Emancipator_Exosuit",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -10807,8 +11008,7 @@
         "title": "EXO-55 Breakthrough Exosuit",
         "url": "https://helldivers.wiki.gg/wiki/EXO-55_Breakthrough_Exosuit",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -11063,8 +11263,7 @@
         "title": "FAF-14 Spear",
         "url": "https://helldivers.wiki.gg/wiki/FAF-14_Spear",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -11289,8 +11488,7 @@
         "title": "FLAM-40 Flamethrower",
         "url": "https://helldivers.wiki.gg/wiki/FLAM-40_Flamethrower",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -11553,8 +11751,7 @@
         "title": "FX-12 Shield Generator Relay",
         "url": "https://helldivers.wiki.gg/wiki/FX-12_Shield_Generator_Relay",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "defensive",
@@ -11665,8 +11862,7 @@
         "title": "GL-21 Grenade Launcher",
         "url": "https://helldivers.wiki.gg/wiki/GL-21_Grenade_Launcher",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -11897,8 +12093,7 @@
         "title": "GL-28 Belt-Fed Grenade Launcher",
         "url": "https://helldivers.wiki.gg/wiki/GL-28_Belt-Fed_Grenade_Launcher",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -12112,8 +12307,7 @@
         "title": "GL-52 De-Escalator",
         "url": "https://helldivers.wiki.gg/wiki/GL-52_De-Escalator",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -12410,8 +12604,7 @@
         "title": "GR-8 Recoilless Rifle",
         "url": "https://helldivers.wiki.gg/wiki/GR-8_Recoilless_Rifle",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -12763,9 +12956,7 @@
       "wiki": {
         "title": "Hive Breaker Drill",
         "url": "https://helldivers.wiki.gg/wiki/Hive_Breaker_Drill",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "permitType": "mission",
       "availability": "objective",
@@ -13009,8 +13200,7 @@
         "title": "LAS-98 Laser Cannon",
         "url": "https://helldivers.wiki.gg/wiki/LAS-98_Laser_Cannon",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -13221,8 +13411,7 @@
         "title": "LAS-99 Quasar Cannon",
         "url": "https://helldivers.wiki.gg/wiki/LAS-99_Quasar_Cannon",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -13435,8 +13624,7 @@
         "title": "LIFT-182 Warp Pack",
         "url": "https://helldivers.wiki.gg/wiki/LIFT-182_Warp_Pack",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -13724,8 +13912,7 @@
         "title": "LIFT-860 Hover Pack",
         "url": "https://helldivers.wiki.gg/wiki/LIFT-860_Hover_Pack",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -13822,8 +14009,7 @@
         "title": "M-1000 Maxigun",
         "url": "https://helldivers.wiki.gg/wiki/M-1000_Maxigun",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -13996,8 +14182,7 @@
         "title": "M-102 Gunner FRV",
         "url": "https://helldivers.wiki.gg/wiki/M-102_Gunner_FRV",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -14535,8 +14720,7 @@
         "title": "M-105 Stalwart",
         "url": "https://helldivers.wiki.gg/wiki/M-105_Stalwart",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -14720,8 +14904,7 @@
         "title": "MD-17 Anti-Tank Mines",
         "url": "https://helldivers.wiki.gg/wiki/MD-17_Anti-Tank_Mines",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "defensive",
@@ -14867,8 +15050,7 @@
         "title": "MD-6 Anti-Personnel Minefield",
         "url": "https://helldivers.wiki.gg/wiki/MD-6_Anti-Personnel_Minefield",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "defensive",
@@ -15014,8 +15196,7 @@
         "title": "MD-8 Gas Mines",
         "url": "https://helldivers.wiki.gg/wiki/MD-8_Gas_Mines",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "defensive",
@@ -15224,8 +15405,7 @@
         "title": "MD-I4 Incendiary Mines",
         "url": "https://helldivers.wiki.gg/wiki/MD-I4_Incendiary_Mines",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "defensive",
@@ -15413,8 +15593,7 @@
         "title": "MG-206 Heavy Machine Gun",
         "url": "https://helldivers.wiki.gg/wiki/MG-206_Heavy_Machine_Gun",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -15595,8 +15774,7 @@
         "title": "MG-43 Machine Gun",
         "url": "https://helldivers.wiki.gg/wiki/MG-43_Machine_Gun",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -15945,8 +16123,7 @@
         "title": "MLS-4X Commando",
         "url": "https://helldivers.wiki.gg/wiki/MLS-4X_Commando",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -16194,8 +16371,7 @@
         "title": "MS-11 Solo Silo",
         "url": "https://helldivers.wiki.gg/wiki/MS-11_Solo_Silo",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -16391,9 +16567,7 @@
       "wiki": {
         "title": "NUX-223 Hellbomb",
         "url": "https://helldivers.wiki.gg/wiki/NUX-223_Hellbomb",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "permitType": "mission",
       "availability": "objective",
@@ -16503,8 +16677,7 @@
         "title": "Orbital 120mm HE Barrage",
         "url": "https://helldivers.wiki.gg/wiki/Orbital_120mm_HE_Barrage",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "offensive",
@@ -16719,8 +16892,7 @@
         "title": "Orbital 380mm HE Barrage",
         "url": "https://helldivers.wiki.gg/wiki/Orbital_380mm_HE_Barrage",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "offensive",
@@ -16936,8 +17108,7 @@
         "title": "Orbital Airburst Strike",
         "url": "https://helldivers.wiki.gg/wiki/Orbital_Airburst_Strike",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "offensive",
@@ -17340,8 +17511,7 @@
         "title": "Orbital EMS Strike",
         "url": "https://helldivers.wiki.gg/wiki/Orbital_EMS_Strike",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "offensive",
@@ -17559,8 +17729,7 @@
         "title": "Orbital Gas Strike",
         "url": "https://helldivers.wiki.gg/wiki/Orbital_Gas_Strike",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "offensive",
@@ -17814,8 +17983,7 @@
         "title": "Orbital Gatling Barrage",
         "url": "https://helldivers.wiki.gg/wiki/Orbital_Gatling_Barrage",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "offensive",
@@ -18068,9 +18236,7 @@
       "wiki": {
         "title": "Orbital Illumination Flare",
         "url": "https://helldivers.wiki.gg/wiki/Orbital_Illumination_Flare",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "permitType": "mission",
       "availability": "unavailable",
@@ -18122,8 +18288,7 @@
         "title": "Orbital Laser",
         "url": "https://helldivers.wiki.gg/wiki/Orbital_Laser",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "offensive",
@@ -18297,8 +18462,7 @@
         "title": "Orbital Napalm Barrage",
         "url": "https://helldivers.wiki.gg/wiki/Orbital_Napalm_Barrage",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "offensive",
@@ -18587,8 +18751,7 @@
         "title": "Orbital Precision Strike",
         "url": "https://helldivers.wiki.gg/wiki/Orbital_Precision_Strike",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "offensive",
@@ -18790,8 +18953,7 @@
         "title": "Orbital Railcannon Strike",
         "url": "https://helldivers.wiki.gg/wiki/Orbital_Railcannon_Strike",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "offensive",
@@ -18983,8 +19145,7 @@
         "title": "Orbital Smoke Strike",
         "url": "https://helldivers.wiki.gg/wiki/Orbital_Smoke_Strike",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "offensive",
@@ -19166,8 +19327,7 @@
         "title": "Orbital Walking Barrage",
         "url": "https://helldivers.wiki.gg/wiki/Orbital_Walking_Barrage",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "offensive",
@@ -19382,8 +19542,7 @@
         "title": "PLAS-45 Epoch",
         "url": "https://helldivers.wiki.gg/wiki/PLAS-45_Epoch",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -19754,7 +19913,6 @@
         "title": "Portable Comms Relay",
         "url": "https://helldivers.wiki.gg/wiki/Portable_Comms_Relay",
         "flags": [
-          "broken_file_links",
           "stub"
         ]
       },
@@ -19819,9 +19977,7 @@
       "wiki": {
         "title": "Prospecting Drill",
         "url": "https://helldivers.wiki.gg/wiki/Prospecting_Drill",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "permitType": "mission",
       "availability": "objective",
@@ -19883,9 +20039,7 @@
       "wiki": {
         "title": "Reinforce",
         "url": "https://helldivers.wiki.gg/wiki/Reinforce",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "permitType": "mission",
       "availability": "mission",
@@ -19948,9 +20102,7 @@
       "wiki": {
         "title": "Reinforcement Pods",
         "url": "https://helldivers.wiki.gg/wiki/Reinforcement_Pods",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "permitType": "mission",
       "availability": "objective",
@@ -20003,8 +20155,7 @@
         "title": "Resupply",
         "url": "https://helldivers.wiki.gg/wiki/Resupply",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "mission",
@@ -20082,8 +20233,7 @@
         "title": "RL-77 Airburst Rocket Launcher",
         "url": "https://helldivers.wiki.gg/wiki/RL-77_Airburst_Rocket_Launcher",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -20586,8 +20736,7 @@
         "title": "RS-422 Railgun",
         "url": "https://helldivers.wiki.gg/wiki/RS-422_Railgun",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -20852,8 +21001,7 @@
         "title": "S-11 Speargun",
         "url": "https://helldivers.wiki.gg/wiki/S-11_Speargun",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -21145,9 +21293,7 @@
       "wiki": {
         "title": "SEAF Artillery",
         "url": "https://helldivers.wiki.gg/wiki/SEAF_Artillery",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "permitType": "mission",
       "availability": "objective",
@@ -21825,9 +21971,7 @@
       "wiki": {
         "title": "Seismic Probe",
         "url": "https://helldivers.wiki.gg/wiki/Seismic_Probe",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "permitType": "mission",
       "availability": "objective",
@@ -22097,8 +22241,7 @@
         "title": "SH-51 Directional Shield",
         "url": "https://helldivers.wiki.gg/wiki/SH-51_Directional_Shield",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -22201,9 +22344,7 @@
       "wiki": {
         "title": "SoS Beacon",
         "url": "https://helldivers.wiki.gg/wiki/SoS_Beacon",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "permitType": "mission",
       "availability": "mission",
@@ -22254,7 +22395,7 @@
       "name": "SSSD Delivery",
       "upcoming": false,
       "aliases": [],
-      "description": "The SSSD Delivery Stratagem allows Helldivers to call down a Hellpod containing an SSSD Hard Drive. Described as the peak of secure data storage, these drives are used by Helldivers for everything from transfer of patriotic data to the sabotage of enemy mainframes.",
+      "description": "The SSSD Delivery Stratagem allows Helldivers to call down a Hellpod containing an SSSD Hard Drive. Described as the peak of secure data storage, these drives are used by Helldivers for everything from transfer of data to the sabotage of enemy mainframes.",
       "image": {
         "url": "/images/v1/stratagems/sssd-delivery.35622ca5.webp",
         "width": 256,
@@ -22264,9 +22405,7 @@
       "wiki": {
         "title": "SSSD Delivery",
         "url": "https://helldivers.wiki.gg/wiki/SSSD_Delivery",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "permitType": "mission",
       "availability": "objective",
@@ -22330,8 +22469,7 @@
         "title": "StA-X3 W.A.S.P. Launcher",
         "url": "https://helldivers.wiki.gg/wiki/StA-X3_W.A.S.P._Launcher",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -22649,9 +22787,7 @@
       "wiki": {
         "title": "Super Earth Flag",
         "url": "https://helldivers.wiki.gg/wiki/Super_Earth_Flag",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "permitType": "mission",
       "availability": "objective",
@@ -22711,9 +22847,7 @@
       "wiki": {
         "title": "Tactical Video Camera",
         "url": "https://helldivers.wiki.gg/wiki/Tactical_Video_Camera",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "permitType": "mission",
       "availability": "objective",
@@ -22971,8 +23105,7 @@
         "title": "TD-220 Bastion MK XVI",
         "url": "https://helldivers.wiki.gg/wiki/TD-220_Bastion_MK_XVI",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -23217,9 +23350,7 @@
       "wiki": {
         "title": "Tectonic Drill",
         "url": "https://helldivers.wiki.gg/wiki/Tectonic_Drill",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "permitType": "mission",
       "availability": "objective",
@@ -23283,8 +23414,7 @@
         "title": "TX-41 Sterilizer",
         "url": "https://helldivers.wiki.gg/wiki/TX-41_Sterilizer",
         "flags": [
-          "potentially_outdated",
-          "broken_file_links"
+          "potentially_outdated"
         ]
       },
       "permitType": "supply",
@@ -23513,9 +23643,7 @@
       "wiki": {
         "title": "Upload Data",
         "url": "https://helldivers.wiki.gg/wiki/Upload_Data",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "permitType": "mission",
       "availability": "objective",

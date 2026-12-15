@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-14.0c5647dd",
-    "generatedAt": "2026-12-14T09:30:04Z",
+    "dataVersion": "2026-12-15.54686b9d",
+    "generatedAt": "2026-12-15T15:23:44Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -24,9 +24,7 @@
     "wiki": {
       "title": "Tactical Video Camera",
       "url": "https://helldivers.wiki.gg/wiki/Tactical_Video_Camera",
-      "flags": [
-        "broken_file_links"
-      ]
+      "flags": []
     },
     "permitType": "mission",
     "availability": "objective",

@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-14.0c5647dd",
-    "generatedAt": "2026-12-14T09:30:04Z",
+    "dataVersion": "2026-12-15.54686b9d",
+    "generatedAt": "2026-12-15T15:23:44Z",
     "count": 28,
     "source": {
       "name": "The Helldivers Wiki",
@@ -287,7 +287,7 @@
       ],
       "description": "Castellan's Creed is a Legendary Warbond available for 1,500 Super Credits in the Warbonds tab of the Acquisition Center.",
       "image": {
-        "url": "/images/v1/warbonds/castellans-creed.c8e0c046.webp",
+        "url": "/images/v1/warbonds/castellans-creed.1d8b3d9e.webp",
         "width": 1024,
         "height": 512,
         "wikiFile": "Castellan's_Creed_Legendary_Warbond_Cover.png"
@@ -1825,21 +1825,19 @@
       "id": "desert-legionnaires",
       "slug": "desert-legionnaires",
       "name": "Desert Legionnaires",
-      "upcoming": true,
+      "upcoming": false,
       "aliases": [],
-      "description": "Desert Legionnaires is a Legendary Warbond that will be available on December 15th, 2026 for 1500 of Super Credits in the Warbonds tab of the Acquisition Center.",
+      "description": "Desert Legionnaires is a Legendary Warbond available for 1500 Super Credits in the Warbonds tab of the Acquisition Center.",
       "image": {
-        "url": "/images/v1/warbonds/desert-legionnaires.c5cd1be2.webp",
+        "url": "/images/v1/warbonds/desert-legionnaires.72a2d645.webp",
         "width": 1024,
         "height": 512,
-        "wikiFile": "Helldivers_2_X_Dune_Legendary_Warbond_Cover.png"
+        "wikiFile": "Desert_Legionnaires_Legendary_Warbond_Cover.png"
       },
       "wiki": {
         "title": "Desert Legionnaires Legendary Warbond",
         "url": "https://helldivers.wiki.gg/wiki/Desert_Legionnaires_Legendary_Warbond",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "type": "legendary",
       "releaseDate": "2026-12-15",
@@ -1848,17 +1846,24 @@
         "amount": 1500
       },
       "superCreditsClaimable": 0,
-      "medalsAllPages": null,
-      "medalsAllItems": null,
+      "medalsAllPages": 582,
+      "medalsAllItems": 742,
       "pages": [
         {
           "number": 1,
           "items": [
             {
-              "name": "CE-96 Lasgun",
-              "wikiType": "Energy-Based Primary",
-              "ref": null,
-              "cost": null
+              "name": "PS-26 Death Commando",
+              "wikiType": "Helmet",
+              "ref": {
+                "collection": "helmets",
+                "id": "ps-26-death-commando",
+                "variant": null
+              },
+              "cost": {
+                "currency": "medals",
+                "amount": 15
+              }
             },
             {
               "name": "PS-26 Death Commando",
@@ -1868,7 +1873,10 @@
                 "id": "ps-26-death-commando",
                 "variant": null
               },
-              "cost": null
+              "cost": {
+                "currency": "medals",
+                "amount": 15
+              }
             },
             {
               "name": "PS-26 Death Commando",
@@ -1878,7 +1886,10 @@
                 "id": "ps-26-death-commando",
                 "variant": null
               },
-              "cost": null
+              "cost": {
+                "currency": "medals",
+                "amount": 45
+              }
             },
             {
               "name": "Herald of Death",
@@ -1888,7 +1899,10 @@
                 "id": "herald-of-death",
                 "variant": null
               },
-              "cost": null
+              "cost": {
+                "currency": "medals",
+                "amount": 8
+              }
             },
             {
               "name": "Herald of Death",
@@ -1898,13 +1912,37 @@
                 "id": "herald-of-death",
                 "variant": null
               },
-              "cost": null
+              "cost": {
+                "currency": "medals",
+                "amount": 2
+              }
             },
             {
               "name": "Spice Gray Hellpod",
               "wikiType": "Pattern",
               "ref": null,
-              "cost": null
+              "cost": {
+                "currency": "medals",
+                "amount": 20
+              }
+            },
+            {
+              "name": "CQC-63 Crysknife",
+              "wikiType": "Melee",
+              "ref": null,
+              "cost": {
+                "currency": "medals",
+                "amount": 35
+              }
+            },
+            {
+              "name": "Long Live the Fighters",
+              "wikiType": "Emote",
+              "ref": null,
+              "cost": {
+                "currency": "medals",
+                "amount": 20
+              }
             }
           ]
         },
@@ -1912,14 +1950,13 @@
           "number": 2,
           "items": [
             {
-              "name": "DI-2 Shield Piercer",
-              "wikiType": "Support Weapon",
-              "ref": {
-                "collection": "stratagems",
-                "id": "di-2-shield-piercer",
-                "variant": null
-              },
-              "cost": null
+              "name": "CE-96 Lasgun",
+              "wikiType": "Energy-Based Primary",
+              "ref": null,
+              "cost": {
+                "currency": "medals",
+                "amount": 50
+              }
             },
             {
               "name": "PS-01 Interplanetary Soldier",
@@ -1929,7 +1966,10 @@
                 "id": "ps-01-interplanetary-soldier",
                 "variant": null
               },
-              "cost": null
+              "cost": {
+                "currency": "medals",
+                "amount": 45
+              }
             },
             {
               "name": "PS-01 Interplanetary Soldier",
@@ -1939,19 +1979,19 @@
                 "id": "ps-01-interplanetary-soldier",
                 "variant": null
               },
-              "cost": null
-            },
-            {
-              "name": "Spice Gray FRV",
-              "wikiType": "Pattern",
-              "ref": null,
-              "cost": null
+              "cost": {
+                "currency": "medals",
+                "amount": 55
+              }
             },
             {
               "name": "Spice Gray Shuttle",
               "wikiType": "Pattern",
               "ref": null,
-              "cost": null
+              "cost": {
+                "currency": "medals",
+                "amount": 50
+              }
             },
             {
               "name": "Conqueror's Mantle",
@@ -1961,7 +2001,10 @@
                 "id": "conquerors-mantle",
                 "variant": null
               },
-              "cost": null
+              "cost": {
+                "currency": "medals",
+                "amount": 25
+              }
             },
             {
               "name": "Conqueror's Mantle",
@@ -1971,7 +2014,10 @@
                 "id": "conquerors-mantle",
                 "variant": null
               },
-              "cost": null
+              "cost": {
+                "currency": "medals",
+                "amount": 7
+              }
             }
           ]
         },
@@ -1986,37 +2032,50 @@
                 "id": "bom-30-stone-burner",
                 "variant": null
               },
-              "cost": null
+              "cost": {
+                "currency": "medals",
+                "amount": 110
+              }
             },
             {
-              "name": "Spice Gray Tank",
-              "wikiType": "Pattern",
-              "ref": null,
-              "cost": null
+              "name": "DI-2 Shield Piercer",
+              "wikiType": "Support Weapon",
+              "ref": {
+                "collection": "stratagems",
+                "id": "di-2-shield-piercer",
+                "variant": null
+              },
+              "cost": {
+                "currency": "medals",
+                "amount": 110
+              }
             },
             {
               "name": "Spice Gray Exosuit",
               "wikiType": "Pattern",
               "ref": null,
-              "cost": null
+              "cost": {
+                "currency": "medals",
+                "amount": 55
+              }
             },
             {
-              "name": "CQC-63 Crysknife",
-              "wikiType": "Melee",
+              "name": "Spice Gray FRV",
+              "wikiType": "Pattern",
               "ref": null,
-              "cost": null
-            },
-            {
-              "name": "Long Live the Fighters",
-              "wikiType": "Emote",
-              "ref": null,
-              "cost": null
+              "cost": {
+                "currency": "medals",
+                "amount": 55
+              }
             },
             {
               "name": "Chosen One",
               "wikiType": "Title",
               "ref": null,
-              "cost": null
+              "cost": {
+                "currency": "medals",
+                "amount": 20
+              }
             }
           ]
         }

@@ -721,22 +721,22 @@
       "bytes": 26452
     },
     {
-      "url": "/images/v1/armors/ps-01-interplanetary-soldier.49ebda25.webp",
+      "url": "/images/v1/armors/ps-01-interplanetary-soldier.27c798d7.webp",
       "wikiFile": "PS-01_Interplanetary_Soldier_Armor_Render.png",
-      "version": "a27784",
+      "version": "8d600e",
       "rendition": "render",
       "width": 512,
       "height": 512,
-      "bytes": 31762
+      "bytes": 27670
     },
     {
-      "url": "/images/v1/armors/ps-26-death-commando.a942e46e.webp",
+      "url": "/images/v1/armors/ps-26-death-commando.e16f45c2.webp",
       "wikiFile": "PS-26_Death_Commando_Armor_Render.png",
-      "version": "5dc638",
+      "version": "baf64e",
       "rendition": "render",
       "width": 512,
       "height": 512,
-      "bytes": 30108
+      "bytes": 26310
     },
     {
       "url": "/images/v1/armors/re-1861-parade-commander.e53314de.webp",
@@ -1369,6 +1369,15 @@
       "bytes": 28862
     },
     {
+      "url": "/images/v1/capes/conquerors-mantle.4b4ea454.webp",
+      "wikiFile": "Conqueror's_Mantle_Cape_Render.png",
+      "version": "aca232",
+      "rendition": "render",
+      "width": 512,
+      "height": 512,
+      "bytes": 25726
+    },
+    {
       "url": "/images/v1/capes/cover-of-darkness.65ec8f3e.webp",
       "wikiFile": "Cover_of_Darkness_Cape_Render.png",
       "version": "c5d47b",
@@ -1592,6 +1601,15 @@
       "width": 512,
       "height": 512,
       "bytes": 26628
+    },
+    {
+      "url": "/images/v1/capes/herald-of-death.217a65ca.webp",
+      "wikiFile": "Herald_of_Death_Cape_Render.png",
+      "version": "9629b6",
+      "rendition": "render",
+      "width": 512,
+      "height": 512,
+      "bytes": 25646
     },
     {
       "url": "/images/v1/capes/holder-of-the-yellow-line.209ba250.webp",
@@ -3331,22 +3349,22 @@
       "bytes": 40058
     },
     {
-      "url": "/images/v1/helmets/ps-01-interplanetary-soldier.67747b46.webp",
+      "url": "/images/v1/helmets/ps-01-interplanetary-soldier.9511c5b8.webp",
       "wikiFile": "PS-01_Interplanetary_Soldier_Helmet_Render.png",
-      "version": "ba060d",
+      "version": "60cd8c",
       "rendition": "render",
-      "width": 172,
-      "height": 172,
-      "bytes": 7870
+      "width": 512,
+      "height": 512,
+      "bytes": 40920
     },
     {
-      "url": "/images/v1/helmets/ps-26-death-commando.dfbc76ad.webp",
-      "wikiFile": "PS-26_Death_Commando_Helmet_Render.png",
-      "version": "d4e723",
+      "url": "/images/v1/helmets/ps-26-death-commando.b3ea8909.webp",
+      "wikiFile": "PS-26_Death_Commando_Hood_Helmet_Render.png",
+      "version": "9910af",
       "rendition": "render",
-      "width": 172,
-      "height": 172,
-      "bytes": 8882
+      "width": 512,
+      "height": 512,
+      "bytes": 45190
     },
     {
       "url": "/images/v1/helmets/re-1861-parade-commander.36a9dc23.webp",
@@ -4735,13 +4753,13 @@
       "bytes": 7402
     },
     {
-      "url": "/images/v1/player-cards/conquerors-mantle.2dfba4b8.webp",
+      "url": "/images/v1/player-cards/conquerors-mantle.92843809.webp",
       "wikiFile": "Conqueror's_Mantle_Player_Card_Icon.png",
-      "version": "8d0484",
+      "version": "cd8845",
       "rendition": "card",
-      "width": 152,
-      "height": 299,
-      "bytes": 12046
+      "width": 256,
+      "height": 512,
+      "bytes": 26354
     },
     {
       "url": "/images/v1/player-cards/cover-of-darkness.e7922921.webp",
@@ -4915,13 +4933,13 @@
       "bytes": 7524
     },
     {
-      "url": "/images/v1/player-cards/herald-of-death.a48c012c.webp",
+      "url": "/images/v1/player-cards/herald-of-death.7f0fce36.webp",
       "wikiFile": "Herald_of_Death_Player_Card_Icon.png",
-      "version": "f98d80",
+      "version": "e1750f",
       "rendition": "card",
-      "width": 152,
-      "height": 299,
-      "bytes": 9474
+      "width": 256,
+      "height": 512,
+      "bytes": 22574
     },
     {
       "url": "/images/v1/player-cards/holder-of-the-yellow-line.4d52e1fb.webp",
@@ -5624,6 +5642,15 @@
       "width": 256,
       "height": 256,
       "bytes": 2462
+    },
+    {
+      "url": "/images/v1/stratagems/bom-30-stone-burner.2fec473a.webp",
+      "wikiFile": "Stone_Burner_Stratagem_Icon_Background.svg",
+      "version": "81341a",
+      "rendition": "icon",
+      "width": 256,
+      "height": 256,
+      "bytes": 3216
     },
     {
       "url": "/images/v1/stratagems/call-in-super-destroyer.23d0ec25.webp",
@@ -7003,13 +7030,13 @@
       "bytes": 58122
     },
     {
-      "url": "/images/v1/warbonds/castellans-creed.c8e0c046.webp",
+      "url": "/images/v1/warbonds/castellans-creed.1d8b3d9e.webp",
       "wikiFile": "Castellan's_Creed_Legendary_Warbond_Cover.png",
-      "version": "661a59",
+      "version": "7af852",
       "rendition": "cover",
       "width": 1024,
       "height": 512,
-      "bytes": 45788
+      "bytes": 45748
     },
     {
       "url": "/images/v1/warbonds/chemical-agents.caca3bec.webp",
@@ -7048,13 +7075,13 @@
       "bytes": 64678
     },
     {
-      "url": "/images/v1/warbonds/desert-legionnaires.c5cd1be2.webp",
-      "wikiFile": "Helldivers_2_X_Dune_Legendary_Warbond_Cover.png",
-      "version": "2c5081",
+      "url": "/images/v1/warbonds/desert-legionnaires.72a2d645.webp",
+      "wikiFile": "Desert_Legionnaires_Legendary_Warbond_Cover.png",
+      "version": "90be5f",
       "rendition": "cover",
       "width": 1024,
       "height": 512,
-      "bytes": 37604
+      "bytes": 39280
     },
     {
       "url": "/images/v1/warbonds/dust-devils.438c20c8.webp",
@@ -8247,12 +8274,36 @@
   ],
   "orphans": [
     {
+      "url": "/images/v1/armors/ps-01-interplanetary-soldier.49ebda25.webp",
+      "since": "2026-12-15"
+    },
+    {
+      "url": "/images/v1/armors/ps-26-death-commando.a942e46e.webp",
+      "since": "2026-12-15"
+    },
+    {
       "url": "/images/v1/capes/mimetic-mesh.fb85ee4e.webp",
       "since": "2026-12-09"
     },
     {
+      "url": "/images/v1/helmets/ps-01-interplanetary-soldier.67747b46.webp",
+      "since": "2026-12-15"
+    },
+    {
+      "url": "/images/v1/helmets/ps-26-death-commando.dfbc76ad.webp",
+      "since": "2026-12-15"
+    },
+    {
       "url": "/images/v1/passives/blunt-force-mitigation.ad98e519.webp",
       "since": "2026-12-09"
+    },
+    {
+      "url": "/images/v1/player-cards/conquerors-mantle.2dfba4b8.webp",
+      "since": "2026-12-15"
+    },
+    {
+      "url": "/images/v1/player-cards/herald-of-death.a48c012c.webp",
+      "since": "2026-12-15"
     },
     {
       "url": "/images/v1/stratagems/bom-30-stone-burner.5306e20e.webp",
@@ -8261,6 +8312,14 @@
     {
       "url": "/images/v1/stratagems/di-2-shield-piercer.5306e20e.webp",
       "since": "2026-12-11"
+    },
+    {
+      "url": "/images/v1/warbonds/castellans-creed.c8e0c046.webp",
+      "since": "2026-12-15"
+    },
+    {
+      "url": "/images/v1/warbonds/desert-legionnaires.c5cd1be2.webp",
+      "since": "2026-12-15"
     },
     {
       "url": "/images/v1/warbonds/helldrivers.a3edc025.webp",

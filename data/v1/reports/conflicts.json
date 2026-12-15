@@ -304,20 +304,26 @@
       "id": "desert-legionnaires",
       "field": "pages[2].items[0].cost",
       "rule": 1,
-      "chosen": null,
+      "chosen": {
+        "currency": "medals",
+        "amount": 110
+      },
       "candidates": [
         {
           "page": "https://helldivers.wiki.gg/wiki/Desert_Legionnaires_Legendary_Warbond",
           "location": "Page 3 › BOM-30 Stone Burner",
           "value": {
             "currency": "medals",
-            "amount": 0
+            "amount": 100
           }
         },
         {
           "page": "https://helldivers.wiki.gg/wiki/BOM-30_Stone_Burner",
           "location": "stratagems/bom-30-stone-burner › source",
-          "value": null
+          "value": {
+            "currency": "medals",
+            "amount": 110
+          }
         }
       ]
     },
