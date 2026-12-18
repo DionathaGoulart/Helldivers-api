@@ -16,6 +16,7 @@ export const Stratagem = z
       "eagle",
       "support_weapon",
       "backpack",
+      "utility",
       "sentry",
       "emplacement",
       "mine",

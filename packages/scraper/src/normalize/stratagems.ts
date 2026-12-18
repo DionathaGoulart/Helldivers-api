@@ -62,12 +62,14 @@ export function permitAndAvailability(
 
 // `<Kind> Stratagems` categories seen on 2026-09-16. Mines are "Emplacement Stratagems"; mission
 // stratagems mix "Mission", "Objective", "Ship", "Other" and even "Eagle Stratagems" (Eagle
-// Rearm), so every stratagem of the mission permit is `mission`.
+// Rearm), so every stratagem of the mission permit is `mission`. "Utility Stratagems" appeared on
+// 2026-12-16 (B/MD C4 Pack, MS-11 Solo Silo, BOM-30 Stone Burner), replacing "Support Weapon".
 const KIND_CATEGORIES: Readonly<Record<string, Stratagem["kind"]>> = {
   "Orbital Stratagems": "orbital",
   "Eagle Stratagems": "eagle",
   "Support Weapon Stratagems": "support_weapon",
   "Backpack Stratagems": "backpack",
+  "Utility Stratagems": "utility",
   "Sentry Stratagems": "sentry",
   "Emplacement Stratagems": "emplacement",
   "Vehicle Stratagems": "vehicle",
