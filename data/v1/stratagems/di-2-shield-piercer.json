@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-15.54686b9d",
-    "generatedAt": "2026-12-15T15:23:44Z",
+    "dataVersion": "2026-12-18.3fa1fdf9",
+    "generatedAt": "2026-12-18T13:28:00Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -12,10 +12,15 @@
     "id": "di-2-shield-piercer",
     "slug": "di-2-shield-piercer",
     "name": "DI-2 Shield Piercer",
-    "upcoming": true,
+    "upcoming": false,
     "aliases": [],
     "description": "The Shield Piercer is handheld missile launcher that is able to pierce energy shields.",
-    "image": null,
+    "image": {
+      "url": "/images/v1/stratagems/di-2-shield-piercer.8948c8ff.webp",
+      "width": 256,
+      "height": 256,
+      "wikiFile": "Shield_Piercer_Stratagem_Icon_Background.svg"
+    },
     "wiki": {
       "title": "DI-2 Shield Piercer",
       "url": "https://helldivers.wiki.gg/wiki/DI-2_Shield_Piercer",
@@ -29,14 +34,36 @@
     "kind": "support_weapon",
     "traitIds": [
       "support-weapon",
-      "guided"
+      "anti-tank",
+      "guided",
+      "anti-shield"
     ],
-    "code": [],
-    "cooldownS": null,
-    "cooldownVariants": [],
-    "callInTimeS": null,
-    "callInTimeUpgradedS": null,
-    "uses": null,
+    "code": [
+      "down",
+      "up",
+      "left",
+      "right",
+      "down",
+      "up"
+    ],
+    "cooldownS": 480,
+    "cooldownVariants": [
+      {
+        "label": "With Morale Augmentation",
+        "seconds": 456
+      },
+      {
+        "label": "With Streamlined Request Process",
+        "seconds": 432
+      },
+      {
+        "label": "With All Upgrades",
+        "seconds": 410.4
+      }
+    ],
+    "callInTimeS": 7.75,
+    "callInTimeUpgradedS": 4.75,
+    "uses": "unlimited",
     "unlockLevel": null,
     "shipModules": [
       {
@@ -112,47 +139,29 @@
           "stagger": 40,
           "push": 40
         }
-      },
-      {
-        "name": "DI-2 P1",
-        "kind": "projectile",
-        "damage": {
-          "standard": 1000,
-          "durable": 1000,
-          "type": "Ballistic"
-        },
-        "penetration": {
-          "direct": "anti_tank_ii",
-          "slightAngle": "anti_tank_ii",
-          "largeAngle": "anti_tank_ii",
-          "extremeAngle": "unarmored"
-        },
-        "projectile": {
-          "pellets": null,
-          "massG": 800,
-          "initialVelocityMps": 150,
-          "dragFactorPct": null,
-          "gravityFactorPct": 0,
-          "penetrationSlowdownPct": 85
-        },
-        "area": null,
-        "forces": {
-          "demolition": 30,
-          "stagger": 40,
-          "push": 25
-        }
       }
     ],
     "statsRaw": {
       "Permit Type": "Supply",
-      "Traits": "Support Weapon • Guided",
+      "Traits": "Support Weapon • Anti-Tank • Guided • Anti-Shield",
+      "Base Cooldown": "480s",
       "Weapon Category": "Support Weapons",
-      "Standard Damage": "0",
-      "Armor Penetration": "0",
-      "Fire Rate": "100",
+      "Firing Modes": "Guided • Non-Guided",
+      "Standard Damage": "1,000 Ballistic / 150 Explosion",
+      "Armor Penetration": "Anti-Tank II (Projectile) Medium (Explosion)",
+      "Fire Rate": "100 rpm",
       "Capacity": "3",
-      "Spare Mags": "12 Rounds",
+      "Spare Rounds": "12",
+      "Supply Box Refill": "12",
+      "Ammo Box Refill": "3",
       "Ergonomics": "35",
+      "General › Call-in Time › Standard": "7.75 seconds",
+      "General › Call-in Time › Upgraded": "4.75 seconds",
+      "General › Uses": "Unlimited",
+      "General › Cooldown › Standard": "480 seconds",
+      "General › Cooldown › With Morale Augmentation": "456 seconds",
+      "General › Cooldown › With Streamlined Request Process": "432 seconds",
+      "General › Cooldown › With All Upgrades": "410.4 seconds",
       "DI-2 SHIELD PIERCER › Fire Rate": "100 rpm",
       "DI-2 SHIELD PIERCER › Drift Recoil": "↔[60.00] ↕[60.00]",
       "DI-2 SHIELD PIERCER › Climb Recoil": "↔[50.00] ↕[240.00]",
@@ -166,7 +175,6 @@
       "DI-2 SHIELD PIERCER › Rounds from Supply": "6",
       "DI-2 SHIELD PIERCER › Rounds from Ammo Box": "3",
       "DI-2 SHIELD PIERCER › Attacks › DI-2 P": "Projectile",
-      "DI-2 SHIELD PIERCER › Attacks › DI-2 P1": "Projectile",
       "DI-2 SHIELD PIERCER › Attacks › DI-2 P IE": "Explosion",
       "DI-2 P › Projectile › Size": "66 mm",
       "DI-2 P › Projectile › Mass": "800 g",
@@ -199,24 +207,7 @@
       "DI-2 P IE › Penetration › Shockwave AP": "Medium",
       "DI-2 P IE › AoE Effect › Demolition Force": "30",
       "DI-2 P IE › AoE Effect › Stagger Force": "40",
-      "DI-2 P IE › AoE Effect › Push Force": "40",
-      "DI-2 P1 › Projectile › Size": "66 mm",
-      "DI-2 P1 › Projectile › Mass": "800 g",
-      "DI-2 P1 › Projectile › Initial Velocity": "150 m/s",
-      "DI-2 P1 › Projectile › Drag Coefficient": "0%",
-      "DI-2 P1 › Projectile › Gravity Factor": "0%",
-      "DI-2 P1 › Projectile › Lifetime": "12 sec",
-      "DI-2 P1 › Projectile › Penetration Slowdown": "85%",
-      "DI-2 P1 › Projectile › Explosion On Impact": "DI-2_P_IE",
-      "DI-2 P1 › Damage › Standard": "1000 Ballistic",
-      "DI-2 P1 › Damage › vs. Durable": "1000 Ballistic",
-      "DI-2 P1 › Penetration › Direct": "Anti-Tank II",
-      "DI-2 P1 › Penetration › Slight Angle": "Anti-Tank II",
-      "DI-2 P1 › Penetration › Large Angle": "Anti-Tank II",
-      "DI-2 P1 › Penetration › Extreme Angle": "Unarmored",
-      "DI-2 P1 › Special Effects › Demolition Force": "30",
-      "DI-2 P1 › Special Effects › Stagger Force": "40",
-      "DI-2 P1 › Special Effects › Push Force": "25"
+      "DI-2 P IE › AoE Effect › Push Force": "40"
     },
     "source": {
       "type": "warbond",

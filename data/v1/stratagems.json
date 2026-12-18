@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-15.54686b9d",
-    "generatedAt": "2026-12-15T15:23:44Z",
+    "dataVersion": "2026-12-18.3fa1fdf9",
+    "generatedAt": "2026-12-18T13:28:00Z",
     "count": 121,
     "source": {
       "name": "The Helldivers Wiki",
@@ -3113,7 +3113,7 @@
       "traitIds": [
         "support-weapon",
         "backpack",
-        "heavy-armor-penetrating",
+        "anti-tank",
         "stationary-reload"
       ],
       "code": [
@@ -3205,7 +3205,7 @@
       ],
       "statsRaw": {
         "Permit Type": "Supply",
-        "Traits": "Support Weapon • Backpack • Heavy Armour Penetrating • Stationary Reload",
+        "Traits": "Support Weapon • Backpack • Anti-Tank • Stationary Reload",
         "Base Cooldown": "480s",
         "Weapon Category": "Support Weapons",
         "Firing Modes": "Semi",
@@ -3740,7 +3740,8 @@
       "traitIds": [
         "hellpod",
         "backpack",
-        "medium-armor-penetrating"
+        "medium-armor-penetrating",
+        "backpack-function"
       ],
       "code": [
         "down",
@@ -3820,7 +3821,7 @@
       ],
       "statsRaw": {
         "Permit Type": "Supply",
-        "Traits": "Hellpod • Backpack • Medium Armor Penetrating",
+        "Traits": "Hellpod • Backpack • Medium Armor Penetrating • Backpack Function",
         "Base Cooldown": "480s",
         "Unlock Level": "10",
         "General › Call-in Time": "9.75 seconds",
@@ -3901,7 +3902,8 @@
         "hellpod",
         "backpack",
         "anti-tank",
-        "arc"
+        "arc",
+        "backpack-function"
       ],
       "code": [
         "down",
@@ -3996,7 +3998,7 @@
       ],
       "statsRaw": {
         "Permit Type": "Supply",
-        "Traits": "Hellpod • Backpack • Anti-Tank • Arc",
+        "Traits": "Hellpod • Backpack • Anti-Tank • Arc • Backpack Function",
         "Base Cooldown": "480s",
         "General › Call-in Time": "9.75 seconds",
         "General › Uses": "Unlimited",
@@ -4078,7 +4080,8 @@
       "traitIds": [
         "hellpod",
         "backpack",
-        "incendiary"
+        "incendiary",
+        "backpack-function"
       ],
       "code": [
         "down",
@@ -4222,7 +4225,7 @@
       ],
       "statsRaw": {
         "Permit Type": "Supply",
-        "Traits": "Hellpod • Backpack • Incendiary",
+        "Traits": "Hellpod • Backpack • Incendiary • Backpack Function",
         "Base Cooldown": "480s",
         "General › Call-in Time": "9.75 seconds",
         "General › Uses": "Unlimited",
@@ -4318,7 +4321,8 @@
         "hellpod",
         "backpack",
         "light-armor-penetrating",
-        "beam"
+        "beam",
+        "backpack-function"
       ],
       "code": [
         "down",
@@ -4413,7 +4417,7 @@
       ],
       "statsRaw": {
         "Permit Type": "Supply",
-        "Traits": "Hellpod • Backpack • Light Armor Penetrating • Beam",
+        "Traits": "Hellpod • Backpack • Light Armor Penetrating • Beam • Backpack Function",
         "Base Cooldown": "480s",
         "Unlock Level": "10",
         "General › Call-in Time": "9.75 seconds",
@@ -4506,7 +4510,8 @@
       "traitIds": [
         "hellpod",
         "backpack",
-        "caustic"
+        "caustic",
+        "backpack-function"
       ],
       "code": [
         "down",
@@ -4623,7 +4628,7 @@
       ],
       "statsRaw": {
         "Permit Type": "Supply",
-        "Traits": "Hellpod • Backpack • Caustic",
+        "Traits": "Hellpod • Backpack • Caustic • Backpack Function",
         "Base Cooldown": "480s",
         "General › Call-in Time": "9.75 seconds",
         "General › Uses": "Unlimited",
@@ -4713,7 +4718,8 @@
       "kind": "backpack",
       "traitIds": [
         "hellpod",
-        "backpack"
+        "backpack",
+        "backpack-function"
       ],
       "code": [
         "down",
@@ -4763,7 +4769,7 @@
       "attacks": [],
       "statsRaw": {
         "Permit Type": "Supply",
-        "Traits": "Hellpod • Backpack",
+        "Traits": "Hellpod • Backpack • Backpack Function",
         "Base Cooldown": "480s",
         "Unlock Level": "1",
         "General › Call-in Time": "9.75 seconds",
@@ -4818,7 +4824,8 @@
         "hellpod",
         "explosive",
         "backpack",
-        "anti-tank"
+        "anti-tank",
+        "backpack-function"
       ],
       "code": [
         "down",
@@ -4894,7 +4901,7 @@
       ],
       "statsRaw": {
         "Permit Type": "Supply",
-        "Traits": "Hellpod • Explosive • Backpack • Anti-Tank",
+        "Traits": "Hellpod • Explosive • Backpack • Anti-Tank • Backpack Function",
         "Base Cooldown": "300s",
         "General › Call-in Time": "9.75 seconds",
         "General › Uses": "Unlimited",
@@ -5185,7 +5192,7 @@
       "name": "B/MD C4 Pack",
       "upcoming": false,
       "aliases": [],
-      "description": "The B/MD C4 Pack is a Support Weapon Stratagem backpack filled with bricks of C4 that can be remotely detonated sequentially or all at once.",
+      "description": "The B/MD C4 Pack is a Utility Item backpack filled with bricks of C4 that can be remotely detonated.",
       "image": {
         "url": "/images/v1/stratagems/b-md-c4-pack.ad38ed22.webp",
         "width": 256,
@@ -5203,12 +5210,13 @@
       "permitType": "supply",
       "availability": "loadout",
       "category": null,
-      "kind": "support_weapon",
+      "kind": "utility",
       "traitIds": [
-        "support-weapon",
         "backpack",
         "anti-tank",
-        "sticky"
+        "sticky",
+        "utility-item",
+        "remote-detonated"
       ],
       "code": [
         "down",
@@ -5223,14 +5231,6 @@
         {
           "label": "With Morale Augmentation",
           "seconds": 456
-        },
-        {
-          "label": "With Streamlined Request Process",
-          "seconds": 432
-        },
-        {
-          "label": "With All Upgrades",
-          "seconds": 410.4
         }
       ],
       "callInTimeS": 9.75,
@@ -5291,24 +5291,13 @@
       ],
       "statsRaw": {
         "Permit Type": "Supply",
-        "Traits": "Support Weapon • Backpack • Anti-Tank • Sticky",
+        "Traits": "Backpack • Anti-Tank • Sticky • Utility Item • Remote Detonated",
         "Base Cooldown": "480s",
-        "Weapon Category": "Support Weapons",
-        "Firing Modes": "Deploy • Detonate",
-        "Standard Damage": "2000 Explosion",
-        "Armor Penetration": "Anti-Tank III",
-        "Capacity": "1",
-        "Spare Rounds": "6",
-        "Supply Box Refill": "3",
-        "Ammo Box Refill": "1",
-        "Reload Time": "1.1s / 1s (Upgraded)",
         "General › Call-in Time › Standard": "9.75 seconds",
         "General › Call-in Time › Upgraded": "4.75 seconds",
         "General › Uses": "Unlimited",
         "General › Cooldown › Standard": "480 seconds",
         "General › Cooldown › With Morale Augmentation": "456 seconds",
-        "General › Cooldown › With Streamlined Request Process": "432 seconds",
-        "General › Cooldown › With All Upgrades": "410.4 seconds",
         "B/MD C4 PACK › Main Health": "10",
         "B/MD C4 PACK › Main Armor": "Unarmored",
         "B/MD C4 PACK › Mags from Supply": "1",
@@ -5348,7 +5337,7 @@
       "id": "bom-30-stone-burner",
       "slug": "bom-30-stone-burner",
       "name": "BOM-30 Stone Burner",
-      "upcoming": true,
+      "upcoming": false,
       "aliases": [],
       "description": "The Stone Burner is a Stratagem that deploys a massive explosive device that must be manually armed.",
       "image": {
@@ -5367,17 +5356,31 @@
       "permitType": "supply",
       "availability": "loadout",
       "category": null,
-      "kind": "support_weapon",
+      "kind": "utility",
       "traitIds": [
-        "hellpod",
-        "explosive"
+        "explosive",
+        "anti-tank",
+        "utility-item",
+        "remote-detonated",
+        "two-handed-carry"
       ],
-      "code": [],
-      "cooldownS": null,
-      "cooldownVariants": [],
-      "callInTimeS": null,
+      "code": [
+        "down",
+        "right",
+        "up",
+        "down",
+        "down"
+      ],
+      "cooldownS": 300,
+      "cooldownVariants": [
+        {
+          "label": "With Morale Augmentation",
+          "seconds": 285
+        }
+      ],
+      "callInTimeS": 9.75,
       "callInTimeUpgradedS": null,
-      "uses": null,
+      "uses": "unlimited",
       "unlockLevel": null,
       "shipModules": [
         {
@@ -5440,7 +5443,12 @@
       ],
       "statsRaw": {
         "Permit Type": "Supply",
-        "Traits": "Hellpod • Explosive",
+        "Traits": "Explosive • Anti-Tank • Utility Item • Remote Detonated • Two-Handed Carry",
+        "Base Cooldown": "300s",
+        "General › Call-in Time": "9.75 seconds",
+        "General › Uses": "Unlimited",
+        "General › Cooldown › Standard": "300 seconds",
+        "General › Cooldown › With Morale Augmentation": "285 seconds",
         "BOM-30 STONE BURNER › Attacks › BOM-30 STONE BURNER E": "Explosion",
         "BOM-30 STONE BURNER › Attacks › RadiationStingBomb": "status",
         "BOM-30 STONE BURNER E › Area of Effect › Inner Radius": "40 m",
@@ -5962,7 +5970,7 @@
       "name": "CQC-9 Defoliation Tool",
       "upcoming": false,
       "aliases": [],
-      "description": "The CQC-9 Defoliation Tool is a Melee Support Weapon, which is capable of dealing prolonged damage on target.",
+      "description": "The CQC-9 Defoliation Tool is a Melee Support Weapon chainsaw, which is capable of dealing prolonged damage on target.",
       "image": {
         "url": "/images/v1/stratagems/cqc-9-defoliation-tool.2fd606d1.webp",
         "width": 256,
@@ -6173,10 +6181,15 @@
       "id": "di-2-shield-piercer",
       "slug": "di-2-shield-piercer",
       "name": "DI-2 Shield Piercer",
-      "upcoming": true,
+      "upcoming": false,
       "aliases": [],
       "description": "The Shield Piercer is handheld missile launcher that is able to pierce energy shields.",
-      "image": null,
+      "image": {
+        "url": "/images/v1/stratagems/di-2-shield-piercer.8948c8ff.webp",
+        "width": 256,
+        "height": 256,
+        "wikiFile": "Shield_Piercer_Stratagem_Icon_Background.svg"
+      },
       "wiki": {
         "title": "DI-2 Shield Piercer",
         "url": "https://helldivers.wiki.gg/wiki/DI-2_Shield_Piercer",
@@ -6190,14 +6203,36 @@
       "kind": "support_weapon",
       "traitIds": [
         "support-weapon",
-        "guided"
+        "anti-tank",
+        "guided",
+        "anti-shield"
       ],
-      "code": [],
-      "cooldownS": null,
-      "cooldownVariants": [],
-      "callInTimeS": null,
-      "callInTimeUpgradedS": null,
-      "uses": null,
+      "code": [
+        "down",
+        "up",
+        "left",
+        "right",
+        "down",
+        "up"
+      ],
+      "cooldownS": 480,
+      "cooldownVariants": [
+        {
+          "label": "With Morale Augmentation",
+          "seconds": 456
+        },
+        {
+          "label": "With Streamlined Request Process",
+          "seconds": 432
+        },
+        {
+          "label": "With All Upgrades",
+          "seconds": 410.4
+        }
+      ],
+      "callInTimeS": 7.75,
+      "callInTimeUpgradedS": 4.75,
+      "uses": "unlimited",
       "unlockLevel": null,
       "shipModules": [
         {
@@ -6273,47 +6308,29 @@
             "stagger": 40,
             "push": 40
           }
-        },
-        {
-          "name": "DI-2 P1",
-          "kind": "projectile",
-          "damage": {
-            "standard": 1000,
-            "durable": 1000,
-            "type": "Ballistic"
-          },
-          "penetration": {
-            "direct": "anti_tank_ii",
-            "slightAngle": "anti_tank_ii",
-            "largeAngle": "anti_tank_ii",
-            "extremeAngle": "unarmored"
-          },
-          "projectile": {
-            "pellets": null,
-            "massG": 800,
-            "initialVelocityMps": 150,
-            "dragFactorPct": null,
-            "gravityFactorPct": 0,
-            "penetrationSlowdownPct": 85
-          },
-          "area": null,
-          "forces": {
-            "demolition": 30,
-            "stagger": 40,
-            "push": 25
-          }
         }
       ],
       "statsRaw": {
         "Permit Type": "Supply",
-        "Traits": "Support Weapon • Guided",
+        "Traits": "Support Weapon • Anti-Tank • Guided • Anti-Shield",
+        "Base Cooldown": "480s",
         "Weapon Category": "Support Weapons",
-        "Standard Damage": "0",
-        "Armor Penetration": "0",
-        "Fire Rate": "100",
+        "Firing Modes": "Guided • Non-Guided",
+        "Standard Damage": "1,000 Ballistic / 150 Explosion",
+        "Armor Penetration": "Anti-Tank II (Projectile) Medium (Explosion)",
+        "Fire Rate": "100 rpm",
         "Capacity": "3",
-        "Spare Mags": "12 Rounds",
+        "Spare Rounds": "12",
+        "Supply Box Refill": "12",
+        "Ammo Box Refill": "3",
         "Ergonomics": "35",
+        "General › Call-in Time › Standard": "7.75 seconds",
+        "General › Call-in Time › Upgraded": "4.75 seconds",
+        "General › Uses": "Unlimited",
+        "General › Cooldown › Standard": "480 seconds",
+        "General › Cooldown › With Morale Augmentation": "456 seconds",
+        "General › Cooldown › With Streamlined Request Process": "432 seconds",
+        "General › Cooldown › With All Upgrades": "410.4 seconds",
         "DI-2 SHIELD PIERCER › Fire Rate": "100 rpm",
         "DI-2 SHIELD PIERCER › Drift Recoil": "↔[60.00] ↕[60.00]",
         "DI-2 SHIELD PIERCER › Climb Recoil": "↔[50.00] ↕[240.00]",
@@ -6327,7 +6344,6 @@
         "DI-2 SHIELD PIERCER › Rounds from Supply": "6",
         "DI-2 SHIELD PIERCER › Rounds from Ammo Box": "3",
         "DI-2 SHIELD PIERCER › Attacks › DI-2 P": "Projectile",
-        "DI-2 SHIELD PIERCER › Attacks › DI-2 P1": "Projectile",
         "DI-2 SHIELD PIERCER › Attacks › DI-2 P IE": "Explosion",
         "DI-2 P › Projectile › Size": "66 mm",
         "DI-2 P › Projectile › Mass": "800 g",
@@ -6360,24 +6376,7 @@
         "DI-2 P IE › Penetration › Shockwave AP": "Medium",
         "DI-2 P IE › AoE Effect › Demolition Force": "30",
         "DI-2 P IE › AoE Effect › Stagger Force": "40",
-        "DI-2 P IE › AoE Effect › Push Force": "40",
-        "DI-2 P1 › Projectile › Size": "66 mm",
-        "DI-2 P1 › Projectile › Mass": "800 g",
-        "DI-2 P1 › Projectile › Initial Velocity": "150 m/s",
-        "DI-2 P1 › Projectile › Drag Coefficient": "0%",
-        "DI-2 P1 › Projectile › Gravity Factor": "0%",
-        "DI-2 P1 › Projectile › Lifetime": "12 sec",
-        "DI-2 P1 › Projectile › Penetration Slowdown": "85%",
-        "DI-2 P1 › Projectile › Explosion On Impact": "DI-2_P_IE",
-        "DI-2 P1 › Damage › Standard": "1000 Ballistic",
-        "DI-2 P1 › Damage › vs. Durable": "1000 Ballistic",
-        "DI-2 P1 › Penetration › Direct": "Anti-Tank II",
-        "DI-2 P1 › Penetration › Slight Angle": "Anti-Tank II",
-        "DI-2 P1 › Penetration › Large Angle": "Anti-Tank II",
-        "DI-2 P1 › Penetration › Extreme Angle": "Unarmored",
-        "DI-2 P1 › Special Effects › Demolition Force": "30",
-        "DI-2 P1 › Special Effects › Stagger Force": "40",
-        "DI-2 P1 › Special Effects › Push Force": "25"
+        "DI-2 P IE › AoE Effect › Push Force": "40"
       },
       "source": {
         "type": "warbond",
@@ -16133,7 +16132,8 @@
       "traitIds": [
         "support-weapon",
         "anti-tank",
-        "expendable"
+        "expendable",
+        "laser-guidance"
       ],
       "code": [
         "down",
@@ -16265,7 +16265,7 @@
       ],
       "statsRaw": {
         "Permit Type": "Supply",
-        "Traits": "Support Weapon • Anti-Tank • Expendable",
+        "Traits": "Support Weapon • Anti-Tank • Expendable • Laser Guidance",
         "Base Cooldown": "120s",
         "Weapon Category": "Support Weapons",
         "Firing Modes": "Semi • Laser-guided • Dumb-Fire",
@@ -16360,7 +16360,7 @@
       "name": "MS-11 Solo Silo",
       "upcoming": false,
       "aliases": [],
-      "description": "The MS-11 Solo Silo, shortened to Solo Silo or MS-11, is an expendable Utility Item that embeds itself into the ground, extends a targeting system to be picked up, and launches the embedded missile when used.",
+      "description": "The MS-11 Solo Silo is a unique, expendable Utility Stratagem with two components: an emplacement silo containing a powerful missile, and a targeting remote featuring real-time laser guidance, allowing Helldivers to remotely launch and guide the missile to both stationary and moving targets at extreme distances, provided line of sight is maintained.",
       "image": {
         "url": "/images/v1/stratagems/ms-11-solo-silo.6e0bf856.webp",
         "width": 256,
@@ -16377,13 +16377,13 @@
       "permitType": "supply",
       "availability": "loadout",
       "category": null,
-      "kind": "support_weapon",
+      "kind": "utility",
       "traitIds": [
         "explosive",
         "anti-tank",
         "expendable",
         "utility-item",
-        "laser-guided"
+        "laser-guidance"
       ],
       "code": [
         "down",
@@ -16397,14 +16397,6 @@
         {
           "label": "With Morale Augmentation",
           "seconds": 171
-        },
-        {
-          "label": "With Streamlined Request Process",
-          "seconds": 162
-        },
-        {
-          "label": "With All Upgrades",
-          "seconds": 153.9
         }
       ],
       "callInTimeS": 7.75,
@@ -16486,18 +16478,13 @@
       ],
       "statsRaw": {
         "Permit Type": "Supply",
-        "Traits": "Explosive • Anti-Tank • Expendable • Utility Item • Laser Guided",
+        "Traits": "Explosive • Anti-Tank • Expendable • Utility Item • Laser Guidance",
         "Base Cooldown": "180s",
-        "Weapon Category": "Utility Item",
-        "Standard Damage": "2,500 Explosion / (Main Explosion) 1,500 Explosion / (Impact Explosion)",
-        "Armor Penetration": "Anti-Tank III / (Main Explosion) Anti-Tank V / (Impact Explosion)",
         "General › Call-in Time › Standard": "7.75 seconds",
         "General › Call-in Time › Upgraded": "4.75 seconds",
         "General › Uses": "Unlimited",
         "General › Cooldown › Standard": "180 seconds",
         "General › Cooldown › With Morale Augmentation": "171 seconds",
-        "General › Cooldown › With Streamlined Request Process": "162 seconds",
-        "General › Cooldown › With All Upgrades": "153.9 seconds",
         "SOLO SILO › Cooldown": "180 s",
         "SOLO SILO › Uses": "∞",
         "SOLO SILO › Main Health": "1500",
@@ -17393,10 +17380,10 @@
       "aliases": [],
       "description": "The Orbital Confetti is an offensive stratagem that shoots orbital rounds filled with Confetti at the mission area.",
       "image": {
-        "url": "/images/v1/stratagems/orbital-confetti.34607a5e.webp",
+        "url": "/images/v1/stratagems/orbital-confetti.696e947d.webp",
         "width": 256,
         "height": 256,
-        "wikiFile": "Orbital_Strike_Stratagem_Fallback_Icon_Background.svg"
+        "wikiFile": "Orbital_Confetti_Stratagem_Icon_Background.svg"
       },
       "wiki": {
         "title": "Orbital Confetti",

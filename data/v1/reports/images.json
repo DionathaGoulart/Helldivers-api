@@ -5707,6 +5707,15 @@
       "bytes": 1812
     },
     {
+      "url": "/images/v1/stratagems/di-2-shield-piercer.8948c8ff.webp",
+      "wikiFile": "Shield_Piercer_Stratagem_Icon_Background.svg",
+      "version": "ad9f87",
+      "rendition": "icon",
+      "width": 256,
+      "height": 256,
+      "bytes": 2888
+    },
+    {
       "url": "/images/v1/stratagems/e-at-12-anti-tank-emplacement.ec0c4751.webp",
       "wikiFile": "Anti-Tank_Emplacement_Stratagem_Icon_Background.svg",
       "version": "d8adfc",
@@ -6175,13 +6184,13 @@
       "bytes": 3662
     },
     {
-      "url": "/images/v1/stratagems/orbital-confetti.34607a5e.webp",
-      "wikiFile": "Orbital_Strike_Stratagem_Fallback_Icon_Background.svg",
-      "version": "5bcff4",
+      "url": "/images/v1/stratagems/orbital-confetti.696e947d.webp",
+      "wikiFile": "Orbital_Confetti_Stratagem_Icon_Background.svg",
+      "version": "74ae09",
       "rendition": "icon",
       "width": 256,
       "height": 256,
-      "bytes": 3252
+      "bytes": 5264
     },
     {
       "url": "/images/v1/stratagems/orbital-ems-strike.bf679220.webp",
@@ -7408,6 +7417,15 @@
       "bytes": 12734
     },
     {
+      "url": "/images/v1/weapons/ce-96-lasgun.731a375b.webp",
+      "wikiFile": "CE-96_Lasgun_Primary_Render.png",
+      "version": "912243",
+      "rendition": "render",
+      "width": 512,
+      "height": 288,
+      "bytes": 7432
+    },
+    {
       "url": "/images/v1/weapons/cqc-19-stun-lance.95d6169d.webp",
       "wikiFile": "CQC-19_Stun_Lance_Secondary_Render.png",
       "version": "9a9709",
@@ -7451,6 +7469,15 @@
       "width": 512,
       "height": 288,
       "bytes": 6190
+    },
+    {
+      "url": "/images/v1/weapons/cqc-63-crysknife.88000c41.webp",
+      "wikiFile": "CQC-63_Crysknife_Secondary_Render.png",
+      "version": "1f918b",
+      "rendition": "render",
+      "width": 512,
+      "height": 288,
+      "bytes": 6000
     },
     {
       "url": "/images/v1/weapons/cqc-72-entrenchment-tool.789c2914.webp",
@@ -8312,6 +8339,10 @@
     {
       "url": "/images/v1/stratagems/di-2-shield-piercer.5306e20e.webp",
       "since": "2026-12-11"
+    },
+    {
+      "url": "/images/v1/stratagems/orbital-confetti.34607a5e.webp",
+      "since": "2026-12-18"
     },
     {
       "url": "/images/v1/warbonds/castellans-creed.c8e0c046.webp",

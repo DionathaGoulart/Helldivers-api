@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-15.54686b9d",
-    "generatedAt": "2026-12-15T15:23:44Z",
+    "dataVersion": "2026-12-18.3fa1fdf9",
+    "generatedAt": "2026-12-18T13:28:00Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -32,6 +32,7 @@
       "cqc-30-stun-baton",
       "cqc-42-machete",
       "cqc-5-combat-hatchet",
+      "cqc-63-crysknife",
       "dbs-2-double-freedom",
       "g-6-frag",
       "gl-15-evictor",

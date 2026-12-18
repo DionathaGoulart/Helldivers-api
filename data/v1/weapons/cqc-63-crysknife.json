@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "apiVersion": "v1",
+    "dataVersion": "2026-12-18.3fa1fdf9",
+    "generatedAt": "2026-12-18T13:28:00Z",
+    "source": {
+      "name": "The Helldivers Wiki",
+      "url": "https://helldivers.wiki.gg"
+    }
+  },
+  "data": {
+    "id": "cqc-63-crysknife",
+    "slug": "cqc-63-crysknife",
+    "name": "CQC-63 Crysknife",
+    "upcoming": false,
+    "aliases": [],
+    "description": "The CQC-63 Crysknife is a Melee Secondary Weapon. Attacking will rapidly swing the blade in a short range.",
+    "image": {
+      "url": "/images/v1/weapons/cqc-63-crysknife.88000c41.webp",
+      "width": 512,
+      "height": 288,
+      "wikiFile": "CQC-63_Crysknife_Secondary_Render.png"
+    },
+    "wiki": {
+      "title": "CQC-63 Crysknife",
+      "url": "https://helldivers.wiki.gg/wiki/CQC-63_Crysknife",
+      "flags": [
+        "broken_file_links"
+      ]
+    },
+    "category": "secondary",
+    "subcategory": "melee",
+    "traitIds": [
+      "one-handed",
+      "caustic",
+      "medium-armor-penetrating",
+      "melee"
+    ],
+    "firearm": null,
+    "throwable": null,
+    "melee": {
+      "fireRateRpm": []
+    },
+    "attacks": [
+      {
+        "name": "CQC-63 CRYSKNIFE_dm",
+        "kind": "other",
+        "damage": {
+          "standard": 188,
+          "durable": 98,
+          "type": "Melee"
+        },
+        "penetration": {
+          "direct": "medium",
+          "slightAngle": "unarmored",
+          "largeAngle": "unarmored",
+          "extremeAngle": "unarmored"
+        },
+        "projectile": null,
+        "area": null,
+        "forces": {
+          "demolition": 10,
+          "stagger": 25,
+          "push": 30
+        }
+      }
+    ],
+    "statsRaw": {
+      "Weapon Category": "Secondary Weapons",
+      "Weapon Type": "Melee",
+      "Traits": "One Handed • Caustic • Medium Armor Penetrating • Melee",
+      "Standard Damage": "188 Melee",
+      "Armor Penetration": "Medium",
+      "Ergonomics": "65",
+      "CQC-63 CRYSKNIFE › Drift Recoil": "↔[2.50] ↕[10.00]",
+      "CQC-63 CRYSKNIFE › Climb Recoil": "↔[2.50] ↕[10.00]",
+      "CQC-63 CRYSKNIFE › Spread": "↔[10.00] ↕[10.00]",
+      "CQC-63 CRYSKNIFE › Base Sway": "1",
+      "CQC-63 CRYSKNIFE › Base Ergonomics": "65",
+      "CQC-63 CRYSKNIFE › Noise When Firing": "No sound",
+      "CQC-63 CRYSKNIFE › Stamina Cost": "3%",
+      "CQC-63 CRYSKNIFE › Attacks › CQC-63 CRYSKNIFE_dm": "Damage",
+      "CQC-63 CRYSKNIFE_dm › Damage › Standard": "188 Melee",
+      "CQC-63 CRYSKNIFE_dm › Damage › vs. Durable": "98 Melee",
+      "CQC-63 CRYSKNIFE_dm › Penetration › Direct": "Medium",
+      "CQC-63 CRYSKNIFE_dm › Penetration › Slight Angle": "Unarmored",
+      "CQC-63 CRYSKNIFE_dm › Penetration › Large Angle": "Unarmored",
+      "CQC-63 CRYSKNIFE_dm › Penetration › Extreme Angle": "Unarmored",
+      "CQC-63 CRYSKNIFE_dm › Special Effects › Status": "Gas",
+      "CQC-63 CRYSKNIFE_dm › Special Effects › Status Strength": "100",
+      "CQC-63 CRYSKNIFE_dm › Special Effects › Second Status": "Gas_Confusion",
+      "CQC-63 CRYSKNIFE_dm › Special Effects › Status Strength (2)": "100",
+      "CQC-63 CRYSKNIFE_dm › Special Effects › Demolition Force": "10",
+      "CQC-63 CRYSKNIFE_dm › Special Effects › Stagger Force": "25",
+      "CQC-63 CRYSKNIFE_dm › Special Effects › Push Force": "30"
+    },
+    "source": {
+      "type": "warbond",
+      "label": "Desert Legionnaires",
+      "warbondId": "desert-legionnaires",
+      "page": 1,
+      "cost": {
+        "currency": "medals",
+        "amount": 35
+      },
+      "rotating": null
+    }
+  }
+}

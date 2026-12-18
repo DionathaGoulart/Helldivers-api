@@ -1,0 +1,185 @@
+{
+  "meta": {
+    "apiVersion": "v1",
+    "dataVersion": "2026-12-18.3fa1fdf9",
+    "generatedAt": "2026-12-18T13:28:00Z",
+    "source": {
+      "name": "The Helldivers Wiki",
+      "url": "https://helldivers.wiki.gg"
+    }
+  },
+  "data": {
+    "id": "ce-96-lasgun",
+    "slug": "ce-96-lasgun",
+    "name": "CE-96 Lasgun",
+    "upcoming": false,
+    "aliases": [],
+    "description": "The CE-96 Lasgun is a primary Energy-Based weapon in Helldivers 2. It can be acquired in the Desert Legionnaires Legendary Warbond",
+    "image": {
+      "url": "/images/v1/weapons/ce-96-lasgun.731a375b.webp",
+      "width": 512,
+      "height": 288,
+      "wikiFile": "CE-96_Lasgun_Primary_Render.png"
+    },
+    "wiki": {
+      "title": "CE-96 Lasgun",
+      "url": "https://helldivers.wiki.gg/wiki/CE-96_Lasgun",
+      "flags": []
+    },
+    "category": "primary",
+    "subcategory": "energy_based",
+    "traitIds": [
+      "heavy-armor-penetrating",
+      "heat"
+    ],
+    "firearm": {
+      "firingModes": [
+        "auto"
+      ],
+      "fireRateRpm": [
+        800
+      ],
+      "dps": [
+        533.33
+      ],
+      "capacity": null,
+      "spareMagazines": 0,
+      "startingMagazines": 0,
+      "magazinesFromSupply": 6,
+      "magazinesFromAmmoBox": 3,
+      "recoil": 2,
+      "horizontalRecoil": null,
+      "verticalRecoil": null,
+      "spread": {
+        "horizontal": 15,
+        "vertical": 15
+      },
+      "sway": null,
+      "ergonomics": 65,
+      "reloadKind": "none",
+      "reloadTimeS": null,
+      "reloadTimeUpgradedS": null,
+      "tacticalReloadTimeS": null
+    },
+    "throwable": null,
+    "melee": null,
+    "attacks": [
+      {
+        "name": "CE-96 LASGUN B",
+        "kind": "beam",
+        "damage": {
+          "standard": 40,
+          "durable": 10,
+          "type": "Laser"
+        },
+        "penetration": {
+          "direct": "heavy",
+          "slightAngle": "heavy",
+          "largeAngle": "heavy",
+          "extremeAngle": "unarmored"
+        },
+        "projectile": null,
+        "area": null,
+        "forces": {
+          "demolition": 10,
+          "stagger": 10,
+          "push": 10
+        }
+      },
+      {
+        "name": "PERSONAL SHIELD E",
+        "kind": "explosion",
+        "damage": {
+          "standard": 1000,
+          "durable": 1000,
+          "type": "Explosion"
+        },
+        "penetration": {
+          "direct": null,
+          "slightAngle": null,
+          "largeAngle": null,
+          "extremeAngle": null
+        },
+        "projectile": null,
+        "area": {
+          "innerRadiusM": 2,
+          "outerRadiusM": 12,
+          "shockwaveRadiusM": 25
+        },
+        "forces": {
+          "demolition": 40,
+          "stagger": 50,
+          "push": 20
+        }
+      }
+    ],
+    "statsRaw": {
+      "Weapon Category": "Primary Weapons",
+      "Weapon Type": "Energy-Based",
+      "Firing Modes": "Auto",
+      "Traits": "Heavy Armor Penetrating • Heat",
+      "Standard Damage": "40 Ballistic",
+      "Armor Penetration": "Heavy",
+      "Fire Rate": "800 rpm",
+      "DPS": "533.33",
+      "Capacity": "4s (55)",
+      "Spare Mags": "N/A",
+      "Ergonomics": "65",
+      "Recoil": "2",
+      "CE-96 LASGUN › Drift Recoil": "↔[2.00] ↕[2.00]",
+      "CE-96 LASGUN › Climb Recoil": "↔[1.00] ↕[2.00]",
+      "CE-96 LASGUN › Spread": "↔[15.00] ↕[15.00]",
+      "CE-96 LASGUN › Base Sway": "1",
+      "CE-96 LASGUN › Base Ergonomics": "65",
+      "CE-96 LASGUN › Noise When Firing": "Medium (~48m)",
+      "CE-96 LASGUN › Spare Magazines": "0",
+      "CE-96 LASGUN › Starting Magazines": "0",
+      "CE-96 LASGUN › Mags from Supply": "6",
+      "CE-96 LASGUN › Mags from Ammo Box": "3",
+      "CE-96 LASGUN › Heat Data › Overheats at": "330 °C",
+      "CE-96 LASGUN › Heat Data › Warmup": "0.01 sec",
+      "CE-96 LASGUN › Heat Data › Heat Per Shot": "6 °C",
+      "CE-96 LASGUN › Heat Data › Cool Per Sec": "123.8 - 82.5 - 61.9",
+      "CE-96 LASGUN › Heat Data › Cooldown After Overheat": "49.5 - 33 - 24.8",
+      "CE-96 LASGUN › Heat Data › Beam Fire Rate": "800 rpm",
+      "CE-96 LASGUN › Attacks › CE-96 LASGUN B": "Beam",
+      "CE-96 LASGUN › Attacks › PERSONAL SHIELD E": "Explosion",
+      "CE-96 LASGUN B › Beam › Beam Range": "1000 m",
+      "CE-96 LASGUN B › Damage › Standard": "40 Laser",
+      "CE-96 LASGUN B › Damage › vs. Durable": "10 Laser",
+      "CE-96 LASGUN B › Penetration › Direct": "Heavy",
+      "CE-96 LASGUN B › Penetration › Slight Angle": "Heavy",
+      "CE-96 LASGUN B › Penetration › Large Angle": "Heavy",
+      "CE-96 LASGUN B › Penetration › Extreme Angle": "Unarmored",
+      "CE-96 LASGUN B › Special Effects › Demolition Force": "10",
+      "CE-96 LASGUN B › Special Effects › Stagger Force": "10",
+      "CE-96 LASGUN B › Special Effects › Push Force": "10",
+      "PERSONAL SHIELD E › Area of Effect › Inner Radius": "2 m",
+      "PERSONAL SHIELD E › Area of Effect › Outer Radius": "12 m",
+      "PERSONAL SHIELD E › Area of Effect › Shockwave Radius": "25 m",
+      "PERSONAL SHIELD E › Area of Effect › Damage Falloff Type": "Quick",
+      "PERSONAL SHIELD E › Damage › Damage Element": "None",
+      "PERSONAL SHIELD E › Damage › Inner Radius": "1000 Explosion",
+      "PERSONAL SHIELD E › Damage › Inner Durable": "1000 Explosion",
+      "PERSONAL SHIELD E › Damage › Outer Radius": "999 - 0",
+      "PERSONAL SHIELD E › Damage › Outer Durable": "999 - 0",
+      "PERSONAL SHIELD E › Penetration › Inner AP": "Anti-Tank II",
+      "PERSONAL SHIELD E › Penetration › Outer AP": "Anti-Tank I",
+      "PERSONAL SHIELD E › Penetration › Shockwave AP": "Anti-Tank II",
+      "PERSONAL SHIELD E › AoE Effect › Demolition Force": "40",
+      "PERSONAL SHIELD E › AoE Effect › Stagger Force": "50",
+      "PERSONAL SHIELD E › AoE Effect › Push Force": "20"
+    },
+    "source": {
+      "type": "warbond",
+      "label": "Desert Legionnaires P1",
+      "warbondId": "desert-legionnaires",
+      "page": 2,
+      "cost": {
+        "currency": "medals",
+        "amount": 35
+      },
+      "rotating": null
+    }
+  }
+}

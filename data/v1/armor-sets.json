@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-15.54686b9d",
-    "generatedAt": "2026-12-15T15:23:44Z",
+    "dataVersion": "2026-12-18.3fa1fdf9",
+    "generatedAt": "2026-12-18T13:28:00Z",
     "count": 117,
     "source": {
       "name": "The Helldivers Wiki",
@@ -1407,9 +1407,7 @@
       "wiki": {
         "title": "PS-01 Interplanetary Soldier",
         "url": "https://helldivers.wiki.gg/wiki/PS-01_Interplanetary_Soldier",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "armorId": "ps-01-interplanetary-soldier",
       "helmetId": "ps-01-interplanetary-soldier",
@@ -1423,13 +1421,11 @@
       "id": "ps-26-death-commando",
       "slug": "ps-26-death-commando",
       "name": "PS-26 Death Commando",
-      "upcoming": true,
+      "upcoming": false,
       "wiki": {
         "title": "PS-26 Death Commando",
         "url": "https://helldivers.wiki.gg/wiki/PS-26_Death_Commando",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "armorId": "ps-26-death-commando",
       "helmetId": "ps-26-death-commando",

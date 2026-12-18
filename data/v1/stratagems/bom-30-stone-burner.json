@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-15.54686b9d",
-    "generatedAt": "2026-12-15T15:23:44Z",
+    "dataVersion": "2026-12-18.3fa1fdf9",
+    "generatedAt": "2026-12-18T13:28:00Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -12,7 +12,7 @@
     "id": "bom-30-stone-burner",
     "slug": "bom-30-stone-burner",
     "name": "BOM-30 Stone Burner",
-    "upcoming": true,
+    "upcoming": false,
     "aliases": [],
     "description": "The Stone Burner is a Stratagem that deploys a massive explosive device that must be manually armed.",
     "image": {
@@ -31,17 +31,31 @@
     "permitType": "supply",
     "availability": "loadout",
     "category": null,
-    "kind": "support_weapon",
+    "kind": "utility",
     "traitIds": [
-      "hellpod",
-      "explosive"
+      "explosive",
+      "anti-tank",
+      "utility-item",
+      "remote-detonated",
+      "two-handed-carry"
     ],
-    "code": [],
-    "cooldownS": null,
-    "cooldownVariants": [],
-    "callInTimeS": null,
+    "code": [
+      "down",
+      "right",
+      "up",
+      "down",
+      "down"
+    ],
+    "cooldownS": 300,
+    "cooldownVariants": [
+      {
+        "label": "With Morale Augmentation",
+        "seconds": 285
+      }
+    ],
+    "callInTimeS": 9.75,
     "callInTimeUpgradedS": null,
-    "uses": null,
+    "uses": "unlimited",
     "unlockLevel": null,
     "shipModules": [
       {
@@ -104,7 +118,12 @@
     ],
     "statsRaw": {
       "Permit Type": "Supply",
-      "Traits": "Hellpod • Explosive",
+      "Traits": "Explosive • Anti-Tank • Utility Item • Remote Detonated • Two-Handed Carry",
+      "Base Cooldown": "300s",
+      "General › Call-in Time": "9.75 seconds",
+      "General › Uses": "Unlimited",
+      "General › Cooldown › Standard": "300 seconds",
+      "General › Cooldown › With Morale Augmentation": "285 seconds",
       "BOM-30 STONE BURNER › Attacks › BOM-30 STONE BURNER E": "Explosion",
       "BOM-30 STONE BURNER › Attacks › RadiationStingBomb": "status",
       "BOM-30 STONE BURNER E › Area of Effect › Inner Radius": "40 m",

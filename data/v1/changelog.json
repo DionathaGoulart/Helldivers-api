@@ -1,15 +1,471 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-15.54686b9d",
-    "generatedAt": "2026-12-15T15:23:44Z",
-    "count": 66,
+    "dataVersion": "2026-12-18.3fa1fdf9",
+    "generatedAt": "2026-12-18T13:28:00Z",
+    "count": 67,
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
     }
   },
   "data": [
+    {
+      "dataVersion": "2026-12-18.3fa1fdf9",
+      "date": "2026-12-18",
+      "summary": {
+        "added": 7,
+        "changed": 38,
+        "removed": 1
+      },
+      "changes": [
+        {
+          "collection": "warbonds",
+          "id": "desert-legionnaires",
+          "kind": "changed",
+          "paths": [
+            "medalsAllPages",
+            "pages[0].items[6].ref",
+            "pages[1].items[0].ref",
+            "pages[1].items[0].cost.amount"
+          ]
+        },
+        {
+          "collection": "weapons",
+          "id": "ce-96-lasgun",
+          "kind": "added"
+        },
+        {
+          "collection": "weapons",
+          "id": "cqc-63-crysknife",
+          "kind": "added"
+        },
+        {
+          "collection": "weapons",
+          "id": "gl-15-evictor",
+          "kind": "changed",
+          "paths": [
+            "description"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "amw-20-apex",
+          "kind": "changed",
+          "paths": [
+            "traitIds[2]",
+            "statsRaw.Traits"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "ax-ar-23-guard-dog",
+          "kind": "changed",
+          "paths": [
+            "traitIds",
+            "statsRaw.Traits"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "ax-arc-3-k-9",
+          "kind": "changed",
+          "paths": [
+            "traitIds",
+            "statsRaw.Traits"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "ax-flam-75-hot-dog",
+          "kind": "changed",
+          "paths": [
+            "traitIds",
+            "statsRaw.Traits"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "ax-las-5-rover",
+          "kind": "changed",
+          "paths": [
+            "traitIds",
+            "statsRaw.Traits"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "ax-tx-13-dog-breath",
+          "kind": "changed",
+          "paths": [
+            "traitIds",
+            "statsRaw.Traits"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "b-1-supply-pack",
+          "kind": "changed",
+          "paths": [
+            "traitIds",
+            "statsRaw.Traits"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "b-100-portable-hellbomb",
+          "kind": "changed",
+          "paths": [
+            "traitIds",
+            "statsRaw.Traits"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "b-md-c4-pack",
+          "kind": "changed",
+          "paths": [
+            "description",
+            "kind",
+            "traitIds",
+            "cooldownVariants",
+            "statsRaw.Traits",
+            "statsRaw[\"Weapon Category\"]",
+            "statsRaw[\"Firing Modes\"]",
+            "statsRaw[\"Standard Damage\"]",
+            "statsRaw[\"Armor Penetration\"]",
+            "statsRaw.Capacity",
+            "statsRaw[\"Spare Rounds\"]",
+            "statsRaw[\"Supply Box Refill\"]",
+            "statsRaw[\"Ammo Box Refill\"]",
+            "statsRaw[\"Reload Time\"]",
+            "statsRaw[\"General › Cooldown › With Streamlined Request Process\"]",
+            "statsRaw[\"General › Cooldown › With All Upgrades\"]"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "bom-30-stone-burner",
+          "kind": "changed",
+          "paths": [
+            "upcoming",
+            "kind",
+            "traitIds",
+            "code",
+            "cooldownS",
+            "cooldownVariants",
+            "callInTimeS",
+            "uses",
+            "statsRaw.Traits",
+            "statsRaw[\"Base Cooldown\"]",
+            "statsRaw[\"General › Call-in Time\"]",
+            "statsRaw[\"General › Uses\"]",
+            "statsRaw[\"General › Cooldown › Standard\"]",
+            "statsRaw[\"General › Cooldown › With Morale Augmentation\"]"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "cqc-9-defoliation-tool",
+          "kind": "changed",
+          "paths": [
+            "description"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "di-2-shield-piercer",
+          "kind": "changed",
+          "paths": [
+            "upcoming",
+            "image",
+            "traitIds",
+            "code",
+            "cooldownS",
+            "cooldownVariants",
+            "callInTimeS",
+            "callInTimeUpgradedS",
+            "uses",
+            "attacks",
+            "statsRaw.Traits",
+            "statsRaw[\"Standard Damage\"]",
+            "statsRaw[\"Armor Penetration\"]",
+            "statsRaw[\"Fire Rate\"]",
+            "statsRaw[\"Spare Mags\"]",
+            "statsRaw[\"DI-2 SHIELD PIERCER › Attacks › DI-2 P1\"]",
+            "statsRaw[\"DI-2 P1 › Projectile › Size\"]",
+            "statsRaw[\"DI-2 P1 › Projectile › Mass\"]",
+            "statsRaw[\"DI-2 P1 › Projectile › Initial Velocity\"]",
+            "statsRaw[\"DI-2 P1 › Projectile › Drag Coefficient\"]",
+            "statsRaw[\"DI-2 P1 › Projectile › Gravity Factor\"]",
+            "statsRaw[\"DI-2 P1 › Projectile › Lifetime\"]",
+            "statsRaw[\"DI-2 P1 › Projectile › Penetration Slowdown\"]",
+            "statsRaw[\"DI-2 P1 › Projectile › Explosion On Impact\"]",
+            "statsRaw[\"DI-2 P1 › Damage › Standard\"]",
+            "statsRaw[\"DI-2 P1 › Damage › vs. Durable\"]",
+            "statsRaw[\"DI-2 P1 › Penetration › Direct\"]",
+            "statsRaw[\"DI-2 P1 › Penetration › Slight Angle\"]",
+            "statsRaw[\"DI-2 P1 › Penetration › Large Angle\"]",
+            "statsRaw[\"DI-2 P1 › Penetration › Extreme Angle\"]",
+            "statsRaw[\"DI-2 P1 › Special Effects › Demolition Force\"]",
+            "statsRaw[\"DI-2 P1 › Special Effects › Stagger Force\"]",
+            "statsRaw[\"DI-2 P1 › Special Effects › Push Force\"]",
+            "statsRaw[\"Base Cooldown\"]",
+            "statsRaw[\"Firing Modes\"]",
+            "statsRaw[\"Spare Rounds\"]",
+            "statsRaw[\"Supply Box Refill\"]",
+            "statsRaw[\"Ammo Box Refill\"]",
+            "statsRaw[\"General › Call-in Time › Standard\"]",
+            "statsRaw[\"General › Call-in Time › Upgraded\"]",
+            "statsRaw[\"General › Uses\"]",
+            "statsRaw[\"General › Cooldown › Standard\"]",
+            "statsRaw[\"General › Cooldown › With Morale Augmentation\"]",
+            "statsRaw[\"General › Cooldown › With Streamlined Request Process\"]",
+            "statsRaw[\"General › Cooldown › With All Upgrades\"]"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "mls-4x-commando",
+          "kind": "changed",
+          "paths": [
+            "traitIds",
+            "statsRaw.Traits"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "ms-11-solo-silo",
+          "kind": "changed",
+          "paths": [
+            "description",
+            "kind",
+            "traitIds[4]",
+            "cooldownVariants",
+            "statsRaw.Traits",
+            "statsRaw[\"Weapon Category\"]",
+            "statsRaw[\"Standard Damage\"]",
+            "statsRaw[\"Armor Penetration\"]",
+            "statsRaw[\"General › Cooldown › With Streamlined Request Process\"]",
+            "statsRaw[\"General › Cooldown › With All Upgrades\"]"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "orbital-confetti",
+          "kind": "changed",
+          "paths": [
+            "image.url",
+            "image.wikiFile"
+          ]
+        },
+        {
+          "collection": "armors",
+          "id": "ps-01-interplanetary-soldier",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "armors",
+          "id": "ps-26-death-commando",
+          "kind": "changed",
+          "paths": [
+            "upcoming",
+            "description",
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "helmets",
+          "id": "ps-01-interplanetary-soldier",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "helmets",
+          "id": "ps-26-death-commando",
+          "kind": "changed",
+          "paths": [
+            "upcoming",
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "capes",
+          "id": "conquerors-mantle",
+          "kind": "changed",
+          "paths": [
+            "upcoming"
+          ]
+        },
+        {
+          "collection": "capes",
+          "id": "herald-of-death",
+          "kind": "changed",
+          "paths": [
+            "upcoming",
+            "description"
+          ]
+        },
+        {
+          "collection": "armor-sets",
+          "id": "ps-01-interplanetary-soldier",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "armor-sets",
+          "id": "ps-26-death-commando",
+          "kind": "changed",
+          "paths": [
+            "upcoming",
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "passives",
+          "id": "personal-shield",
+          "kind": "changed",
+          "paths": [
+            "description",
+            "effects[0]"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "anti-shield",
+          "kind": "added"
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "anti-tank",
+          "kind": "changed",
+          "paths": [
+            "stratagemIds"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "backpack-function",
+          "kind": "added"
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "caustic",
+          "kind": "changed",
+          "paths": [
+            "weaponIds"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "heat",
+          "kind": "changed",
+          "paths": [
+            "weaponIds"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "heavy-armor-penetrating",
+          "kind": "changed",
+          "paths": [
+            "weaponIds",
+            "stratagemIds"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "hellpod",
+          "kind": "changed",
+          "paths": [
+            "stratagemIds"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "laser-guidance",
+          "kind": "added"
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "laser-guided",
+          "kind": "removed"
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "medium-armor-penetrating",
+          "kind": "changed",
+          "paths": [
+            "weaponIds"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "melee",
+          "kind": "changed",
+          "paths": [
+            "weaponIds"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "one-handed",
+          "kind": "changed",
+          "paths": [
+            "weaponIds"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "remote-detonated",
+          "kind": "added"
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "support-weapon",
+          "kind": "changed",
+          "paths": [
+            "stratagemIds"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "two-handed-carry",
+          "kind": "added"
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "utility-item",
+          "kind": "changed",
+          "paths": [
+            "stratagemIds"
+          ]
+        },
+        {
+          "collection": "player-cards",
+          "id": "conquerors-mantle",
+          "kind": "changed",
+          "paths": [
+            "upcoming"
+          ]
+        },
+        {
+          "collection": "player-cards",
+          "id": "herald-of-death",
+          "kind": "changed",
+          "paths": [
+            "upcoming"
+          ]
+        }
+      ]
+    },
     {
       "dataVersion": "2026-12-15.54686b9d",
       "date": "2026-12-15",

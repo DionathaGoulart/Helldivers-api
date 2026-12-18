@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-15.54686b9d",
-    "generatedAt": "2026-12-15T15:23:44Z",
+    "dataVersion": "2026-12-18.3fa1fdf9",
+    "generatedAt": "2026-12-18T13:28:00Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -14,7 +14,7 @@
     "name": "MS-11 Solo Silo",
     "upcoming": false,
     "aliases": [],
-    "description": "The MS-11 Solo Silo, shortened to Solo Silo or MS-11, is an expendable Utility Item that embeds itself into the ground, extends a targeting system to be picked up, and launches the embedded missile when used.",
+    "description": "The MS-11 Solo Silo is a unique, expendable Utility Stratagem with two components: an emplacement silo containing a powerful missile, and a targeting remote featuring real-time laser guidance, allowing Helldivers to remotely launch and guide the missile to both stationary and moving targets at extreme distances, provided line of sight is maintained.",
     "image": {
       "url": "/images/v1/stratagems/ms-11-solo-silo.6e0bf856.webp",
       "width": 256,
@@ -31,13 +31,13 @@
     "permitType": "supply",
     "availability": "loadout",
     "category": null,
-    "kind": "support_weapon",
+    "kind": "utility",
     "traitIds": [
       "explosive",
       "anti-tank",
       "expendable",
       "utility-item",
-      "laser-guided"
+      "laser-guidance"
     ],
     "code": [
       "down",
@@ -51,14 +51,6 @@
       {
         "label": "With Morale Augmentation",
         "seconds": 171
-      },
-      {
-        "label": "With Streamlined Request Process",
-        "seconds": 162
-      },
-      {
-        "label": "With All Upgrades",
-        "seconds": 153.9
       }
     ],
     "callInTimeS": 7.75,
@@ -140,18 +132,13 @@
     ],
     "statsRaw": {
       "Permit Type": "Supply",
-      "Traits": "Explosive • Anti-Tank • Expendable • Utility Item • Laser Guided",
+      "Traits": "Explosive • Anti-Tank • Expendable • Utility Item • Laser Guidance",
       "Base Cooldown": "180s",
-      "Weapon Category": "Utility Item",
-      "Standard Damage": "2,500 Explosion / (Main Explosion) 1,500 Explosion / (Impact Explosion)",
-      "Armor Penetration": "Anti-Tank III / (Main Explosion) Anti-Tank V / (Impact Explosion)",
       "General › Call-in Time › Standard": "7.75 seconds",
       "General › Call-in Time › Upgraded": "4.75 seconds",
       "General › Uses": "Unlimited",
       "General › Cooldown › Standard": "180 seconds",
       "General › Cooldown › With Morale Augmentation": "171 seconds",
-      "General › Cooldown › With Streamlined Request Process": "162 seconds",
-      "General › Cooldown › With All Upgrades": "153.9 seconds",
       "SOLO SILO › Cooldown": "180 s",
       "SOLO SILO › Uses": "∞",
       "SOLO SILO › Main Health": "1500",

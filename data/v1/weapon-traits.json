@@ -1,15 +1,33 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-15.54686b9d",
-    "generatedAt": "2026-12-15T15:23:44Z",
-    "count": 30,
+    "dataVersion": "2026-12-18.3fa1fdf9",
+    "generatedAt": "2026-12-18T13:28:00Z",
+    "count": 34,
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
     }
   },
   "data": [
+    {
+      "id": "anti-shield",
+      "slug": "anti-shield",
+      "name": "Anti-Shield",
+      "upcoming": false,
+      "aliases": [],
+      "description": null,
+      "image": null,
+      "wiki": {
+        "title": "Equipment Traits",
+        "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Anti-Shield",
+        "flags": []
+      },
+      "weaponIds": [],
+      "stratagemIds": [
+        "di-2-shield-piercer"
+      ]
+    },
     {
       "id": "anti-tank",
       "slug": "anti-tank",
@@ -35,12 +53,15 @@
         "40-k-meltagun",
         "a-ac-8-autocannon-sentry",
         "a-mls-4x-rocket-sentry",
+        "amw-20-apex",
         "arc-3-arc-thrower",
         "ax-arc-3-k-9",
         "b-100-portable-hellbomb",
         "b-md-c4-pack",
+        "bom-30-stone-burner",
         "cqc-20-breaching-hammer",
         "cqc-9-defoliation-tool",
+        "di-2-shield-piercer",
         "e-at-12-anti-tank-emplacement",
         "eagle-110mm-rocket-pods",
         "eagle-500kg-bomb",
@@ -138,6 +159,30 @@
       ]
     },
     {
+      "id": "backpack-function",
+      "slug": "backpack-function",
+      "name": "Backpack Function",
+      "upcoming": false,
+      "aliases": [],
+      "description": null,
+      "image": null,
+      "wiki": {
+        "title": "Equipment Traits",
+        "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Backpack_Function",
+        "flags": []
+      },
+      "weaponIds": [],
+      "stratagemIds": [
+        "ax-ar-23-guard-dog",
+        "ax-arc-3-k-9",
+        "ax-flam-75-hot-dog",
+        "ax-las-5-rover",
+        "ax-tx-13-dog-breath",
+        "b-1-supply-pack",
+        "b-100-portable-hellbomb"
+      ]
+    },
+    {
       "id": "beam",
       "slug": "beam",
       "name": "Beam",
@@ -176,6 +221,7 @@
         "flags": []
       },
       "weaponIds": [
+        "cqc-63-crysknife",
         "g-4-gas",
         "p-35-re-educator"
       ],
@@ -387,6 +433,7 @@
         "flags": []
       },
       "weaponIds": [
+        "ce-96-lasgun",
         "las-12-sai",
         "las-13-trident",
         "las-16-sickle",
@@ -416,6 +463,7 @@
         "flags": []
       },
       "weaponIds": [
+        "ce-96-lasgun",
         "g-12-high-explosive",
         "g-16-impact",
         "g-50-seeker",
@@ -430,7 +478,6 @@
       "stratagemIds": [
         "a-las-98-laser-sentry",
         "ac-8-autocannon",
-        "amw-20-apex",
         "apw-1-anti-materiel-rifle",
         "e-mg-101-hmg-emplacement",
         "exo-55-breakthrough-exosuit",
@@ -478,7 +525,6 @@
         "b-1-supply-pack",
         "b-100-portable-hellbomb",
         "b-flam-80-cremator",
-        "bom-30-stone-burner",
         "dark-fluid-vessel",
         "e-at-12-anti-tank-emplacement",
         "e-gl-21-grenadier-battlement",
@@ -539,20 +585,21 @@
       ]
     },
     {
-      "id": "laser-guided",
-      "slug": "laser-guided",
-      "name": "Laser Guided",
+      "id": "laser-guidance",
+      "slug": "laser-guidance",
+      "name": "Laser Guidance",
       "upcoming": false,
       "aliases": [],
       "description": null,
       "image": null,
       "wiki": {
         "title": "Equipment Traits",
-        "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Laser_Guided",
+        "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Laser_Guidance",
         "flags": []
       },
       "weaponIds": [],
       "stratagemIds": [
+        "mls-4x-commando",
         "ms-11-solo-silo"
       ]
     },
@@ -639,6 +686,7 @@
         "cqc-30-stun-baton",
         "cqc-42-machete",
         "cqc-5-combat-hatchet",
+        "cqc-63-crysknife",
         "dbs-2-double-freedom",
         "g-6-frag",
         "gl-15-evictor",
@@ -703,6 +751,7 @@
         "cqc-30-stun-baton",
         "cqc-42-machete",
         "cqc-5-combat-hatchet",
+        "cqc-63-crysknife",
         "cqc-72-entrenchment-tool",
         "cqc-73-entrenchment-tool"
       ],
@@ -732,6 +781,7 @@
         "cqc-30-stun-baton",
         "cqc-42-machete",
         "cqc-5-combat-hatchet",
+        "cqc-63-crysknife",
         "cqc-72-entrenchment-tool",
         "cqc-73-entrenchment-tool",
         "gp-20-ultimatum",
@@ -795,6 +845,25 @@
         "orbital-railcannon-strike",
         "orbital-smoke-strike",
         "orbital-walking-barrage"
+      ]
+    },
+    {
+      "id": "remote-detonated",
+      "slug": "remote-detonated",
+      "name": "Remote Detonated",
+      "upcoming": false,
+      "aliases": [],
+      "description": null,
+      "image": null,
+      "wiki": {
+        "title": "Equipment Traits",
+        "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Remote_Detonated",
+        "flags": []
+      },
+      "weaponIds": [],
+      "stratagemIds": [
+        "b-md-c4-pack",
+        "bom-30-stone-burner"
       ]
     },
     {
@@ -975,7 +1044,6 @@
         "apw-1-anti-materiel-rifle",
         "arc-3-arc-thrower",
         "b-flam-80-cremator",
-        "b-md-c4-pack",
         "cqc-1-one-true-flag",
         "cqc-20-breaching-hammer",
         "cqc-9-defoliation-tool",
@@ -1028,6 +1096,24 @@
       "stratagemIds": []
     },
     {
+      "id": "two-handed-carry",
+      "slug": "two-handed-carry",
+      "name": "Two-Handed Carry",
+      "upcoming": false,
+      "aliases": [],
+      "description": null,
+      "image": null,
+      "wiki": {
+        "title": "Equipment Traits",
+        "url": "https://helldivers.wiki.gg/wiki/Equipment_Traits#Two-Handed_Carry",
+        "flags": []
+      },
+      "weaponIds": [],
+      "stratagemIds": [
+        "bom-30-stone-burner"
+      ]
+    },
+    {
       "id": "utility-item",
       "slug": "utility-item",
       "name": "Utility Item",
@@ -1042,6 +1128,8 @@
       },
       "weaponIds": [],
       "stratagemIds": [
+        "b-md-c4-pack",
+        "bom-30-stone-burner",
         "ms-11-solo-silo"
       ]
     },

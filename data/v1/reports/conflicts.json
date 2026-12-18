@@ -302,6 +302,77 @@
     {
       "collection": "warbonds",
       "id": "desert-legionnaires",
+      "field": "medalsAllItems",
+      "rule": 1,
+      "chosen": 742,
+      "candidates": [
+        {
+          "page": "https://helldivers.wiki.gg/wiki/Desert_Legionnaires_Legendary_Warbond",
+          "location": "infobox › All Items Unlocked",
+          "value": 742
+        },
+        {
+          "page": "https://helldivers.wiki.gg/wiki/Desert_Legionnaires_Legendary_Warbond",
+          "location": "page tables › sum",
+          "value": 727
+        }
+      ]
+    },
+    {
+      "collection": "warbonds",
+      "id": "desert-legionnaires",
+      "field": "pages[1].items[0]",
+      "rule": 12,
+      "chosen": 2,
+      "candidates": [
+        {
+          "page": "https://helldivers.wiki.gg/wiki/Desert_Legionnaires_Legendary_Warbond",
+          "location": "Page 2 › CE-96 Lasgun",
+          "value": 2
+        },
+        {
+          "page": "https://helldivers.wiki.gg/wiki/CE-96_Lasgun",
+          "location": "weapons/ce-96-lasgun › source",
+          "value": 1
+        },
+        {
+          "page": "https://helldivers.wiki.gg/wiki/Desert_Legionnaires_Legendary_Warbond",
+          "location": "Page 2 › icon grid",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "collection": "warbonds",
+      "id": "desert-legionnaires",
+      "field": "pages[1].items[0].cost",
+      "rule": 1,
+      "chosen": {
+        "currency": "medals",
+        "amount": 35
+      },
+      "candidates": [
+        {
+          "page": "https://helldivers.wiki.gg/wiki/Desert_Legionnaires_Legendary_Warbond",
+          "location": "Page 2 › CE-96 Lasgun",
+          "value": {
+            "currency": "medals",
+            "amount": 50
+          }
+        },
+        {
+          "page": "https://helldivers.wiki.gg/wiki/CE-96_Lasgun",
+          "location": "weapons/ce-96-lasgun › source",
+          "value": {
+            "currency": "medals",
+            "amount": 35
+          }
+        }
+      ]
+    },
+    {
+      "collection": "warbonds",
+      "id": "desert-legionnaires",
       "field": "pages[2].items[0].cost",
       "rule": 1,
       "chosen": {
