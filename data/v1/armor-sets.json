@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-18.3fa1fdf9",
-    "generatedAt": "2026-12-18T13:28:00Z",
+    "dataVersion": "2026-12-19.56384592",
+    "generatedAt": "2026-12-19T23:51:23Z",
     "count": 117,
     "source": {
       "name": "The Helldivers Wiki",
@@ -1403,7 +1403,7 @@
       "id": "ps-01-interplanetary-soldier",
       "slug": "ps-01-interplanetary-soldier",
       "name": "PS-01 Interplanetary Soldier",
-      "upcoming": true,
+      "upcoming": false,
       "wiki": {
         "title": "PS-01 Interplanetary Soldier",
         "url": "https://helldivers.wiki.gg/wiki/PS-01_Interplanetary_Soldier",

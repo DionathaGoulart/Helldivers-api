@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-18.3fa1fdf9",
-    "generatedAt": "2026-12-18T13:28:00Z",
+    "dataVersion": "2026-12-19.56384592",
+    "generatedAt": "2026-12-19T23:51:23Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -14,7 +14,7 @@
     "name": "Conqueror's Mantle",
     "upcoming": false,
     "aliases": [],
-    "description": "Conqueror's Mantle is a cape and a player card in Helldivers 2.",
+    "description": "Those who carry this symbol of power are united by a singular purpose: to bring peace to a thousand worlds, by whatever means necessary.",
     "image": {
       "url": "/images/v1/capes/conquerors-mantle.4b4ea454.webp",
       "width": 512,
@@ -32,7 +32,7 @@
     "playerCardId": "conquerors-mantle",
     "source": {
       "type": "warbond",
-      "label": "Desert Legionnaires",
+      "label": "Desert Legionnaires P2",
       "warbondId": "desert-legionnaires",
       "page": 2,
       "cost": {

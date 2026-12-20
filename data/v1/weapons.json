@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-18.3fa1fdf9",
-    "generatedAt": "2026-12-18T13:28:00Z",
+    "dataVersion": "2026-12-19.56384592",
+    "generatedAt": "2026-12-19T23:51:23Z",
     "count": 113,
     "source": {
       "name": "The Helldivers Wiki",
@@ -2503,7 +2503,7 @@
       "name": "CE-96 Lasgun",
       "upcoming": false,
       "aliases": [],
-      "description": "The CE-96 Lasgun is a primary Energy-Based weapon in Helldivers 2. It can be acquired in the Desert Legionnaires Legendary Warbond",
+      "description": "The CE-96 Lasgun is a primary Energy-Based weapon that rapidly fires Heavy armor penetrating beams.",
       "image": {
         "url": "/images/v1/weapons/ce-96-lasgun.731a375b.webp",
         "width": 512,
@@ -2661,7 +2661,7 @@
       },
       "source": {
         "type": "warbond",
-        "label": "Desert Legionnaires P1",
+        "label": "Desert Legionnaires P2",
         "warbondId": "desert-legionnaires",
         "page": 2,
         "cost": {
@@ -3176,9 +3176,7 @@
       "wiki": {
         "title": "CQC-63 Crysknife",
         "url": "https://helldivers.wiki.gg/wiki/CQC-63_Crysknife",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "category": "secondary",
       "subcategory": "melee",
@@ -3248,7 +3246,7 @@
       },
       "source": {
         "type": "warbond",
-        "label": "Desert Legionnaires",
+        "label": "Desert Legionnaires P1",
         "warbondId": "desert-legionnaires",
         "page": 1,
         "cost": {

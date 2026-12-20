@@ -321,30 +321,6 @@
     {
       "collection": "warbonds",
       "id": "desert-legionnaires",
-      "field": "pages[1].items[0]",
-      "rule": 12,
-      "chosen": 2,
-      "candidates": [
-        {
-          "page": "https://helldivers.wiki.gg/wiki/Desert_Legionnaires_Legendary_Warbond",
-          "location": "Page 2 › CE-96 Lasgun",
-          "value": 2
-        },
-        {
-          "page": "https://helldivers.wiki.gg/wiki/CE-96_Lasgun",
-          "location": "weapons/ce-96-lasgun › source",
-          "value": 1
-        },
-        {
-          "page": "https://helldivers.wiki.gg/wiki/Desert_Legionnaires_Legendary_Warbond",
-          "location": "Page 2 › icon grid",
-          "value": 2
-        }
-      ]
-    },
-    {
-      "collection": "warbonds",
-      "id": "desert-legionnaires",
       "field": "pages[1].items[0].cost",
       "rule": 1,
       "chosen": {

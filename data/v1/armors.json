@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-18.3fa1fdf9",
-    "generatedAt": "2026-12-18T13:28:00Z",
+    "dataVersion": "2026-12-19.56384592",
+    "generatedAt": "2026-12-19T23:51:23Z",
     "count": 117,
     "source": {
       "name": "The Helldivers Wiki",
@@ -3072,9 +3072,9 @@
       "id": "ps-01-interplanetary-soldier",
       "slug": "ps-01-interplanetary-soldier",
       "name": "PS-01 Interplanetary Soldier",
-      "upcoming": true,
+      "upcoming": false,
       "aliases": [],
-      "description": "PS-01 Interplanetary Soldier is a set of Medium Armor in Helldivers 2.",
+      "description": "Designed for interplanetary conquest, this armor withstands the harsh conditions of distant worlds. How to properly wear the footstraps remains a source of ongoing controversy.",
       "image": {
         "url": "/images/v1/armors/ps-01-interplanetary-soldier.27c798d7.webp",
         "width": 512,
@@ -3096,7 +3096,7 @@
       ],
       "source": {
         "type": "warbond",
-        "label": "Desert Legionnaires",
+        "label": "Desert Legionnaires P2",
         "warbondId": "desert-legionnaires",
         "page": 2,
         "cost": {
@@ -3134,7 +3134,7 @@
       ],
       "source": {
         "type": "warbond",
-        "label": "Desert Legionnaires",
+        "label": "Desert Legionnaires P1",
         "warbondId": "desert-legionnaires",
         "page": 1,
         "cost": {
