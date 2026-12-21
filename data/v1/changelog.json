@@ -1,15 +1,189 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-19.56384592",
-    "generatedAt": "2026-12-19T23:51:23Z",
-    "count": 68,
+    "dataVersion": "2026-12-21.feed4aed",
+    "generatedAt": "2026-12-21T18:54:25Z",
+    "count": 69,
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
     }
   },
   "data": [
+    {
+      "dataVersion": "2026-12-21.feed4aed",
+      "date": "2026-12-21",
+      "summary": {
+        "added": 1,
+        "changed": 16,
+        "removed": 0
+      },
+      "changes": [
+        {
+          "collection": "weapons",
+          "id": "be-3-hive",
+          "kind": "changed",
+          "paths": [
+            "traitIds",
+            "throwable.fuseTimeS",
+            "throwable.cookable",
+            "statsRaw.Damage",
+            "statsRaw.Penetration",
+            "statsRaw[\"Outer Radius\"]",
+            "statsRaw.Cookable",
+            "statsRaw[\"Fuse Time\"]",
+            "statsRaw.Capacity",
+            "statsRaw[\"Trait(s)\"]"
+          ]
+        },
+        {
+          "collection": "weapons",
+          "id": "g-123-thermite",
+          "kind": "changed",
+          "paths": [
+            "statsRaw.Damage"
+          ]
+        },
+        {
+          "collection": "weapons",
+          "id": "sg-20-halt",
+          "kind": "changed",
+          "paths": [
+            "statsRaw[\"Standard Damage\"]",
+            "statsRaw[\"Armor Penetration\"]",
+            "statsRaw.DPS"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "bom-30-stone-burner",
+          "kind": "changed",
+          "paths": [
+            "wiki.flags"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "eagle-110mm-rocket-pods",
+          "kind": "changed",
+          "paths": [
+            "description"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "eagle-500kg-bomb",
+          "kind": "changed",
+          "paths": [
+            "description",
+            "statsRaw[\"Permit Type\"]"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "eagle-airstrike",
+          "kind": "changed",
+          "paths": [
+            "description",
+            "cooldownVariants[0].seconds",
+            "cooldownVariants[1].seconds",
+            "cooldownVariants[2].seconds",
+            "statsRaw[\"General › Cooldown › With Morale Augmentation\"]",
+            "statsRaw[\"General › Cooldown › With Liquid-Ventilated Cockpit\"]",
+            "statsRaw[\"General › Cooldown › With All Upgrades\"]"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "eagle-cluster-bomb",
+          "kind": "changed",
+          "paths": [
+            "description"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "eagle-gas-airstrike",
+          "kind": "changed",
+          "paths": [
+            "description",
+            "cooldownVariants[0].seconds",
+            "cooldownVariants[1].seconds",
+            "cooldownVariants[2].seconds",
+            "statsRaw[\"General › Cooldown › With Morale Augmentation\"]",
+            "statsRaw[\"General › Cooldown › With Liquid-Ventilated Cockpit\"]",
+            "statsRaw[\"General › Cooldown › With All Upgrades\"]"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "eagle-napalm-airstrike",
+          "kind": "changed",
+          "paths": [
+            "description",
+            "traitIds[1]",
+            "traitIds[2]",
+            "statsRaw.Traits"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "eagle-rearm",
+          "kind": "changed",
+          "paths": [
+            "description",
+            "statsRaw[\"Base Cooldown\"]"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "eagle-smoke-strike",
+          "kind": "changed",
+          "paths": [
+            "description"
+          ]
+        },
+        {
+          "collection": "stratagems",
+          "id": "eagle-strafing-run",
+          "kind": "changed",
+          "paths": [
+            "description",
+            "traitIds[1]",
+            "statsRaw.Traits"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "anti-tank",
+          "kind": "changed",
+          "paths": [
+            "stratagemIds"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "explosive",
+          "kind": "changed",
+          "paths": [
+            "weaponIds"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "heavy-armor-penetrating",
+          "kind": "changed",
+          "paths": [
+            "stratagemIds"
+          ]
+        },
+        {
+          "collection": "weapon-traits",
+          "id": "heavy-armor-pentrating",
+          "kind": "added"
+        }
+      ]
+    },
     {
       "dataVersion": "2026-12-19.56384592",
       "date": "2026-12-19",

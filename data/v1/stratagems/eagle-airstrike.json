@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-19.56384592",
-    "generatedAt": "2026-12-19T23:51:23Z",
+    "dataVersion": "2026-12-21.feed4aed",
+    "generatedAt": "2026-12-21T18:54:25Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -14,7 +14,7 @@
     "name": "Eagle Airstrike",
     "upcoming": false,
     "aliases": [],
-    "description": "The Eagle Airstrike is an offensive stratagem that unleashes a powerful bombardment of six bombs in a straight line.",
+    "description": "The Eagle Airstrike is an Offensive Stratagem that deploys an Eagle to release a powerful bombardment of six bombs in a straight line.",
     "image": {
       "url": "/images/v1/stratagems/eagle-airstrike.198907ba.webp",
       "width": 256,
@@ -47,15 +47,15 @@
     "cooldownVariants": [
       {
         "label": "With Morale Augmentation",
-        "seconds": 8
+        "seconds": 14.25
       },
       {
         "label": "With Liquid-Ventilated Cockpit",
-        "seconds": 7
+        "seconds": 7.5
       },
       {
         "label": "With All Upgrades",
-        "seconds": 7
+        "seconds": 6.75
       }
     ],
     "callInTimeS": 4.1,
@@ -165,9 +165,9 @@
       "General › Uses › Standard": "2",
       "General › Uses › Upgraded": "3",
       "General › Cooldown › Standard": "15 seconds",
-      "General › Cooldown › With Morale Augmentation": "8 seconds",
-      "General › Cooldown › With Liquid-Ventilated Cockpit": "7 seconds",
-      "General › Cooldown › With All Upgrades": "7 seconds",
+      "General › Cooldown › With Morale Augmentation": "14.25 seconds",
+      "General › Cooldown › With Liquid-Ventilated Cockpit": "7.5 seconds",
+      "General › Cooldown › With All Upgrades": "6.75 seconds",
       "EAGLE AIRSTRIKE › Cooldown": "15 s",
       "EAGLE AIRSTRIKE › Uses": "2",
       "EAGLE AIRSTRIKE › Main Health": "100",

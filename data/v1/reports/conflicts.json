@@ -140,6 +140,25 @@
     },
     {
       "collection": "stratagems",
+      "id": "eagle-rearm",
+      "field": "cooldownS",
+      "rule": 2,
+      "chosen": 0,
+      "candidates": [
+        {
+          "page": "https://helldivers.wiki.gg/wiki/Eagle_Rearm",
+          "location": "infobox › Base Cooldown",
+          "value": 150
+        },
+        {
+          "page": "https://helldivers.wiki.gg/wiki/Eagle_Rearm",
+          "location": "General › Cooldown › Standard",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "collection": "stratagems",
       "id": "exo-45-patriot-exosuit",
       "field": "cooldownS",
       "rule": 2,

@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-19.56384592",
-    "generatedAt": "2026-12-19T23:51:23Z",
+    "dataVersion": "2026-12-21.feed4aed",
+    "generatedAt": "2026-12-21T18:54:25Z",
     "count": 121,
     "source": {
       "name": "The Helldivers Wiki",
@@ -5349,9 +5349,7 @@
       "wiki": {
         "title": "BOM-30 Stone Burner",
         "url": "https://helldivers.wiki.gg/wiki/BOM-30_Stone_Burner",
-        "flags": [
-          "broken_file_links"
-        ]
+        "flags": []
       },
       "permitType": "supply",
       "availability": "loadout",
@@ -6939,7 +6937,7 @@
       "name": "Eagle 110mm Rocket Pods",
       "upcoming": false,
       "aliases": [],
-      "description": "The Eagle 110mm Rocket Pods is an offensive stratagem that sends out 3 volleys of 2 rockets into the largest target near the beacon.",
+      "description": "The Eagle 110mm Rocket Pods is an Offensive Stratagem that deploys an Eagle to send out 3 volleys of 2 rockets into the largest target near the beacon.",
       "image": {
         "url": "/images/v1/stratagems/eagle-110mm-rocket-pods.f12bdca1.webp",
         "width": 256,
@@ -7139,7 +7137,7 @@
       "name": "Eagle 500kg Bomb",
       "upcoming": false,
       "aliases": [],
-      "description": "The Eagle 500kg Bomb, also known as the 500kg, is an offensive stratagem which drops an anti-tank bomb that embeds itself in the ground before exploding.",
+      "description": "The Eagle 500kg Bomb is an Offensive Stratagem that deploys an Eagle to drop an anti-tank bomb that embeds itself in the ground before exploding.",
       "image": {
         "url": "/images/v1/stratagems/eagle-500kg-bomb.e8fab6dc.webp",
         "width": 256,
@@ -7301,7 +7299,7 @@
         }
       ],
       "statsRaw": {
-        "Permit Type": "Offense",
+        "Permit Type": "Offensive",
         "Traits": "Explosive • Eagle • Anti-Tank",
         "Base Cooldown": "15s",
         "Unlock Level": "15",
@@ -7388,7 +7386,7 @@
       "name": "Eagle Airstrike",
       "upcoming": false,
       "aliases": [],
-      "description": "The Eagle Airstrike is an offensive stratagem that unleashes a powerful bombardment of six bombs in a straight line.",
+      "description": "The Eagle Airstrike is an Offensive Stratagem that deploys an Eagle to release a powerful bombardment of six bombs in a straight line.",
       "image": {
         "url": "/images/v1/stratagems/eagle-airstrike.198907ba.webp",
         "width": 256,
@@ -7421,15 +7419,15 @@
       "cooldownVariants": [
         {
           "label": "With Morale Augmentation",
-          "seconds": 8
+          "seconds": 14.25
         },
         {
           "label": "With Liquid-Ventilated Cockpit",
-          "seconds": 7
+          "seconds": 7.5
         },
         {
           "label": "With All Upgrades",
-          "seconds": 7
+          "seconds": 6.75
         }
       ],
       "callInTimeS": 4.1,
@@ -7539,9 +7537,9 @@
         "General › Uses › Standard": "2",
         "General › Uses › Upgraded": "3",
         "General › Cooldown › Standard": "15 seconds",
-        "General › Cooldown › With Morale Augmentation": "8 seconds",
-        "General › Cooldown › With Liquid-Ventilated Cockpit": "7 seconds",
-        "General › Cooldown › With All Upgrades": "7 seconds",
+        "General › Cooldown › With Morale Augmentation": "14.25 seconds",
+        "General › Cooldown › With Liquid-Ventilated Cockpit": "7.5 seconds",
+        "General › Cooldown › With All Upgrades": "6.75 seconds",
         "EAGLE AIRSTRIKE › Cooldown": "15 s",
         "EAGLE AIRSTRIKE › Uses": "2",
         "EAGLE AIRSTRIKE › Main Health": "100",
@@ -7598,7 +7596,7 @@
       "name": "Eagle Cluster Bomb",
       "upcoming": false,
       "aliases": [],
-      "description": "The Eagle Cluster Bomb is an offensive stratagem that calls in a carpet bomb on the area.",
+      "description": "The Eagle Cluster Bomb is an Offensive Stratagem that deploys an Eagle to carpet bomb the targeted area.",
       "image": {
         "url": "/images/v1/stratagems/eagle-cluster-bomb.8b9cf426.webp",
         "width": 256,
@@ -8016,7 +8014,7 @@
       "name": "Eagle Gas Airstrike",
       "upcoming": false,
       "aliases": [],
-      "description": "The Eagle Gas Airstrike is an offensive stratagem that releases an gas payload that damages enemies and applies a confusion effect over a large area.",
+      "description": "The Eagle Gas Airstrike is an Offensive Stratagem that deploys an Eagle to release a gas payload over a large area.",
       "image": {
         "url": "/images/v1/stratagems/eagle-gas-airstrike.62eb8bf5.webp",
         "width": 256,
@@ -8049,15 +8047,15 @@
       "cooldownVariants": [
         {
           "label": "With Morale Augmentation",
-          "seconds": 8
+          "seconds": 14.25
         },
         {
           "label": "With Liquid-Ventilated Cockpit",
-          "seconds": 7
+          "seconds": 7.5
         },
         {
           "label": "With All Upgrades",
-          "seconds": 7
+          "seconds": 6.75
         }
       ],
       "callInTimeS": 4.1,
@@ -8211,9 +8209,9 @@
         "General › Uses › Standard": "2",
         "General › Uses › Upgraded": "3",
         "General › Cooldown › Standard": "15 seconds",
-        "General › Cooldown › With Morale Augmentation": "8 seconds",
-        "General › Cooldown › With Liquid-Ventilated Cockpit": "7 seconds",
-        "General › Cooldown › With All Upgrades": "7 seconds",
+        "General › Cooldown › With Morale Augmentation": "14.25 seconds",
+        "General › Cooldown › With Liquid-Ventilated Cockpit": "7.5 seconds",
+        "General › Cooldown › With All Upgrades": "6.75 seconds",
         "Eagle Gas Airstrike › Cooldown": "15 s",
         "Eagle Gas Airstrike › Uses": "2",
         "Eagle Gas Airstrike › Main Health": "100",
@@ -8287,7 +8285,7 @@
       "name": "Eagle Napalm Airstrike",
       "upcoming": false,
       "aliases": [],
-      "description": "The Eagle Napalm Airstrike is an offensive stratagem that releases an incendiary payload to ignite a fire on the targeted area temporarily.",
+      "description": "The Eagle Napalm Airstrike is an Offensive Stratagem that deploys an Eagle to release an incendiary payload that ignites the targeted area.",
       "image": {
         "url": "/images/v1/stratagems/eagle-napalm-airstrike.657ccea2.webp",
         "width": 256,
@@ -8307,8 +8305,8 @@
       "kind": "eagle",
       "traitIds": [
         "explosive",
-        "eagle",
-        "incendiary"
+        "incendiary",
+        "eagle"
       ],
       "code": [
         "up",
@@ -8477,7 +8475,7 @@
       ],
       "statsRaw": {
         "Permit Type": "Offensive",
-        "Traits": "Explosive • Eagle • Incendiary",
+        "Traits": "Explosive • Incendiary • Eagle",
         "Base Cooldown": "15s",
         "Unlock Level": "5",
         "General › Call-in Time": "4.1 seconds",
@@ -8574,7 +8572,7 @@
       "name": "Eagle Rearm",
       "upcoming": false,
       "aliases": [],
-      "description": "The Eagle Rearm Stratagem is used to send the Eagle back to the Super Destroyer to replenish its munitions. It is only available when the helldiver doesn't have their maximum capacity of eagle stratagems loaded in Eagle 1.",
+      "description": "The Eagle Rearm Stratagem is used to send the Eagle back to the Super Destroyer to replenish its munitions. It is only available when the Helldiver doesn't have their maximum capacity of eagle stratagems loaded in Eagle 1.",
       "image": {
         "url": "/images/v1/stratagems/eagle-rearm.bcc019bc.webp",
         "width": 256,
@@ -8614,7 +8612,7 @@
       "backpack": null,
       "attacks": [],
       "statsRaw": {
-        "Base Cooldown": "0s",
+        "Base Cooldown": "150s",
         "General › Call-in Time": "0 seconds",
         "General › Rearm Time › Standard": "150 seconds",
         "General › Rearm Time › With Pit Crew Hazard Pay": "120 seconds",
@@ -8638,7 +8636,7 @@
       "name": "Eagle Smoke Strike",
       "upcoming": false,
       "aliases": [],
-      "description": "The Eagle Smoke Strike is an offensive stratagem that drops several smoke bombs to create a large smokescreen to provide concealment.",
+      "description": "The Eagle Smoke Strike is an Offensive Stratagem that deploys an Eagle to create a large smokescreen that provides concealment.",
       "image": {
         "url": "/images/v1/stratagems/eagle-smoke-strike.d380471c.webp",
         "width": 256,
@@ -8837,7 +8835,7 @@
       "name": "Eagle Strafing Run",
       "upcoming": false,
       "aliases": [],
-      "description": "The Eagle Strafing Run is an offensive stratagem that calls the Eagle in to fire a barrage of anti-tank, high-explosive shells, parallel to the player.",
+      "description": "The Eagle Strafing Run is an Offensive Stratagem that deploys an Eagle to fire a barrage of high-explosive, anti-tank autocannon shells.",
       "image": {
         "url": "/images/v1/stratagems/eagle-strafing-run.94ea6dce.webp",
         "width": 256,
@@ -8857,7 +8855,7 @@
       "kind": "eagle",
       "traitIds": [
         "eagle",
-        "anti-tank"
+        "heavy-armor-penetrating"
       ],
       "code": [
         "up",
@@ -8971,7 +8969,7 @@
       ],
       "statsRaw": {
         "Permit Type": "Offensive",
-        "Traits": "Eagle • Anti-Tank",
+        "Traits": "Eagle • Heavy Armor Penetrating",
         "Base Cooldown": "15s",
         "Unlock Level": "1",
         "General › Call-in Time": "2.4 seconds",

@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-19.56384592",
-    "generatedAt": "2026-12-19T23:51:23Z",
+    "dataVersion": "2026-12-21.feed4aed",
+    "generatedAt": "2026-12-21T18:54:25Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -14,7 +14,7 @@
     "name": "Eagle Smoke Strike",
     "upcoming": false,
     "aliases": [],
-    "description": "The Eagle Smoke Strike is an offensive stratagem that drops several smoke bombs to create a large smokescreen to provide concealment.",
+    "description": "The Eagle Smoke Strike is an Offensive Stratagem that deploys an Eagle to create a large smokescreen that provides concealment.",
     "image": {
       "url": "/images/v1/stratagems/eagle-smoke-strike.d380471c.webp",
       "width": 256,

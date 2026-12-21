@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-19.56384592",
-    "generatedAt": "2026-12-19T23:51:23Z",
+    "dataVersion": "2026-12-21.feed4aed",
+    "generatedAt": "2026-12-21T18:54:25Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -31,14 +31,17 @@
     },
     "category": "throwable",
     "subcategory": "special",
-    "traitIds": [],
+    "traitIds": [
+      "heavy-armor-pentrating",
+      "explosive"
+    ],
     "firearm": null,
     "throwable": {
       "capacity": 4,
       "startingCount": 4,
       "fromSupply": 2,
-      "fuseTimeS": null,
-      "cookable": null
+      "fuseTimeS": 2,
+      "cookable": true
     },
     "melee": null,
     "attacks": [
@@ -125,6 +128,13 @@
       }
     ],
     "statsRaw": {
+      "Damage": "150 Ballistic (Missiles / 400 Explosion x6)",
+      "Penetration": "Heavy (Missile) / Medium (Explosion)",
+      "Outer Radius": "5m",
+      "Cookable": "Yes",
+      "Fuse Time": "2.0s",
+      "Capacity": "4",
+      "Trait(s)": "Heavy Armor Pentrating • Explosive",
       "BE-3 HIVE › Throwables from Supply": "2",
       "BE-3 HIVE › Max Rounds": "4",
       "BE-3 HIVE › Starting Rounds": "4",

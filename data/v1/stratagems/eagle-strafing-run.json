@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-19.56384592",
-    "generatedAt": "2026-12-19T23:51:23Z",
+    "dataVersion": "2026-12-21.feed4aed",
+    "generatedAt": "2026-12-21T18:54:25Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -14,7 +14,7 @@
     "name": "Eagle Strafing Run",
     "upcoming": false,
     "aliases": [],
-    "description": "The Eagle Strafing Run is an offensive stratagem that calls the Eagle in to fire a barrage of anti-tank, high-explosive shells, parallel to the player.",
+    "description": "The Eagle Strafing Run is an Offensive Stratagem that deploys an Eagle to fire a barrage of high-explosive, anti-tank autocannon shells.",
     "image": {
       "url": "/images/v1/stratagems/eagle-strafing-run.94ea6dce.webp",
       "width": 256,
@@ -34,7 +34,7 @@
     "kind": "eagle",
     "traitIds": [
       "eagle",
-      "anti-tank"
+      "heavy-armor-penetrating"
     ],
     "code": [
       "up",
@@ -148,7 +148,7 @@
     ],
     "statsRaw": {
       "Permit Type": "Offensive",
-      "Traits": "Eagle • Anti-Tank",
+      "Traits": "Eagle • Heavy Armor Penetrating",
       "Base Cooldown": "15s",
       "Unlock Level": "1",
       "General › Call-in Time": "2.4 seconds",

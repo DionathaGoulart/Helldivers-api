@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-19.56384592",
-    "generatedAt": "2026-12-19T23:51:23Z",
+    "dataVersion": "2026-12-21.feed4aed",
+    "generatedAt": "2026-12-21T18:54:25Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -14,7 +14,7 @@
     "name": "Eagle Napalm Airstrike",
     "upcoming": false,
     "aliases": [],
-    "description": "The Eagle Napalm Airstrike is an offensive stratagem that releases an incendiary payload to ignite a fire on the targeted area temporarily.",
+    "description": "The Eagle Napalm Airstrike is an Offensive Stratagem that deploys an Eagle to release an incendiary payload that ignites the targeted area.",
     "image": {
       "url": "/images/v1/stratagems/eagle-napalm-airstrike.657ccea2.webp",
       "width": 256,
@@ -34,8 +34,8 @@
     "kind": "eagle",
     "traitIds": [
       "explosive",
-      "eagle",
-      "incendiary"
+      "incendiary",
+      "eagle"
     ],
     "code": [
       "up",
@@ -204,7 +204,7 @@
     ],
     "statsRaw": {
       "Permit Type": "Offensive",
-      "Traits": "Explosive • Eagle • Incendiary",
+      "Traits": "Explosive • Incendiary • Eagle",
       "Base Cooldown": "15s",
       "Unlock Level": "5",
       "General › Call-in Time": "4.1 seconds",

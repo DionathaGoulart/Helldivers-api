@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-19.56384592",
-    "generatedAt": "2026-12-19T23:51:23Z",
+    "dataVersion": "2026-12-21.feed4aed",
+    "generatedAt": "2026-12-21T18:54:25Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -14,7 +14,7 @@
     "name": "Eagle Rearm",
     "upcoming": false,
     "aliases": [],
-    "description": "The Eagle Rearm Stratagem is used to send the Eagle back to the Super Destroyer to replenish its munitions. It is only available when the helldiver doesn't have their maximum capacity of eagle stratagems loaded in Eagle 1.",
+    "description": "The Eagle Rearm Stratagem is used to send the Eagle back to the Super Destroyer to replenish its munitions. It is only available when the Helldiver doesn't have their maximum capacity of eagle stratagems loaded in Eagle 1.",
     "image": {
       "url": "/images/v1/stratagems/eagle-rearm.bcc019bc.webp",
       "width": 256,
@@ -54,7 +54,7 @@
     "backpack": null,
     "attacks": [],
     "statsRaw": {
-      "Base Cooldown": "0s",
+      "Base Cooldown": "150s",
       "General › Call-in Time": "0 seconds",
       "General › Rearm Time › Standard": "150 seconds",
       "General › Rearm Time › With Pit Crew Hazard Pay": "120 seconds",
