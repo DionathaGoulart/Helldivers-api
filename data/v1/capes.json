@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-21.feed4aed",
-    "generatedAt": "2026-12-21T18:54:25Z",
+    "dataVersion": "2026-12-22.cce9772b",
+    "generatedAt": "2026-12-22T02:39:48Z",
     "count": 99,
     "source": {
       "name": "The Helldivers Wiki",
@@ -1448,7 +1448,7 @@
       "aliases": [],
       "description": "This cape reminds us that even faced with the abyssal darkness of space, nothing can stand against our human ingenuity, our powers of collaboration, or our sheer overwhelming numbers.",
       "image": {
-        "url": "/images/v1/capes/ingress-81.4cd478cc.webp",
+        "url": "/images/v1/capes/ingress-81.eb42d69c.webp",
         "width": 512,
         "height": 512,
         "wikiFile": "Ingress-81_Cape_Render.png"

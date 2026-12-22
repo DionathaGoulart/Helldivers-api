@@ -1,15 +1,39 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-21.feed4aed",
-    "generatedAt": "2026-12-21T18:54:25Z",
-    "count": 69,
+    "dataVersion": "2026-12-22.cce9772b",
+    "generatedAt": "2026-12-22T02:39:48Z",
+    "count": 70,
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
     }
   },
   "data": [
+    {
+      "dataVersion": "2026-12-22.cce9772b",
+      "date": "2026-12-22",
+      "summary": {
+        "added": 0,
+        "changed": 1,
+        "removed": 1
+      },
+      "changes": [
+        {
+          "collection": "stratagems",
+          "id": "orbital-precision-strike",
+          "kind": "changed",
+          "paths": [
+            "source.cost"
+          ]
+        },
+        {
+          "collection": "helmets",
+          "id": "b-01-tactical-hood",
+          "kind": "removed"
+        }
+      ]
+    },
     {
       "dataVersion": "2026-12-21.feed4aed",
       "date": "2026-12-21",

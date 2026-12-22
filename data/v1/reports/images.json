@@ -1648,13 +1648,13 @@
       "bytes": 27936
     },
     {
-      "url": "/images/v1/capes/ingress-81.4cd478cc.webp",
+      "url": "/images/v1/capes/ingress-81.eb42d69c.webp",
       "wikiFile": "Ingress-81_Cape_Render.png",
-      "version": "245e5d",
+      "version": "1b2483",
       "rendition": "render",
       "width": 512,
       "height": 512,
-      "bytes": 25494
+      "bytes": 25230
     },
     {
       "url": "/images/v1/capes/judgment-day.bf0e45f6.webp",
@@ -2708,15 +2708,6 @@
       "width": 512,
       "height": 512,
       "bytes": 36082
-    },
-    {
-      "url": "/images/v1/helmets/b-01-tactical-hood.fd29d642.webp",
-      "wikiFile": "B-01_Tactical_Hood_Helmet_Render.png",
-      "version": "14b2c3",
-      "rendition": "render",
-      "width": 512,
-      "height": 512,
-      "bytes": 43682
     },
     {
       "url": "/images/v1/helmets/b-01-tactical.74b9a99e.webp",
@@ -8309,8 +8300,16 @@
       "since": "2026-12-15"
     },
     {
+      "url": "/images/v1/capes/ingress-81.4cd478cc.webp",
+      "since": "2026-12-22"
+    },
+    {
       "url": "/images/v1/capes/mimetic-mesh.fb85ee4e.webp",
       "since": "2026-12-09"
+    },
+    {
+      "url": "/images/v1/helmets/b-01-tactical-hood.fd29d642.webp",
+      "since": "2026-12-22"
     },
     {
       "url": "/images/v1/helmets/ps-01-interplanetary-soldier.67747b46.webp",
