@@ -147,6 +147,13 @@ describe("stratagem fields", () => {
     expect(
       kindFromCategories(["Stratagems", "Utility Stratagems", "Support Weapons"], "supply", PAGE),
     ).toBe("utility");
+    expect(
+      kindFromCategories(
+        ["Stratagems", "Buzzard Stratagems", "Offensive Stratagems"],
+        "offensive",
+        PAGE,
+      ),
+    ).toBe("buzzard");
     expect(kindFromCategories(["Ship Stratagems", "Eagle Stratagems"], "mission", PAGE)).toBe(
       "mission",
     );

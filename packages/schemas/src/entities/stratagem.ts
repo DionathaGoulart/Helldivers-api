@@ -14,6 +14,7 @@ export const Stratagem = z
     kind: z.enum([
       "orbital",
       "eagle",
+      "buzzard",
       "support_weapon",
       "backpack",
       "utility",

@@ -64,9 +64,11 @@ export function permitAndAvailability(
 // stratagems mix "Mission", "Objective", "Ship", "Other" and even "Eagle Stratagems" (Eagle
 // Rearm), so every stratagem of the mission permit is `mission`. "Utility Stratagems" appeared on
 // 2026-12-16 (B/MD C4 Pack, MS-11 Solo Silo, BOM-30 Stone Burner), replacing "Support Weapon".
+// "Buzzard Stratagems" was first seen on 2026-12-28 (Buzzard Mini-Nuke Strike, Napalm Barrage).
 const KIND_CATEGORIES: Readonly<Record<string, Stratagem["kind"]>> = {
   "Orbital Stratagems": "orbital",
   "Eagle Stratagems": "eagle",
+  "Buzzard Stratagems": "buzzard",
   "Support Weapon Stratagems": "support_weapon",
   "Backpack Stratagems": "backpack",
   "Utility Stratagems": "utility",
