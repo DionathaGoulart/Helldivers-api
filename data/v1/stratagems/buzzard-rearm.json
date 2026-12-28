@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "apiVersion": "v1",
+    "dataVersion": "2026-12-28.8680ee37",
+    "generatedAt": "2026-12-28T20:00:18Z",
+    "source": {
+      "name": "The Helldivers Wiki",
+      "url": "https://helldivers.wiki.gg"
+    }
+  },
+  "data": {
+    "id": "buzzard-rearm",
+    "slug": "buzzard-rearm",
+    "name": "Buzzard Rearm",
+    "upcoming": false,
+    "aliases": [],
+    "description": "The Buzzard Rearm Stratagem is used to send the Buzzard back to the Super Destroyer to replenish its munitions. It is only available when Helldivers do not have their maximum capacity of Buzzard stratagems loaded.",
+    "image": {
+      "url": "/images/v1/stratagems/buzzard-rearm.72ff7174.webp",
+      "width": 256,
+      "height": 256,
+      "wikiFile": "Buzzard_Rearm_Stratagem_Icon_Background.svg"
+    },
+    "wiki": {
+      "title": "Buzzard Rearm",
+      "url": "https://helldivers.wiki.gg/wiki/Buzzard_Rearm",
+      "flags": []
+    },
+    "permitType": "mission",
+    "availability": "mission",
+    "category": null,
+    "kind": "mission",
+    "traitIds": [],
+    "code": [
+      "up",
+      "left",
+      "down",
+      "right",
+      "up",
+      "up"
+    ],
+    "cooldownS": 0,
+    "cooldownVariants": [
+      {
+        "label": "With Morale Augmentation",
+        "seconds": 0
+      }
+    ],
+    "callInTimeS": 0,
+    "callInTimeUpgradedS": null,
+    "uses": "unlimited",
+    "unlockLevel": null,
+    "shipModules": [],
+    "supportWeapon": null,
+    "backpack": null,
+    "attacks": [],
+    "statsRaw": {
+      "Base Cooldown": "300s",
+      "General › Call-in Time": "0 seconds",
+      "General › Rearm Time › Standard": "300 seconds",
+      "General › Rearm Time › With Pit Crew Hazard Pay": "240 seconds",
+      "General › Rearm Time › With Advanced Crew Training": "216 seconds",
+      "General › Uses": "Unlimited",
+      "General › Cooldown › Standard": "0 seconds",
+      "General › Cooldown › With Morale Augmentation": "0 seconds"
+    },
+    "source": {
+      "type": "other",
+      "label": "",
+      "warbondId": null,
+      "page": null,
+      "cost": null,
+      "rotating": null
+    }
+  }
+}

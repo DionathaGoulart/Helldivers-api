@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-22.cce9772b",
-    "generatedAt": "2026-12-22T02:39:48Z",
+    "dataVersion": "2026-12-28.8680ee37",
+    "generatedAt": "2026-12-28T20:00:18Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -16,17 +16,16 @@
     "aliases": [],
     "description": "The Eagle Fly By is an offensive stratagem that deploys an Eagle that flies over the mission area.",
     "image": {
-      "url": "/images/v1/stratagems/eagle-fly-by.5a55cdef.webp",
+      "url": "/images/v1/stratagems/eagle-fly-by.d9288fba.webp",
       "width": 256,
       "height": 256,
-      "wikiFile": "Eagle_Stratagem_Fallback_Icon_Background.svg"
+      "wikiFile": "Eagle_Flyby_Stratagem_Icon_Background.svg"
     },
     "wiki": {
       "title": "Eagle Fly By",
       "url": "https://helldivers.wiki.gg/wiki/Eagle_Fly_By",
       "flags": [
-        "potentially_outdated",
-        "broken_file_links"
+        "potentially_outdated"
       ]
     },
     "permitType": "offensive",

@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-22.cce9772b",
-    "generatedAt": "2026-12-22T02:39:48Z",
+    "dataVersion": "2026-12-28.8680ee37",
+    "generatedAt": "2026-12-28T20:00:18Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -106,6 +106,32 @@
         }
       },
       {
+        "name": "MLS-4X BACKBLAST E",
+        "kind": "explosion",
+        "damage": {
+          "standard": 5,
+          "durable": 5,
+          "type": "Explosion"
+        },
+        "penetration": {
+          "direct": null,
+          "slightAngle": null,
+          "largeAngle": null,
+          "extremeAngle": null
+        },
+        "projectile": null,
+        "area": {
+          "innerRadiusM": 1,
+          "outerRadiusM": 2,
+          "shockwaveRadiusM": 3
+        },
+        "forces": {
+          "demolition": 10,
+          "stagger": 20,
+          "push": 10
+        }
+      },
+      {
         "name": "P6",
         "kind": "projectile",
         "damage": {
@@ -158,32 +184,6 @@
           "demolition": 30,
           "stagger": 60,
           "push": 70
-        }
-      },
-      {
-        "name": "MLS-4X BACKBLAST E",
-        "kind": "explosion",
-        "damage": {
-          "standard": 5,
-          "durable": 5,
-          "type": "Explosion"
-        },
-        "penetration": {
-          "direct": null,
-          "slightAngle": null,
-          "largeAngle": null,
-          "extremeAngle": null
-        },
-        "projectile": null,
-        "area": {
-          "innerRadiusM": 1,
-          "outerRadiusM": 2,
-          "shockwaveRadiusM": 3
-        },
-        "forces": {
-          "demolition": 10,
-          "stagger": 20,
-          "push": 10
         }
       },
       {
@@ -248,8 +248,6 @@
       "General › Cooldown › With All Upgrades": "252 seconds",
       "Patriot Exosuit › Cooldown": "600 s",
       "Patriot Exosuit › Uses": "1",
-      "Patriot Exosuit › Main Health": "1800",
-      "Patriot Exosuit › Main Armor": "Heavy",
       "Patriot Exosuit › PATRIOT EXOSUIT HMG › Main Health": "800",
       "Patriot Exosuit › PATRIOT EXOSUIT HMG › Main Armor": "Medium",
       "Patriot Exosuit › PATRIOT EXOSUIT HMG › Fire Rate": "1200 rpm",
@@ -274,9 +272,9 @@
       "Patriot Exosuit › PATRIOT EXOSUIT MISSILE LAUNCHER › Noise When Firing": "Medium (~48m)",
       "Patriot Exosuit › PATRIOT EXOSUIT MISSILE LAUNCHER › Capacity": "14",
       "Patriot Exosuit › PATRIOT EXOSUIT MISSILE LAUNCHER › Barrels": "x 14",
+      "Patriot Exosuit › PATRIOT EXOSUIT MISSILE LAUNCHER › MLS-4X BACKBLAST E": "Explosion",
       "Patriot Exosuit › PATRIOT EXOSUIT MISSILE LAUNCHER › P6": "Projectile",
       "Patriot Exosuit › PATRIOT EXOSUIT MISSILE LAUNCHER › P6 IE": "Explosion",
-      "Patriot Exosuit › PATRIOT EXOSUIT MISSILE LAUNCHER › MLS-4X BACKBLAST E": "Explosion",
       "MG-43 P › Projectile › Size": "8 mm",
       "MG-43 P › Projectile › Mass": "11 g",
       "MG-43 P › Projectile › Initial Velocity": "820 m/s",
@@ -292,6 +290,21 @@
       "MG-43 P › Special Effects › Demolition Force": "10",
       "MG-43 P › Special Effects › Stagger Force": "20",
       "MG-43 P › Special Effects › Push Force": "12",
+      "MLS-4X BACKBLAST E › Area of Effect › Inner Radius": "1 m",
+      "MLS-4X BACKBLAST E › Area of Effect › Outer Radius": "2 m",
+      "MLS-4X BACKBLAST E › Area of Effect › Shockwave Radius": "3 m",
+      "MLS-4X BACKBLAST E › Area of Effect › Damage Falloff Type": "Quick",
+      "MLS-4X BACKBLAST E › Damage › Damage Element": "None",
+      "MLS-4X BACKBLAST E › Damage › Inner Radius": "5 Explosion",
+      "MLS-4X BACKBLAST E › Damage › Inner Durable": "5 Explosion",
+      "MLS-4X BACKBLAST E › Damage › Outer Radius": "4 - 0",
+      "MLS-4X BACKBLAST E › Damage › Outer Durable": "4 - 0",
+      "MLS-4X BACKBLAST E › Penetration › Inner AP": "Medium",
+      "MLS-4X BACKBLAST E › Penetration › Outer AP": "Light",
+      "MLS-4X BACKBLAST E › Penetration › Shockwave AP": "Medium",
+      "MLS-4X BACKBLAST E › AoE Effect › Demolition Force": "10",
+      "MLS-4X BACKBLAST E › AoE Effect › Stagger Force": "20",
+      "MLS-4X BACKBLAST E › AoE Effect › Push Force": "10",
       "P6 › Projectile › Size": "75 mm",
       "P6 › Projectile › Mass": "2.5 kg",
       "P6 › Projectile › Initial Velocity": "200 m/s",
@@ -325,21 +338,6 @@
       "P6 IE › AoE Effect › Demolition Force": "30",
       "P6 IE › AoE Effect › Stagger Force": "60",
       "P6 IE › AoE Effect › Push Force": "70",
-      "MLS-4X BACKBLAST E › Area of Effect › Inner Radius": "1 m",
-      "MLS-4X BACKBLAST E › Area of Effect › Outer Radius": "2 m",
-      "MLS-4X BACKBLAST E › Area of Effect › Shockwave Radius": "3 m",
-      "MLS-4X BACKBLAST E › Area of Effect › Damage Falloff Type": "Quick",
-      "MLS-4X BACKBLAST E › Damage › Damage Element": "None",
-      "MLS-4X BACKBLAST E › Damage › Inner Radius": "5 Explosion",
-      "MLS-4X BACKBLAST E › Damage › Inner Durable": "5 Explosion",
-      "MLS-4X BACKBLAST E › Damage › Outer Radius": "4 - 0",
-      "MLS-4X BACKBLAST E › Damage › Outer Durable": "4 - 0",
-      "MLS-4X BACKBLAST E › Penetration › Inner AP": "Medium",
-      "MLS-4X BACKBLAST E › Penetration › Outer AP": "Light",
-      "MLS-4X BACKBLAST E › Penetration › Shockwave AP": "Medium",
-      "MLS-4X BACKBLAST E › AoE Effect › Demolition Force": "10",
-      "MLS-4X BACKBLAST E › AoE Effect › Stagger Force": "20",
-      "MLS-4X BACKBLAST E › AoE Effect › Push Force": "10",
       "Exosuit Stomp › Damage › Standard": "200 Damage",
       "Exosuit Stomp › Damage › vs. Durable": "200 Damage",
       "Exosuit Stomp › Penetration › Direct": "Heavy",

@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-22.cce9772b",
-    "generatedAt": "2026-12-22T02:39:48Z",
+    "dataVersion": "2026-12-28.8680ee37",
+    "generatedAt": "2026-12-28T20:00:18Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -78,32 +78,6 @@
     "backpack": null,
     "attacks": [
       {
-        "name": "SOLO SILO E",
-        "kind": "explosion",
-        "damage": {
-          "standard": 2500,
-          "durable": 2500,
-          "type": "Explosion"
-        },
-        "penetration": {
-          "direct": null,
-          "slightAngle": null,
-          "largeAngle": null,
-          "extremeAngle": null
-        },
-        "projectile": null,
-        "area": {
-          "innerRadiusM": 10,
-          "outerRadiusM": 25,
-          "shockwaveRadiusM": 35
-        },
-        "forces": {
-          "demolition": 40,
-          "stagger": 100,
-          "push": 40
-        }
-      },
-      {
         "name": "SOLO SILO EImpact",
         "kind": "explosion",
         "damage": {
@@ -128,6 +102,32 @@
           "stagger": 100,
           "push": 40
         }
+      },
+      {
+        "name": "SOLO SILO E",
+        "kind": "explosion",
+        "damage": {
+          "standard": 2500,
+          "durable": 2500,
+          "type": "Explosion"
+        },
+        "penetration": {
+          "direct": null,
+          "slightAngle": null,
+          "largeAngle": null,
+          "extremeAngle": null
+        },
+        "projectile": null,
+        "area": {
+          "innerRadiusM": 10,
+          "outerRadiusM": 25,
+          "shockwaveRadiusM": 35
+        },
+        "forces": {
+          "demolition": 40,
+          "stagger": 100,
+          "push": 40
+        }
       }
     ],
     "statsRaw": {
@@ -141,27 +141,10 @@
       "General › Cooldown › With Morale Augmentation": "171 seconds",
       "SOLO SILO › Cooldown": "180 s",
       "SOLO SILO › Uses": "∞",
-      "SOLO SILO › Main Health": "1500",
-      "SOLO SILO › Main Armor": "Light",
       "SOLO SILO › SOLO SILO › Main Health": "1500",
       "SOLO SILO › SOLO SILO › Main Armor": "Light",
-      "SOLO SILO › SOLO SILO › SOLO SILO E": "Explosion",
       "SOLO SILO › SOLO SILO › SOLO SILO EImpact": "Explosion",
-      "SOLO SILO E › Area of Effect › Inner Radius": "10 m",
-      "SOLO SILO E › Area of Effect › Outer Radius": "25 m",
-      "SOLO SILO E › Area of Effect › Shockwave Radius": "35 m",
-      "SOLO SILO E › Area of Effect › Damage Falloff Type": "Quick",
-      "SOLO SILO E › Damage › Damage Element": "None",
-      "SOLO SILO E › Damage › Inner Radius": "2500 Explosion",
-      "SOLO SILO E › Damage › Inner Durable": "2500 Explosion",
-      "SOLO SILO E › Damage › Outer Radius": "2499 - 0",
-      "SOLO SILO E › Damage › Outer Durable": "2499 - 0",
-      "SOLO SILO E › Penetration › Inner AP": "Anti-Tank III",
-      "SOLO SILO E › Penetration › Outer AP": "Anti-Tank II",
-      "SOLO SILO E › Penetration › Shockwave AP": "Anti-Tank III",
-      "SOLO SILO E › AoE Effect › Demolition Force": "40",
-      "SOLO SILO E › AoE Effect › Stagger Force": "100",
-      "SOLO SILO E › AoE Effect › Push Force": "40",
+      "SOLO SILO › SOLO SILO › SOLO SILO E": "Explosion",
       "SOLO SILO EImpact › Area of Effect › Inner Radius": "3 m",
       "SOLO SILO EImpact › Area of Effect › Outer Radius": "6 m",
       "SOLO SILO EImpact › Area of Effect › Shockwave Radius": "6 m",
@@ -176,7 +159,22 @@
       "SOLO SILO EImpact › Penetration › Shockwave AP": "Anti-Tank V",
       "SOLO SILO EImpact › AoE Effect › Demolition Force": "40",
       "SOLO SILO EImpact › AoE Effect › Stagger Force": "100",
-      "SOLO SILO EImpact › AoE Effect › Push Force": "40"
+      "SOLO SILO EImpact › AoE Effect › Push Force": "40",
+      "SOLO SILO E › Area of Effect › Inner Radius": "10 m",
+      "SOLO SILO E › Area of Effect › Outer Radius": "25 m",
+      "SOLO SILO E › Area of Effect › Shockwave Radius": "35 m",
+      "SOLO SILO E › Area of Effect › Damage Falloff Type": "Quick",
+      "SOLO SILO E › Damage › Damage Element": "None",
+      "SOLO SILO E › Damage › Inner Radius": "2500 Explosion",
+      "SOLO SILO E › Damage › Inner Durable": "2500 Explosion",
+      "SOLO SILO E › Damage › Outer Radius": "2499 - 0",
+      "SOLO SILO E › Damage › Outer Durable": "2499 - 0",
+      "SOLO SILO E › Penetration › Inner AP": "Anti-Tank III",
+      "SOLO SILO E › Penetration › Outer AP": "Anti-Tank II",
+      "SOLO SILO E › Penetration › Shockwave AP": "Anti-Tank III",
+      "SOLO SILO E › AoE Effect › Demolition Force": "40",
+      "SOLO SILO E › AoE Effect › Stagger Force": "100",
+      "SOLO SILO E › AoE Effect › Push Force": "40"
     },
     "source": {
       "type": "warbond",

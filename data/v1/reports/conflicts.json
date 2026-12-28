@@ -102,6 +102,25 @@
     },
     {
       "collection": "stratagems",
+      "id": "buzzard-rearm",
+      "field": "cooldownS",
+      "rule": 2,
+      "chosen": 0,
+      "candidates": [
+        {
+          "page": "https://helldivers.wiki.gg/wiki/Buzzard_Rearm",
+          "location": "infobox › Base Cooldown",
+          "value": 300
+        },
+        {
+          "page": "https://helldivers.wiki.gg/wiki/Buzzard_Rearm",
+          "location": "General › Cooldown › Standard",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "collection": "stratagems",
       "id": "e-at-12-anti-tank-emplacement",
       "field": "callInTimeS",
       "rule": 2,

@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-22.cce9772b",
-    "generatedAt": "2026-12-22T02:39:48Z",
+    "dataVersion": "2026-12-28.8680ee37",
+    "generatedAt": "2026-12-28T20:00:18Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -108,8 +108,6 @@
       "General › Cooldown › With Morale Augmentation": "456 seconds",
       "SUPPLY FRV › Cooldown": "480 s",
       "SUPPLY FRV › Uses": "∞",
-      "SUPPLY FRV › Main Health": "2400",
-      "SUPPLY FRV › Main Armor": "Medium",
       "SUPPLY FRV › SWP SUPPLY FRV › Fire Rate": "640 rpm",
       "SUPPLY FRV › SWP SUPPLY FRV › Drift Recoil": "↔[10.00] ↕[0.00]",
       "SUPPLY FRV › SWP SUPPLY FRV › Climb Recoil": "↔[0.00] ↕[3.00]",

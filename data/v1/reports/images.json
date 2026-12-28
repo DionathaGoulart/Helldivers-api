@@ -1117,31 +1117,31 @@
       "bytes": 5138
     },
     {
-      "url": "/images/v1/boosters/frv-support-gunner.7ea9fca1.webp",
+      "url": "/images/v1/boosters/frv-support-gunner.617aa512.webp",
       "wikiFile": "FRV_Support_Gunner_Booster_Icon.svg",
-      "version": "33c268",
+      "version": "ddbc2a",
       "rendition": "icon",
       "width": 256,
       "height": 256,
-      "bytes": 4494
+      "bytes": 4456
     },
     {
-      "url": "/images/v1/boosters/frv-support-incinerator.46af3fa4.webp",
+      "url": "/images/v1/boosters/frv-support-incinerator.04164e6c.webp",
       "wikiFile": "FRV_Support_Incinerator_Booster_Icon.svg",
-      "version": "7f701c",
+      "version": "1469e5",
       "rendition": "icon",
       "width": 256,
       "height": 256,
-      "bytes": 4484
+      "bytes": 4740
     },
     {
-      "url": "/images/v1/boosters/frv-support-supply.e2d343f6.webp",
+      "url": "/images/v1/boosters/frv-support-supply.a0128e80.webp",
       "wikiFile": "FRV_Support_Supply_Booster_Icon.svg",
-      "version": "e57c5f",
+      "version": "41ae17",
       "rendition": "icon",
       "width": 256,
       "height": 256,
-      "bytes": 4362
+      "bytes": 4098
     },
     {
       "url": "/images/v1/boosters/hellpod-space-optimization.2e64b927.webp",
@@ -5401,13 +5401,13 @@
       "bytes": 12528
     },
     {
-      "url": "/images/v1/stratagems/40-k-meltagun.aec56553.webp",
+      "url": "/images/v1/stratagems/40-k-meltagun.55244757.webp",
       "wikiFile": "Meltagun_Stratagem_Icon_Background.svg",
-      "version": "c412fb",
+      "version": "605823",
       "rendition": "icon",
       "width": 256,
       "height": 256,
-      "bytes": 3576
+      "bytes": 4080
     },
     {
       "url": "/images/v1/stratagems/a-ac-8-autocannon-sentry.d5826d49.webp",
@@ -5644,6 +5644,33 @@
       "bytes": 3216
     },
     {
+      "url": "/images/v1/stratagems/buzzard-mini-nuke-strike.409b669b.webp",
+      "wikiFile": "Buzzard_Mini-Nuke_Strike_Stratagem_Icon_Background.svg",
+      "version": "1b940e",
+      "rendition": "icon",
+      "width": 256,
+      "height": 256,
+      "bytes": 3346
+    },
+    {
+      "url": "/images/v1/stratagems/buzzard-napalm-barrage.623e5b08.webp",
+      "wikiFile": "Buzzard_Napalm_Barrage_Stratagem_Icon_Background.svg",
+      "version": "8abcf3",
+      "rendition": "icon",
+      "width": 256,
+      "height": 256,
+      "bytes": 2836
+    },
+    {
+      "url": "/images/v1/stratagems/buzzard-rearm.72ff7174.webp",
+      "wikiFile": "Buzzard_Rearm_Stratagem_Icon_Background.svg",
+      "version": "307e13",
+      "rendition": "icon",
+      "width": 256,
+      "height": 256,
+      "bytes": 2670
+    },
+    {
       "url": "/images/v1/stratagems/call-in-super-destroyer.23d0ec25.webp",
       "wikiFile": "Call_In_Super_Destroyer_Stratagem_Icon_Background.svg",
       "version": "f8ee42",
@@ -5770,13 +5797,13 @@
       "bytes": 3656
     },
     {
-      "url": "/images/v1/stratagems/eagle-fly-by.5a55cdef.webp",
-      "wikiFile": "Eagle_Stratagem_Fallback_Icon_Background.svg",
-      "version": "906dd7",
+      "url": "/images/v1/stratagems/eagle-fly-by.d9288fba.webp",
+      "wikiFile": "Eagle_Flyby_Stratagem_Icon_Background.svg",
+      "version": "dbb99b",
       "rendition": "icon",
       "width": 256,
       "height": 256,
-      "bytes": 3052
+      "bytes": 3198
     },
     {
       "url": "/images/v1/stratagems/eagle-gas-airstrike.62eb8bf5.webp",
@@ -8300,6 +8327,18 @@
       "since": "2026-12-15"
     },
     {
+      "url": "/images/v1/boosters/frv-support-gunner.7ea9fca1.webp",
+      "since": "2026-12-28"
+    },
+    {
+      "url": "/images/v1/boosters/frv-support-incinerator.46af3fa4.webp",
+      "since": "2026-12-28"
+    },
+    {
+      "url": "/images/v1/boosters/frv-support-supply.e2d343f6.webp",
+      "since": "2026-12-28"
+    },
+    {
       "url": "/images/v1/capes/ingress-81.4cd478cc.webp",
       "since": "2026-12-22"
     },
@@ -8332,12 +8371,20 @@
       "since": "2026-12-15"
     },
     {
+      "url": "/images/v1/stratagems/40-k-meltagun.aec56553.webp",
+      "since": "2026-12-28"
+    },
+    {
       "url": "/images/v1/stratagems/bom-30-stone-burner.5306e20e.webp",
       "since": "2026-12-11"
     },
     {
       "url": "/images/v1/stratagems/di-2-shield-piercer.5306e20e.webp",
       "since": "2026-12-11"
+    },
+    {
+      "url": "/images/v1/stratagems/eagle-fly-by.5a55cdef.webp",
+      "since": "2026-12-28"
     },
     {
       "url": "/images/v1/stratagems/orbital-confetti.34607a5e.webp",

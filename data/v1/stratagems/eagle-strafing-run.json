@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-22.cce9772b",
-    "generatedAt": "2026-12-22T02:39:48Z",
+    "dataVersion": "2026-12-28.8680ee37",
+    "generatedAt": "2026-12-28T20:00:18Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -163,8 +163,6 @@
       "General › Cooldown › With All Upgrades": "6.75 seconds",
       "Eagle Strafing Run › Cooldown": "15 s",
       "Eagle Strafing Run › Uses": "4",
-      "Eagle Strafing Run › Main Health": "100",
-      "Eagle Strafing Run › Main Armor": "Unarmored",
       "Eagle Strafing Run › SWP EAGLE STRAFING RUN › Main Health": "100",
       "Eagle Strafing Run › SWP EAGLE STRAFING RUN › Main Armor": "Unarmored",
       "Eagle Strafing Run › SWP EAGLE STRAFING RUN › Fire Rate": "4000 rpm",

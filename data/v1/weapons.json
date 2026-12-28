@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-22.cce9772b",
-    "generatedAt": "2026-12-22T02:39:48Z",
+    "dataVersion": "2026-12-28.8680ee37",
+    "generatedAt": "2026-12-28T20:00:18Z",
     "count": 113,
     "source": {
       "name": "The Helldivers Wiki",
@@ -2008,7 +2008,7 @@
       "category": "throwable",
       "subcategory": "special",
       "traitIds": [
-        "heavy-armor-pentrating",
+        "heavy-armor-penetrating",
         "explosive"
       ],
       "firearm": null,
@@ -4176,6 +4176,7 @@
         "Outer Radius": "10m",
         "Cookable": "No",
         "Fuse Time": "Proximity",
+        "Capacity": "5",
         "Trait(s)": "Stun • Sticky",
         "G-11 CALTROPS › Drift Recoil": "↔[2.50] ↕[10.00]",
         "G-11 CALTROPS › Climb Recoil": "↔[2.50] ↕[10.00]",

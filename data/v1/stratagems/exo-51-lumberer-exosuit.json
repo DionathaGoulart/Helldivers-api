@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-22.cce9772b",
-    "generatedAt": "2026-12-22T02:39:48Z",
+    "dataVersion": "2026-12-28.8680ee37",
+    "generatedAt": "2026-12-28T20:00:18Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -78,62 +78,7 @@
     "backpack": null,
     "attacks": [
       {
-        "name": "P8",
-        "kind": "projectile",
-        "damage": {
-          "standard": 1300,
-          "durable": 1300,
-          "type": "Ballistic"
-        },
-        "penetration": {
-          "direct": "anti_tank_ii",
-          "slightAngle": "anti_tank_ii",
-          "largeAngle": "anti_tank_ii",
-          "extremeAngle": "medium"
-        },
-        "projectile": {
-          "pellets": null,
-          "massG": 6500,
-          "initialVelocityMps": 625,
-          "dragFactorPct": null,
-          "gravityFactorPct": 100,
-          "penetrationSlowdownPct": 85
-        },
-        "area": null,
-        "forces": {
-          "demolition": 30,
-          "stagger": 50,
-          "push": 25
-        }
-      },
-      {
-        "name": "P8 IE",
-        "kind": "explosion",
-        "damage": {
-          "standard": 150,
-          "durable": 150,
-          "type": "Explosion"
-        },
-        "penetration": {
-          "direct": null,
-          "slightAngle": null,
-          "largeAngle": null,
-          "extremeAngle": null
-        },
-        "projectile": null,
-        "area": {
-          "innerRadiusM": 3,
-          "outerRadiusM": 6,
-          "shockwaveRadiusM": 7
-        },
-        "forces": {
-          "demolition": 30,
-          "stagger": 60,
-          "push": 40
-        }
-      },
-      {
-        "name": "LUMBERER FLAMETHROWER S",
+        "name": "SWP LUMBERER EXOSUIT S",
         "kind": "spray",
         "damage": {
           "standard": 8,
@@ -221,6 +166,61 @@
         }
       },
       {
+        "name": "P8",
+        "kind": "projectile",
+        "damage": {
+          "standard": 1300,
+          "durable": 1300,
+          "type": "Ballistic"
+        },
+        "penetration": {
+          "direct": "anti_tank_ii",
+          "slightAngle": "anti_tank_ii",
+          "largeAngle": "anti_tank_ii",
+          "extremeAngle": "medium"
+        },
+        "projectile": {
+          "pellets": null,
+          "massG": 6500,
+          "initialVelocityMps": 625,
+          "dragFactorPct": null,
+          "gravityFactorPct": 100,
+          "penetrationSlowdownPct": 85
+        },
+        "area": null,
+        "forces": {
+          "demolition": 30,
+          "stagger": 50,
+          "push": 25
+        }
+      },
+      {
+        "name": "P8 IE",
+        "kind": "explosion",
+        "damage": {
+          "standard": 150,
+          "durable": 150,
+          "type": "Explosion"
+        },
+        "penetration": {
+          "direct": null,
+          "slightAngle": null,
+          "largeAngle": null,
+          "extremeAngle": null
+        },
+        "projectile": null,
+        "area": {
+          "innerRadiusM": 3,
+          "outerRadiusM": 6,
+          "shockwaveRadiusM": 7
+        },
+        "forces": {
+          "demolition": 30,
+          "stagger": 60,
+          "push": 40
+        }
+      },
+      {
         "name": "Exosuit Stomp",
         "kind": "other",
         "damage": {
@@ -281,33 +281,60 @@
       "General › Cooldown › With All Upgrades": "252 seconds",
       "LUMBERER EXOSUIT › Cooldown": "420 s",
       "LUMBERER EXOSUIT › Uses": "3",
-      "LUMBERER EXOSUIT › Main Health": "1800",
-      "LUMBERER EXOSUIT › Main Armor": "Heavy",
-      "LUMBERER EXOSUIT › LUMBERER ANTI TANK CANNON › Main Health": "800",
-      "LUMBERER EXOSUIT › LUMBERER ANTI TANK CANNON › Main Armor": "Medium",
-      "LUMBERER EXOSUIT › LUMBERER ANTI TANK CANNON › Fire Rate": "30 rpm",
-      "LUMBERER EXOSUIT › LUMBERER ANTI TANK CANNON › Drift Recoil": "↔[150.00] ↕[320.00]",
-      "LUMBERER EXOSUIT › LUMBERER ANTI TANK CANNON › Climb Recoil": "↔[100.00] ↕[320.00]",
-      "LUMBERER EXOSUIT › LUMBERER ANTI TANK CANNON › Spread": "↔[2.00] ↕[2.00]",
-      "LUMBERER EXOSUIT › LUMBERER ANTI TANK CANNON › Base Sway": "0",
-      "LUMBERER EXOSUIT › LUMBERER ANTI TANK CANNON › Base Ergonomics": "65",
-      "LUMBERER EXOSUIT › LUMBERER ANTI TANK CANNON › Noise When Firing": "Large (~58m)",
-      "LUMBERER EXOSUIT › LUMBERER ANTI TANK CANNON › Capacity": "25",
-      "LUMBERER EXOSUIT › LUMBERER ANTI TANK CANNON › P8": "Projectile",
-      "LUMBERER EXOSUIT › LUMBERER ANTI TANK CANNON › P8 IE": "Explosion",
-      "LUMBERER EXOSUIT › LUMBERER FLAMETHROWER › Main Health": "800",
-      "LUMBERER EXOSUIT › LUMBERER FLAMETHROWER › Main Armor": "Medium",
-      "LUMBERER EXOSUIT › LUMBERER FLAMETHROWER › Drift Recoil": "↔[0.00] ↕[0.00]",
-      "LUMBERER EXOSUIT › LUMBERER FLAMETHROWER › Climb Recoil": "↔[0.00] ↕[0.00]",
-      "LUMBERER EXOSUIT › LUMBERER FLAMETHROWER › Spread": "↔[10.00] ↕[10.00]",
-      "LUMBERER EXOSUIT › LUMBERER FLAMETHROWER › Base Sway": "0",
-      "LUMBERER EXOSUIT › LUMBERER FLAMETHROWER › Base Ergonomics": "65",
-      "LUMBERER EXOSUIT › LUMBERER FLAMETHROWER › Noise When Firing": "Medium (~48m)",
-      "LUMBERER EXOSUIT › LUMBERER FLAMETHROWER › Capacity": "500",
-      "LUMBERER EXOSUIT › LUMBERER FLAMETHROWER › LUMBERER FLAMETHROWER S": "Spray",
-      "LUMBERER EXOSUIT › LUMBERER FLAMETHROWER › Fire": "status",
-      "LUMBERER EXOSUIT › LUMBERER FLAMETHROWER › Fire Panic": "status",
-      "LUMBERER EXOSUIT › LUMBERER FLAMETHROWER › FlamerSlowed": "status",
+      "LUMBERER EXOSUIT › SWP LUMBERER EXOSUIT › Main Health": "800",
+      "LUMBERER EXOSUIT › SWP LUMBERER EXOSUIT › Main Armor": "Medium",
+      "LUMBERER EXOSUIT › SWP LUMBERER EXOSUIT › Drift Recoil": "↔[0.00] ↕[0.00]",
+      "LUMBERER EXOSUIT › SWP LUMBERER EXOSUIT › Climb Recoil": "↔[0.00] ↕[0.00]",
+      "LUMBERER EXOSUIT › SWP LUMBERER EXOSUIT › Spread": "↔[10.00] ↕[10.00]",
+      "LUMBERER EXOSUIT › SWP LUMBERER EXOSUIT › Base Sway": "0",
+      "LUMBERER EXOSUIT › SWP LUMBERER EXOSUIT › Base Ergonomics": "65",
+      "LUMBERER EXOSUIT › SWP LUMBERER EXOSUIT › Noise When Firing": "Medium (~48m)",
+      "LUMBERER EXOSUIT › SWP LUMBERER EXOSUIT › Capacity": "500",
+      "LUMBERER EXOSUIT › SWP LUMBERER EXOSUIT › SWP LUMBERER EXOSUIT S": "Spray",
+      "LUMBERER EXOSUIT › SWP LUMBERER EXOSUIT › Fire": "status",
+      "LUMBERER EXOSUIT › SWP LUMBERER EXOSUIT › Fire Panic": "status",
+      "LUMBERER EXOSUIT › SWP LUMBERER EXOSUIT › FlamerSlowed": "status",
+      "LUMBERER EXOSUIT › SWP LUMBERER EXOSUITII › Main Health": "800",
+      "LUMBERER EXOSUIT › SWP LUMBERER EXOSUITII › Main Armor": "Medium",
+      "LUMBERER EXOSUIT › SWP LUMBERER EXOSUITII › Fire Rate": "30 rpm",
+      "LUMBERER EXOSUIT › SWP LUMBERER EXOSUITII › Drift Recoil": "↔[150.00] ↕[320.00]",
+      "LUMBERER EXOSUIT › SWP LUMBERER EXOSUITII › Climb Recoil": "↔[100.00] ↕[320.00]",
+      "LUMBERER EXOSUIT › SWP LUMBERER EXOSUITII › Spread": "↔[2.00] ↕[2.00]",
+      "LUMBERER EXOSUIT › SWP LUMBERER EXOSUITII › Base Sway": "0",
+      "LUMBERER EXOSUIT › SWP LUMBERER EXOSUITII › Base Ergonomics": "65",
+      "LUMBERER EXOSUIT › SWP LUMBERER EXOSUITII › Noise When Firing": "Large (~58m)",
+      "LUMBERER EXOSUIT › SWP LUMBERER EXOSUITII › Capacity": "25",
+      "LUMBERER EXOSUIT › SWP LUMBERER EXOSUITII › P8": "Projectile",
+      "LUMBERER EXOSUIT › SWP LUMBERER EXOSUITII › P8 IE": "Explosion",
+      "SWP LUMBERER EXOSUIT S › Damage › Element": "Fire",
+      "SWP LUMBERER EXOSUIT S › Damage › Standard": "8 Fire",
+      "SWP LUMBERER EXOSUIT S › Damage › vs. Durable": "8 Fire",
+      "SWP LUMBERER EXOSUIT S › Penetration › Direct": "Heavy",
+      "SWP LUMBERER EXOSUIT S › Penetration › Slight Angle": "Heavy",
+      "SWP LUMBERER EXOSUIT S › Penetration › Large Angle": "Heavy",
+      "SWP LUMBERER EXOSUIT S › Penetration › Extreme Angle": "Heavy",
+      "SWP LUMBERER EXOSUIT S › Special Effects › Status": "Fire",
+      "SWP LUMBERER EXOSUIT S › Special Effects › Status Strength": "3",
+      "SWP LUMBERER EXOSUIT S › Special Effects › Second Status": "FlamerSlowed",
+      "SWP LUMBERER EXOSUIT S › Special Effects › Status Strength (2)": "2",
+      "SWP LUMBERER EXOSUIT S › Special Effects › Third Status": "Fire_Panic",
+      "SWP LUMBERER EXOSUIT S › Special Effects › Status Strength (3)": "4",
+      "SWP LUMBERER EXOSUIT S › Special Effects › Demolition Force": "10",
+      "SWP LUMBERER EXOSUIT S › Special Effects › Stagger Force": "5",
+      "SWP LUMBERER EXOSUIT S › Special Effects › Push Force": "5",
+      "Fire › Status › Status Duration": "3 sec",
+      "Fire › Damage › Element": "Fire",
+      "Fire › Damage › Standard": "100 Fire",
+      "Fire › Damage › vs. Durable": "100 Fire",
+      "Fire › Penetration › Direct": "Heavy",
+      "Fire › Penetration › Slight Angle": "Heavy",
+      "Fire › Penetration › Large Angle": "Heavy",
+      "Fire › Penetration › Extreme Angle": "Unarmored",
+      "Fire › Special Effects › Demolition Force": "0",
+      "Fire › Special Effects › Stagger Force": "0",
+      "Fire › Special Effects › Push Force": "0",
+      "Fire Panic › Status › Status Duration": "1 sec",
+      "FlamerSlowed › Status › Status Duration": "0.5 sec",
       "P8 › Projectile › Size": "75 mm",
       "P8 › Projectile › Mass": "6.5 kg",
       "P8 › Projectile › Initial Velocity": "625 m/s",
@@ -339,35 +366,6 @@
       "P8 IE › AoE Effect › Demolition Force": "30",
       "P8 IE › AoE Effect › Stagger Force": "60",
       "P8 IE › AoE Effect › Push Force": "40",
-      "LUMBERER FLAMETHROWER S › Damage › Element": "Fire",
-      "LUMBERER FLAMETHROWER S › Damage › Standard": "8 Fire",
-      "LUMBERER FLAMETHROWER S › Damage › vs. Durable": "8 Fire",
-      "LUMBERER FLAMETHROWER S › Penetration › Direct": "Heavy",
-      "LUMBERER FLAMETHROWER S › Penetration › Slight Angle": "Heavy",
-      "LUMBERER FLAMETHROWER S › Penetration › Large Angle": "Heavy",
-      "LUMBERER FLAMETHROWER S › Penetration › Extreme Angle": "Heavy",
-      "LUMBERER FLAMETHROWER S › Special Effects › Status": "Fire",
-      "LUMBERER FLAMETHROWER S › Special Effects › Status Strength": "3",
-      "LUMBERER FLAMETHROWER S › Special Effects › Second Status": "FlamerSlowed",
-      "LUMBERER FLAMETHROWER S › Special Effects › Status Strength (2)": "2",
-      "LUMBERER FLAMETHROWER S › Special Effects › Third Status": "Fire_Panic",
-      "LUMBERER FLAMETHROWER S › Special Effects › Status Strength (3)": "4",
-      "LUMBERER FLAMETHROWER S › Special Effects › Demolition Force": "10",
-      "LUMBERER FLAMETHROWER S › Special Effects › Stagger Force": "5",
-      "LUMBERER FLAMETHROWER S › Special Effects › Push Force": "5",
-      "Fire › Status › Status Duration": "3 sec",
-      "Fire › Damage › Element": "Fire",
-      "Fire › Damage › Standard": "100 Fire",
-      "Fire › Damage › vs. Durable": "100 Fire",
-      "Fire › Penetration › Direct": "Heavy",
-      "Fire › Penetration › Slight Angle": "Heavy",
-      "Fire › Penetration › Large Angle": "Heavy",
-      "Fire › Penetration › Extreme Angle": "Unarmored",
-      "Fire › Special Effects › Demolition Force": "0",
-      "Fire › Special Effects › Stagger Force": "0",
-      "Fire › Special Effects › Push Force": "0",
-      "Fire Panic › Status › Status Duration": "1 sec",
-      "FlamerSlowed › Status › Status Duration": "0.5 sec",
       "Exosuit Stomp › Damage › Standard": "200 Damage",
       "Exosuit Stomp › Damage › vs. Durable": "200 Damage",
       "Exosuit Stomp › Penetration › Direct": "Heavy",

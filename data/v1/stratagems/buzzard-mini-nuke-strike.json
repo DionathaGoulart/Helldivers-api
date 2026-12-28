@@ -1,0 +1,219 @@
+{
+  "meta": {
+    "apiVersion": "v1",
+    "dataVersion": "2026-12-28.8680ee37",
+    "generatedAt": "2026-12-28T20:00:18Z",
+    "source": {
+      "name": "The Helldivers Wiki",
+      "url": "https://helldivers.wiki.gg"
+    }
+  },
+  "data": {
+    "id": "buzzard-mini-nuke-strike",
+    "slug": "buzzard-mini-nuke-strike",
+    "name": "Buzzard Mini-Nuke Strike",
+    "upcoming": false,
+    "aliases": [],
+    "description": "The Buzzard Mini-Nuke Strike is an Offensive Stratagem that deploys a Buzzard to release a mini-nuke that embeds itself in the ground before exploding.",
+    "image": {
+      "url": "/images/v1/stratagems/buzzard-mini-nuke-strike.409b669b.webp",
+      "width": 256,
+      "height": 256,
+      "wikiFile": "Buzzard_Mini-Nuke_Strike_Stratagem_Icon_Background.svg"
+    },
+    "wiki": {
+      "title": "Buzzard Mini-Nuke Strike",
+      "url": "https://helldivers.wiki.gg/wiki/Buzzard_Mini-Nuke_Strike",
+      "flags": [
+        "broken_file_links"
+      ]
+    },
+    "permitType": "offensive",
+    "availability": "loadout",
+    "category": null,
+    "kind": "buzzard",
+    "traitIds": [
+      "explosive",
+      "buzzard",
+      "anti-tank"
+    ],
+    "code": [
+      "up",
+      "left",
+      "down",
+      "down",
+      "up",
+      "up"
+    ],
+    "cooldownS": 45,
+    "cooldownVariants": [
+      {
+        "label": "With Morale Augmentation",
+        "seconds": 42.75
+      }
+    ],
+    "callInTimeS": 10,
+    "callInTimeUpgradedS": null,
+    "uses": 1,
+    "unlockLevel": null,
+    "shipModules": [],
+    "supportWeapon": null,
+    "backpack": null,
+    "attacks": [
+      {
+        "name": "S P2",
+        "kind": "projectile",
+        "damage": {
+          "standard": 2000,
+          "durable": 2000,
+          "type": "Ballistic"
+        },
+        "penetration": {
+          "direct": "anti_tank_iii",
+          "slightAngle": "anti_tank_iii",
+          "largeAngle": "anti_tank_iii",
+          "extremeAngle": "anti_tank_iii"
+        },
+        "projectile": {
+          "pellets": null,
+          "massG": 500,
+          "initialVelocityMps": 500,
+          "dragFactorPct": null,
+          "gravityFactorPct": 500,
+          "penetrationSlowdownPct": 25
+        },
+        "area": null,
+        "forces": {
+          "demolition": 50,
+          "stagger": 20,
+          "push": 15
+        }
+      },
+      {
+        "name": "S P2 E",
+        "kind": "explosion",
+        "damage": {
+          "standard": 10000,
+          "durable": 10000,
+          "type": "Explosion"
+        },
+        "penetration": {
+          "direct": null,
+          "slightAngle": null,
+          "largeAngle": null,
+          "extremeAngle": null
+        },
+        "projectile": null,
+        "area": {
+          "innerRadiusM": 17,
+          "outerRadiusM": 25,
+          "shockwaveRadiusM": 45
+        },
+        "forces": {
+          "demolition": 60,
+          "stagger": 50,
+          "push": 100
+        }
+      },
+      {
+        "name": "S P2 IE",
+        "kind": "explosion",
+        "damage": {
+          "standard": 100,
+          "durable": 100,
+          "type": "Explosion"
+        },
+        "penetration": {
+          "direct": null,
+          "slightAngle": null,
+          "largeAngle": null,
+          "extremeAngle": null
+        },
+        "projectile": null,
+        "area": {
+          "innerRadiusM": 1,
+          "outerRadiusM": 3,
+          "shockwaveRadiusM": 6
+        },
+        "forces": {
+          "demolition": 40,
+          "stagger": 10,
+          "push": 40
+        }
+      }
+    ],
+    "statsRaw": {
+      "Permit Type": "Offensive",
+      "Traits": "Explosive • Buzzard • Anti-Tank",
+      "Base Cooldown": "45s",
+      "General › Call-in Time": "10 seconds",
+      "General › Rearm Time › Standard": "300 seconds",
+      "General › Rearm Time › With Pit Crew Hazard Pay": "240 seconds",
+      "General › Rearm Time › With Advanced Crew Training": "216 seconds",
+      "General › Uses › Standard": "1",
+      "General › Uses › Upgraded": "2",
+      "General › Cooldown › Standard": "45 seconds",
+      "General › Cooldown › With Morale Augmentation": "42.75 seconds",
+      "Buzzard Mini-Nuke Strike › Cooldown": "45 s",
+      "Buzzard Mini-Nuke Strike › Uses": "1",
+      "Buzzard Mini-Nuke Strike › Attacks › S P2": "Projectile",
+      "Buzzard Mini-Nuke Strike › Attacks › S P2 E": "Explosion",
+      "Buzzard Mini-Nuke Strike › Attacks › S P2 IE": "Explosion",
+      "S P2 › Projectile › Size": "50 mm",
+      "S P2 › Projectile › Mass": "500 g",
+      "S P2 › Projectile › Initial Velocity": "500 m/s",
+      "S P2 › Projectile › Drag Coefficient": "50%",
+      "S P2 › Projectile › Gravity Factor": "500%",
+      "S P2 › Projectile › Penetration Slowdown": "25%",
+      "S P2 › Projectile › Explosion On Impact": "S_P2_IE",
+      "S P2 › Projectile › Explode After": "S_P2_E",
+      "S P2 › Damage › Standard": "2000 Ballistic",
+      "S P2 › Damage › vs. Durable": "2000 Ballistic",
+      "S P2 › Penetration › Direct": "Anti-Tank III",
+      "S P2 › Penetration › Slight Angle": "Anti-Tank III",
+      "S P2 › Penetration › Large Angle": "Anti-Tank III",
+      "S P2 › Penetration › Extreme Angle": "Anti-Tank III",
+      "S P2 › Special Effects › Demolition Force": "50",
+      "S P2 › Special Effects › Stagger Force": "20",
+      "S P2 › Special Effects › Push Force": "15",
+      "S P2 E › Area of Effect › Inner Radius": "17 m",
+      "S P2 E › Area of Effect › Outer Radius": "25 m",
+      "S P2 E › Area of Effect › Shockwave Radius": "45 m",
+      "S P2 E › Area of Effect › Damage Falloff Type": "Slow",
+      "S P2 E › Damage › Damage Element": "None",
+      "S P2 E › Damage › Inner Radius": "10000 Explosion",
+      "S P2 E › Damage › Inner Durable": "10000 Explosion",
+      "S P2 E › Damage › Outer Radius": "9999 - 0",
+      "S P2 E › Damage › Outer Durable": "9999 - 0",
+      "S P2 E › Penetration › Inner AP": "Anti-Tank VI",
+      "S P2 E › Penetration › Outer AP": "Anti-Tank V",
+      "S P2 E › Penetration › Shockwave AP": "Anti-Tank VI",
+      "S P2 E › AoE Effect › Demolition Force": "60",
+      "S P2 E › AoE Effect › Stagger Force": "50",
+      "S P2 E › AoE Effect › Push Force": "100",
+      "S P2 IE › Area of Effect › Inner Radius": "1 m",
+      "S P2 IE › Area of Effect › Outer Radius": "3 m",
+      "S P2 IE › Area of Effect › Shockwave Radius": "6 m",
+      "S P2 IE › Area of Effect › Damage Falloff Type": "Quick",
+      "S P2 IE › Damage › Damage Element": "None",
+      "S P2 IE › Damage › Inner Radius": "100 Explosion",
+      "S P2 IE › Damage › Inner Durable": "100 Explosion",
+      "S P2 IE › Damage › Outer Radius": "99 - 0",
+      "S P2 IE › Damage › Outer Durable": "99 - 0",
+      "S P2 IE › Penetration › Inner AP": "Medium",
+      "S P2 IE › Penetration › Outer AP": "Light",
+      "S P2 IE › Penetration › Shockwave AP": "Medium",
+      "S P2 IE › AoE Effect › Demolition Force": "40",
+      "S P2 IE › AoE Effect › Stagger Force": "10",
+      "S P2 IE › AoE Effect › Push Force": "40"
+    },
+    "source": {
+      "type": "event",
+      "label": "Incandescent Wrath",
+      "warbondId": null,
+      "page": null,
+      "cost": null,
+      "rotating": null
+    }
+  }
+}

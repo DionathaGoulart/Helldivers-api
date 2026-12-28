@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-22.cce9772b",
-    "generatedAt": "2026-12-22T02:39:48Z",
+    "dataVersion": "2026-12-28.8680ee37",
+    "generatedAt": "2026-12-28T20:00:18Z",
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
@@ -136,8 +136,6 @@
       "General › Cooldown › With Morale Augmentation": "741 seconds",
       "MAELSTROM › Cooldown": "780 s",
       "MAELSTROM › Uses": "∞",
-      "MAELSTROM › Main Health": "8000",
-      "MAELSTROM › Main Armor": "Heavy",
       "MAELSTROM › SWP MAELSTROM › Main Health": "100000",
       "MAELSTROM › SWP MAELSTROM › Main Armor": "Medium",
       "MAELSTROM › SWP MAELSTROM › Fire Rate": "1200 rpm",
