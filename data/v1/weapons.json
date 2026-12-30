@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-28.8680ee37",
-    "generatedAt": "2026-12-28T20:00:18Z",
+    "dataVersion": "2026-12-30.182073c4",
+    "generatedAt": "2026-12-30T01:51:55Z",
     "count": 113,
     "source": {
       "name": "The Helldivers Wiki",
@@ -1836,7 +1836,7 @@
       "name": "ARC-12 Blitzer",
       "upcoming": false,
       "aliases": [],
-      "description": "The ARC-12 Blitzer is an Primary Energy-Based shotgun that fires arcs of electricity instead of buckshot.",
+      "description": "The ARC-12 Blitzer is an Primary Energy-Based shotgun that fires arcs of electricity.",
       "image": {
         "url": "/images/v1/weapons/arc-12-blitzer.d6a26189.webp",
         "width": 512,
