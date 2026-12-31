@@ -1,8 +1,8 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-30.182073c4",
-    "generatedAt": "2026-12-30T01:51:55Z",
+    "dataVersion": "2026-12-31.04ba0976",
+    "generatedAt": "2026-12-31T01:40:25Z",
     "count": 124,
     "source": {
       "name": "The Helldivers Wiki",
@@ -10702,7 +10702,7 @@
       "name": "EXO-49 Emancipator Exosuit",
       "upcoming": false,
       "aliases": [],
-      "description": "The EXO-49 Emancipator Exosuit is an Exosuit Stratagem featuring 2 dual autocannons as armaments.",
+      "description": "The EXO-49 Emancipator Exosuit is an Exosuit Stratagem featuring a set of double-barreled autocannons on each arm.",
       "image": {
         "url": "/images/v1/stratagems/exo-49-emancipator-exosuit.43c72b92.webp",
         "width": 256,
