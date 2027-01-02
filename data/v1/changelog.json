@@ -1,15 +1,31 @@
 {
   "meta": {
     "apiVersion": "v1",
-    "dataVersion": "2026-12-31.04ba0976",
-    "generatedAt": "2026-12-31T01:40:25Z",
-    "count": 73,
+    "dataVersion": "2027-01-02.5bc22a53",
+    "generatedAt": "2027-01-02T01:57:10Z",
+    "count": 74,
     "source": {
       "name": "The Helldivers Wiki",
       "url": "https://helldivers.wiki.gg"
     }
   },
   "data": [
+    {
+      "dataVersion": "2027-01-02.5bc22a53",
+      "date": "2027-01-02",
+      "summary": {
+        "added": 1,
+        "changed": 0,
+        "removed": 0
+      },
+      "changes": [
+        {
+          "collection": "capes",
+          "id": "reckonings-cheer-deluxe",
+          "kind": "added"
+        }
+      ]
+    },
     {
       "dataVersion": "2026-12-31.04ba0976",
       "date": "2026-12-31",

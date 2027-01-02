@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "apiVersion": "v1",
+    "dataVersion": "2027-01-02.5bc22a53",
+    "generatedAt": "2027-01-02T01:57:10Z",
+    "source": {
+      "name": "The Helldivers Wiki",
+      "url": "https://helldivers.wiki.gg"
+    }
+  },
+  "data": {
+    "id": "reckonings-cheer-deluxe",
+    "slug": "reckonings-cheer-deluxe",
+    "name": "Reckoning's Cheer Deluxe",
+    "upcoming": false,
+    "aliases": [],
+    "description": "A timeless Festival of Reckoning classic, boldly reimagined with a dignified nuance that ensures maximum festive splendor. Also available in Family size, so that loved ones may cuddle in its patriotic warmth while watching the tradition, annually televised destruction of our foes.",
+    "image": {
+      "url": "/images/v1/capes/reckonings-cheer-deluxe.62e83f1b.webp",
+      "width": 512,
+      "height": 512,
+      "wikiFile": "Reckoning's_Cheer_Deluxe_Cape_Render.png"
+    },
+    "wiki": {
+      "title": "Reckoning's Cheer Deluxe",
+      "url": "https://helldivers.wiki.gg/wiki/Reckoning's_Cheer_Deluxe",
+      "flags": [
+        "broken_file_links"
+      ]
+    },
+    "setIds": [],
+    "playerCardId": null,
+    "source": {
+      "type": "event",
+      "label": "Festival of Reckoning",
+      "warbondId": null,
+      "page": null,
+      "cost": null,
+      "rotating": null
+    }
+  }
+}
